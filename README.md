@@ -14,7 +14,7 @@ Planned agentic AI assistant that searches PubMed, reviews abstracts and writes 
 4. If not, changes the search and tries again, up to three searches in total.
 5. Writes a short summary with PubMed citations.
 
-```mermaid LR
+```text LR
 question -> search PubMed -> read abstracts -> enough evidence?
                  ^                              |-- no, searches left: search again
                  |______________________________|

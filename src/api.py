@@ -103,6 +103,7 @@ if question:
             except Exception as error:
                 print(f"Agent run failed: {error!r}")
                 st.error("Something went wrong. Please try again.")
+                st.code(f"{type(error).__name__}: {error}")
                 st.stop()
 
             report = check_citations(answer, history)

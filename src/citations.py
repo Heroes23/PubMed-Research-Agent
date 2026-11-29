@@ -13,7 +13,7 @@ def cited_pmids(summary: str) -> set[str]:
         pmid
         for group in CITATION_PATTERN.findall(summary)
         for pmid in re.findall(r"\d+", group)
-    }
+    } 
 
 
 def retrieved_pmids(messages: list[BaseMessage]) -> set[str]:

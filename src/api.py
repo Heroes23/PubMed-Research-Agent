@@ -53,14 +53,14 @@ st.caption(
 )
 
 # Access code screen
-if not st.session_state.get("allowed"):
-    code = st.text_input("Access code", type="password")
-    if code:
-        if ACCESS_CODE and secrets.compare_digest(code.encode(), ACCESS_CODE.encode()):
-            st.session_state.allowed = True
-            st.rerun()
-        st.error("Invalid access code.")
-    st.stop()
+# if not st.session_state.get("allowed"):
+#     code = st.text_input("Access code", type="password")
+#     if code:
+#         if ACCESS_CODE and secrets.compare_digest(code.encode(), ACCESS_CODE.encode()):
+#             st.session_state.allowed = True
+#             st.rerun()
+#         st.error("Invalid access code.")
+#     st.stop()
 
 if "chat" not in st.session_state:
     reset_chat()

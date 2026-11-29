@@ -2,11 +2,11 @@
 import json
 import time
 from pathlib import Path
-
 from dotenv import load_dotenv
 from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import HumanMessage, SystemMessage, ToolMessage
 from langgraph.graph import END, START, MessagesState, StateGraph
+from citations import check_citations
 
 from tools import get_abstract, search_pubmed
 
@@ -21,7 +21,9 @@ SYSTEM_PROMPT = f"""You are a PubMed research assistant.
 3. Use only what the retrieved abstracts say. Cite the PMID after each finding.
 4. Report findings, disagreements and unknowns. If evidence is not enough, say so.
 5. State that you reviewed abstracts only. This is not a systematic review.
-6. Do not give a diagnosis or treatment advice."""
+6. Do not give a diagnosis or treatment advice.
+7. Base the short answer on studies that match the question's population. Report other groups, such as pregnancy, in a separate section.
+"""
 
 # Map each tool's name to the tool
 tools = [search_pubmed, get_abstract]
@@ -96,3 +98,9 @@ if __name__ == "__main__":
     )
     print("\n=== Summary ===")
     print(final_state["messages"][-1].text)
+
+    report = check_citations(
+        final_state["messages"][-1].text, final_state["messages"]
+    )
+    print("\n=== Citation check ===")
+    print(report)

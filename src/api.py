@@ -1,5 +1,5 @@
 import os
-import secrets
+#import secrets
 import threading
 from datetime import date
 
@@ -17,7 +17,7 @@ from langchain_core.messages import HumanMessage
 from agent import graph  # also loads .env
 from citations import check_citations
 
-ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
+#ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
 DAILY_LIMIT = int(os.getenv("DAILY_LIMIT", "20"))
 MAX_TURNS = 5  # questions per chat, so the history doesn't keep growing
 

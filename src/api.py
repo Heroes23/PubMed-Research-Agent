@@ -116,6 +116,21 @@ if question:
                     f"key is plain ASCII: {key.isascii()}\n"
                     f"custom API URL set: {bool(os.getenv('ANTHROPIC_BASE_URL') or os.getenv('ANTHROPIC_API_URL'))}"
                 )
+                import re
+                root = error
+                for _ in range(10):
+                    root = root.__cause__ or root.__context__ or root
+                message = str(root)
+                if key:
+                    message = message.replace(key, "[hidden]")
+                message = re.sub(r"""b(['"]).*\1""", "[hidden]", message, flags=re.S)
+                message = re.sub(r"sk-ant-\S+", "[hidden]", message)
+                names = sorted(n for n in os.environ if n.startswith("ANTHROPIC_"))
+                st.code(
+                    f"root message: {message}\n"
+                    f"key is printable: {key.isprintable()}\n"
+                    f"Anthropic setting names: {names}"
+                )
                 st.stop()
 
             report = check_citations(answer, history)

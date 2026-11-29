@@ -103,7 +103,19 @@ if question:
             except Exception as error:
                 print(f"Agent run failed: {error!r}")
                 st.error("Something went wrong. Please try again.")
-                st.code(f"{type(error).__name__}: {error}")
+                key = os.getenv("ANTHROPIC_API_KEY", "")
+                chain, e = [], error
+                while e is not None and len(chain) < 6:
+                    chain.append(type(e).__name__)
+                    e = e.__cause__ or e.__context__
+                st.code(
+                    f"errors: {' <- '.join(chain)}\n"
+                    f"key set: {bool(key)}\n"
+                    f"key has spaces or line breaks: {any(c.isspace() for c in key)}\n"
+                    f"key starts with sk-ant-: {key.startswith('sk-ant-')}\n"
+                    f"key is plain ASCII: {key.isascii()}\n"
+                    f"custom API URL set: {bool(os.getenv('ANTHROPIC_BASE_URL') or os.getenv('ANTHROPIC_API_URL'))}"
+                )
                 st.stop()
 
             report = check_citations(answer, history)

@@ -60,7 +60,7 @@ if not st.session_state.get("allowed"):
             st.session_state.allowed = True
             st.rerun()
         st.error("Invalid access code.")
-    st.stop()
+    st.stop() 
 
 if "chat" not in st.session_state:
     reset_chat()

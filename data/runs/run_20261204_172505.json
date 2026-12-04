@@ -1,0 +1,226 @@
+{
+  "question": "Review and synthesize the latest biomedical literature investigating the molecular, genetic, and clinical mechanisms underlying disease progression. Identify the most influential and relevant peer-reviewed studies, compare their methodologies and findings, highlight consensus and conflicting evidence, and provide citations, abstract summaries, direct supporting quotations, and reported statistical findings.",
+  "queries": [
+    "disease progression molecular mechanisms review",
+    "genetic determinants disease progression clinical cohort",
+    "biomarkers predicting disease progression longitudinal study"
+  ],
+  "search_log": [
+    {
+      "query": "disease progression molecular mechanisms review",
+      "pmids": [
+        "35661785",
+        "39298548",
+        "28003278",
+        "39709058",
+        "40467395"
+      ]
+    },
+    {
+      "query": "genetic determinants disease progression clinical cohort",
+      "pmids": [
+        "37037945",
+        "31926610",
+        "40461059",
+        "32284590",
+        "32649875"
+      ]
+    },
+    {
+      "query": "biomarkers predicting disease progression longitudinal study",
+      "pmids": [
+        "40541208",
+        "40839548",
+        "40830987",
+        "40275856",
+        "41014179"
+      ]
+    }
+  ],
+  "abstracts": {
+    "35661785": {
+      "pmid": "35661785",
+      "found": true,
+      "title": "Molecular mechanisms and therapeutic targets for diabetic kidney disease.",
+      "abstract": "Diabetic kidney disease has a high global disease burden and substantially increases the risk of kidney failure and cardiovascular events. Despite treatment, there is substantial residual risk of disease progression with existing therapies. Therefore, there is an urgent need to better understand the molecular mechanisms driving diabetic kidney disease to help identify new therapies that slow progression and reduce associated risks. Diabetic kidney disease is initiated by diabetes-related disturbances in glucose metabolism, which then trigger other metabolic, hemodynamic, inflammatory, and fibrotic processes that contribute to disease progression. This review summarizes existing evidence on the molecular drivers of diabetic kidney disease onset and progression, focusing on inflammatory and fibrotic mediators-factors that are largely unaddressed as primary treatment targets and for which there is increasing evidence supporting key roles in the pathophysiology of diabetic kidney disease. Results from recent clinical trials highlight promising new drug therapies, as well as a role for dietary strategies, in treating diabetic kidney disease."
+    },
+    "39298548": {
+      "pmid": "39298548",
+      "found": true,
+      "title": "Transition from acute kidney injury to chronic kidney disease: mechanisms, models, and biomarkers.",
+      "abstract": "Acute kidney injury (AKI) and chronic kidney disease (CKD) are increasingly recognized as interconnected conditions with overlapping pathophysiological mechanisms. This review examines the transition from AKI to CKD, focusing on the molecular mechanisms, animal models, and biomarkers essential for understanding and managing this progression. AKI often progresses to CKD due to maladaptive repair processes, persistent inflammation, and fibrosis, with both conditions sharing common pathways involving cell death, inflammation, and extracellular matrix (ECM) deposition. Current animal models, including ischemia-reperfusion injury (IRI) and nephrotoxic damage, help elucidate these mechanisms but have limitations in replicating the complexity of human disease. Emerging biomarkers such as kidney injury molecule-1 (KIM-1), neutrophil gelatinase-associated lipocalin (NGAL), and soluble tumor necrosis factor receptors (TNFRs) show promise in early detection and monitoring of disease progression. This review highlights the need for improved animal models and biomarker validation to better mimic human disease and enhance clinical translation. Advancing our understanding of the AKI-to-CKD transition through targeted therapies and refined research approaches holds the potential to significantly improve patient outcomes."
+    },
+    "28003278": {
+      "pmid": "28003278",
+      "found": true,
+      "title": "Clinical Spectrum of Amyotrophic Lateral Sclerosis (ALS).",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is primarily characterized by progressive loss of motor neurons, although there is marked phenotypic heterogeneity between cases. Typical, or \"classical,\" ALS is associated with simultaneous upper motor neuron (UMN) and lower motor neuron (LMN) involvement at disease onset, whereas atypical forms, such as primary lateral sclerosis and progressive muscular atrophy, have early and predominant involvement in the UMN and LMN, respectively. The varying phenotypes can be so distinctive that they would seem to have differing biology. Because the same phenotypes can have multiple causes, including different gene mutations, there may be multiple molecular mechanisms causing ALS, implying that the disease is a syndrome. Conversely, multiple phenotypes can be caused by a single gene mutation; thus, a single molecular mechanism could be compatible with clinical heterogeneity. The pathogenic mechanism(s) in ALS remain unknown, but active propagation of the pathology neuroanatomically is likely a primary component."
+    },
+    "39709058": {
+      "pmid": "39709058",
+      "found": true,
+      "title": "A review on multiple sclerosis: Unravelling the complexities of pathogenesis, progression, mechanisms and therapeutic innovations.",
+      "abstract": "Multiple sclerosis (MS) is a chronic, inflammatory demyelinating disorder of the central nervous system (CNS) targeting myelinated axons. Pathogenesis of MS entails an intricate genetic, environmental, and immunological interaction. Dysregulation of immune response i.e. autoreactive T & B-Cells and macrophage infiltration into the CNS leads to inflammation, demyelination, and neurodegeneration. Disease progression of MS varies among individuals transitioning from one form of relapsing-remitting to secondary progressive MS (SPMS). Research advances have unfolded various molecular targets involved in MS from oxidative stress to blood-brain barrier (BBB) disruption. Different pathways are being targeted so far such as inflammatory and cytokine signaling pathways to overcome disease progression. Therapeutic innovations have significantly transformed the management of MS, especially the use of disease-modifying therapies (DMTs) to reduce relapse rates and control disease progression. Advancements in research, neuroprotective strategies, and remyelination strategies hold promising results in reversing CNS damage. Various mice models are being adopted for testing new entities in MS research."
+    },
+    "40467395": {
+      "pmid": "40467395",
+      "found": true,
+      "title": "Exploring inflammatory and fibrotic mechanisms driving diabetic nephropathy progression.",
+      "abstract": "Diabetic nephropathy (DN) remains a leading cause of end-stage renal disease, with inflammation and fibrosis serving as pivotal drivers of disease progression. Chronic hyperglycemia induces oxidative stress, activates immune pathways, and promotes extracellular matrix (ECM) accumulation, leading to irreversible kidney damage. Inflammatory cytokines contribute to DN progression, such as tumor necrosis factor-a (TNF-a), interleukin-1 (IL-1), IL-6, and IL-17. Moreover, chemokines, their receptors, and adhesion molecules are critically involved in the progression of inflammation during the development of DN. On the other hand, several renal cell types contribute to the fibrotic process of DN by either producing ECM components directly or secreting profibrotic mediators that stimulate fibroblast activation. Fibroblasts, immune cells, and endothelial cells play pivotal roles in mediating fibrosis. Emerging evidence highlights the critical role of inflammatory and fibrotic signaling pathways in DN progression. The activation of the NF-κB, JAK-STAT, and NLRP3 inflammasome pathways contributes to sustained inflammation by promoting proinflammatory cytokine release and immune cell infiltration. Simultaneously, the TGF-β/Smad, Wnt/β-catenin, PI3K/Akt, and MAPK signaling pathways drive fibrosis by inducing ECM deposition and epithelialmesenchymal transition (EMT). Understanding these interconnected pathways provides insights into potential therapeutic targets for mitigating DN progression. In this review, we explore the molecular mechanisms that link inflammation and fibrotic responses to the progression of DN, focusing on signaling pathways, cellular mediators and therapeutic targets."
+    },
+    "37037945": {
+      "pmid": "37037945",
+      "found": true,
+      "title": "A proteo-transcriptomic map of non-alcoholic fatty liver disease signatures.",
+      "abstract": "Non-alcoholic fatty liver disease (NAFLD) is a common, progressive liver disease strongly associated with the metabolic syndrome. It is unclear how progression of NAFLD towards cirrhosis translates into systematic changes in circulating proteins. Here, we provide a detailed proteo-transcriptomic map of steatohepatitis and fibrosis during progressive NAFLD. In this multicentre proteomic study, we characterize 4,730 circulating proteins in 306 patients with histologically characterized NAFLD and integrate this with transcriptomic analysis in paired liver tissue. We identify circulating proteomic signatures for active steatohepatitis and advanced fibrosis, and correlate these with hepatic transcriptomics to develop a proteo-transcriptomic signature of 31 markers. Deconvolution of this signature by single-cell RNA sequencing reveals the hepatic cell types likely to contribute to proteomic changes with disease progression. As an exemplar of use as a non-invasive diagnostic, logistic regression establishes a composite model comprising four proteins (ADAMTSL2, AKR1B10, CFHR4 and TREM2), body mass index and type 2 diabetes mellitus status, to identify at-risk steatohepatitis."
+    },
+    "31926610": {
+      "pmid": "31926610",
+      "found": true,
+      "title": "Deep Multilayer Brain Proteomics Identifies Molecular Networks in Alzheimer's Disease Progression.",
+      "abstract": "Alzheimer's disease (AD) displays a long asymptomatic stage before dementia. We characterize AD stage-associated molecular networks by profiling 14,513 proteins and 34,173 phosphosites in the human brain with mass spectrometry, highlighting 173 protein changes in 17 pathways. The altered proteins are validated in two independent cohorts, showing partial RNA dependency. Comparisons of brain tissue and cerebrospinal fluid proteomes reveal biomarker candidates. Combining with 5xFAD mouse analysis, we determine 15 Aβ-correlated proteins (e.g., MDK, NTN1, SMOC1, SLIT2, and HTRA1). 5xFAD shows a proteomic signature similar to symptomatic AD but exhibits activation of autophagy and interferon response and lacks human-specific deleterious events, such as downregulation of neurotrophic factors and synaptic proteins. Multi-omics integration prioritizes AD-related molecules and pathways, including amyloid cascade, inflammation, complement, WNT signaling, TGF-β and BMP signaling, lipid metabolism, iron homeostasis, and membrane transport. Some Aβ-correlated proteins are colocalized with amyloid plaques. Thus, the multilayer omics approach identifies protein networks during AD progression."
+    },
+    "40461059": {
+      "pmid": "40461059",
+      "found": true,
+      "title": "Toxic microbiome and progression of chronic kidney disease: insights from a longitudinal CKD-Microbiome Study.",
+      "abstract": "BACKGROUND: The gut microbiota has been linked to non-communicable diseases, including chronic kidney disease (CKD). However, the relationships between gut microbiome composition changes, uraemic toxins (UTs) accumulation, and diet on CKD severity and progression remain underexplored.\nOBJECTIVE: To characterise relationships between gut microbiome composition and functionality, UTs diet, and CKD severity and progression, as well as assess microbial contributions to UTs accumulation through mice faecal microbiota transplantation (FMT).\nDESIGN: This study profiled the gut microbiome of 240 non-dialysis patients with CKD (CKD-REIN cohort) using shotgun metagenomics, with follow-up in 103 patients after 3 years, with comparisons with healthy volunteers from the Milieu Intérieur cohort. A multiomics approach identifies features associated with CKD severity (and progression), with validation in an independent Belgian cohort. Experimental models used FMT to test CKD gut microbiome effects on UTs and kidney fibrosis. Changes in gut microbiome over time were evaluated, and the impact of diet on these changes was assessed.\nRESULTS: Compared with matched healthy controls, patients with CKD exhibited gut microbiota alteration, with enrichment of UT precursor-producing species. Patients with severe CKD exhibited higher UT levels and greater enrichment of UT (precursor)-producing species in the microbiota than patients with moderate CKD. Over time, UT (precursor)-producing species increased, and a plant-based low protein diet appeared to mitigate these changes. FMT from patients with CKD to antibiotic-treated CKD model mice increased serum UT levels and exacerbated kidney fibrosis.\nCONCLUSIONS: This study highlights the role of the microbiome and UTs in CKD, suggesting a potential therapeutic target to slow disease progression."
+    }
+  },
+  "extraction": {
+    "evidence_sufficient": true,
+    "gap_note": "The question is very broad (no specific disease named). The abstracts cover several diseases (diabetic kidney disease, AKI-to-CKD, CKD microbiome, MS, ALS, NAFLD, Alzheimer's), mostly as narrative reviews. They give few reported statistics and no head-to-head methodological comparisons. Findings are not synthesized into a single disease, and conflicting evidence is largely absent apart from the ALS heterogeneity discussion. Only the strongest, most direct mechanistic findings are extracted.",
+    "claims": [
+      {
+        "quote": "Diabetic kidney disease is initiated by diabetes-related disturbances in glucose metabolism, which then trigger other metabolic, hemodynamic, inflammatory, and fibrotic processes that contribute to disease progression.",
+        "reason": "States the sequence of molecular and physiological processes driving progression of diabetic kidney disease.",
+        "claim": "In diabetic kidney disease, disturbed glucose metabolism is reported to trigger metabolic, hemodynamic, inflammatory and fibrotic processes that contribute to progression.",
+        "pmid": "35661785"
+      },
+      {
+        "quote": "The activation of the NF-κB, JAK-STAT, and NLRP3 inflammasome pathways contributes to sustained inflammation by promoting proinflammatory cytokine release and immune cell infiltration. Simultaneously, the TGF-β/Smad, Wnt/β-catenin, PI3K/Akt, and MAPK signaling pathways drive fibrosis by inducing ECM deposition and epithelialmesenchymal transition (EMT).",
+        "reason": "Names specific signaling pathways linked to inflammation and fibrosis in diabetic nephropathy progression.",
+        "claim": "A review reports that NF-κB, JAK-STAT and NLRP3 inflammasome pathways sustain inflammation, while TGF-β/Smad, Wnt/β-catenin, PI3K/Akt and MAPK pathways drive fibrosis, in diabetic nephropathy progression.",
+        "pmid": "40467395"
+      },
+      {
+        "quote": "AKI often progresses to CKD due to maladaptive repair processes, persistent inflammation, and fibrosis, with both conditions sharing common pathways involving cell death, inflammation, and extracellular matrix (ECM) deposition.",
+        "reason": "Describes the mechanisms of AKI-to-CKD progression.",
+        "claim": "In the AKI-to-CKD transition, maladaptive repair, persistent inflammation and fibrosis are described as mechanisms, with shared pathways of cell death, inflammation and ECM deposition.",
+        "pmid": "39298548"
+      },
+      {
+        "quote": "Emerging biomarkers such as kidney injury molecule-1 (KIM-1), neutrophil gelatinase-associated lipocalin (NGAL), and soluble tumor necrosis factor receptors (TNFRs) show promise in early detection and monitoring of disease progression.",
+        "reason": "Identifies candidate clinical biomarkers for monitoring progression from AKI to CKD.",
+        "claim": "KIM-1, NGAL and soluble TNFRs are reported as promising biomarkers for early detection and monitoring of progression in the AKI-to-CKD transition.",
+        "pmid": "39298548"
+      },
+      {
+        "quote": "FMT from patients with CKD to antibiotic-treated CKD model mice increased serum UT levels and exacerbated kidney fibrosis.",
+        "reason": "Gives experimental evidence of a microbiome-driven mechanism relevant to CKD progression.",
+        "claim": "In a mouse model, fecal microbiota transplantation from CKD patients increased serum uraemic toxin levels and exacerbated kidney fibrosis.",
+        "pmid": "40461059"
+      },
+      {
+        "quote": "Over time, UT (precursor)-producing species increased, and a plant-based low protein diet appeared to mitigate these changes.",
+        "reason": "Reports a longitudinal clinical finding on microbiome changes in CKD and a dietary influence.",
+        "claim": "In a longitudinal cohort of non-dialysis CKD patients, uraemic toxin (precursor)-producing gut species increased over time, and a plant-based low protein diet appeared to mitigate this.",
+        "pmid": "40461059"
+      },
+      {
+        "quote": "Multi-omics integration prioritizes AD-related molecules and pathways, including amyloid cascade, inflammation, complement, WNT signaling, TGF-β and BMP signaling, lipid metabolism, iron homeostasis, and membrane transport.",
+        "reason": "Reports molecular pathways prioritized by a proteomic study of Alzheimer's disease progression.",
+        "claim": "Brain proteomics with multi-omics integration implicates amyloid cascade, inflammation, complement, WNT, TGF-β/BMP signaling, lipid metabolism, iron homeostasis and membrane transport in Alzheimer's disease progression.",
+        "pmid": "31926610"
+      },
+      {
+        "quote": "In this multicentre proteomic study, we characterize 4,730 circulating proteins in 306 patients with histologically characterized NAFLD and integrate this with transcriptomic analysis in paired liver tissue. We identify circulating proteomic signatures for active steatohepatitis and advanced fibrosis, and correlate these with hepatic transcriptomics to develop a proteo-transcriptomic signature of 31 markers.",
+        "reason": "Provides study design, sample size and findings for molecular signatures of NAFLD progression.",
+        "claim": "A multicentre study of 306 NAFLD patients profiling 4,730 circulating proteins identified proteomic signatures of active steatohepatitis and advanced fibrosis and a 31-marker proteo-transcriptomic signature.",
+        "pmid": "37037945"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "quote": "Diabetic kidney disease is initiated by diabetes-related disturbances in glucose metabolism, which then trigger other metabolic, hemodynamic, inflammatory, and fibrotic processes that contribute to disease progression.",
+      "reason": "States the sequence of molecular and physiological processes driving progression of diabetic kidney disease.",
+      "claim": "In diabetic kidney disease, disturbed glucose metabolism is reported to trigger metabolic, hemodynamic, inflammatory and fibrotic processes that contribute to progression.",
+      "pmid": "35661785",
+      "title": "Molecular mechanisms and therapeutic targets for diabetic kidney disease.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "The activation of the NF-κB, JAK-STAT, and NLRP3 inflammasome pathways contributes to sustained inflammation by promoting proinflammatory cytokine release and immune cell infiltration. Simultaneously, the TGF-β/Smad, Wnt/β-catenin, PI3K/Akt, and MAPK signaling pathways drive fibrosis by inducing ECM deposition and epithelialmesenchymal transition (EMT).",
+      "reason": "Names specific signaling pathways linked to inflammation and fibrosis in diabetic nephropathy progression.",
+      "claim": "A review reports that NF-κB, JAK-STAT and NLRP3 inflammasome pathways sustain inflammation, while TGF-β/Smad, Wnt/β-catenin, PI3K/Akt and MAPK pathways drive fibrosis, in diabetic nephropathy progression.",
+      "pmid": "40467395",
+      "title": "Exploring inflammatory and fibrotic mechanisms driving diabetic nephropathy progression.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "AKI often progresses to CKD due to maladaptive repair processes, persistent inflammation, and fibrosis, with both conditions sharing common pathways involving cell death, inflammation, and extracellular matrix (ECM) deposition.",
+      "reason": "Describes the mechanisms of AKI-to-CKD progression.",
+      "claim": "In the AKI-to-CKD transition, maladaptive repair, persistent inflammation and fibrosis are described as mechanisms, with shared pathways of cell death, inflammation and ECM deposition.",
+      "pmid": "39298548",
+      "title": "Transition from acute kidney injury to chronic kidney disease: mechanisms, models, and biomarkers.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Emerging biomarkers such as kidney injury molecule-1 (KIM-1), neutrophil gelatinase-associated lipocalin (NGAL), and soluble tumor necrosis factor receptors (TNFRs) show promise in early detection and monitoring of disease progression.",
+      "reason": "Identifies candidate clinical biomarkers for monitoring progression from AKI to CKD.",
+      "claim": "KIM-1, NGAL and soluble TNFRs are reported as promising biomarkers for early detection and monitoring of progression in the AKI-to-CKD transition.",
+      "pmid": "39298548",
+      "title": "Transition from acute kidney injury to chronic kidney disease: mechanisms, models, and biomarkers.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "FMT from patients with CKD to antibiotic-treated CKD model mice increased serum UT levels and exacerbated kidney fibrosis.",
+      "reason": "Gives experimental evidence of a microbiome-driven mechanism relevant to CKD progression.",
+      "claim": "In a mouse model, fecal microbiota transplantation from CKD patients increased serum uraemic toxin levels and exacerbated kidney fibrosis.",
+      "pmid": "40461059",
+      "title": "Toxic microbiome and progression of chronic kidney disease: insights from a longitudinal CKD-Microbiome Study.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Over time, UT (precursor)-producing species increased, and a plant-based low protein diet appeared to mitigate these changes.",
+      "reason": "Reports a longitudinal clinical finding on microbiome changes in CKD and a dietary influence.",
+      "claim": "In a longitudinal cohort of non-dialysis CKD patients, uraemic toxin (precursor)-producing gut species increased over time, and a plant-based low protein diet appeared to mitigate this.",
+      "pmid": "40461059",
+      "title": "Toxic microbiome and progression of chronic kidney disease: insights from a longitudinal CKD-Microbiome Study.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Multi-omics integration prioritizes AD-related molecules and pathways, including amyloid cascade, inflammation, complement, WNT signaling, TGF-β and BMP signaling, lipid metabolism, iron homeostasis, and membrane transport.",
+      "reason": "Reports molecular pathways prioritized by a proteomic study of Alzheimer's disease progression.",
+      "claim": "Brain proteomics with multi-omics integration implicates amyloid cascade, inflammation, complement, WNT, TGF-β/BMP signaling, lipid metabolism, iron homeostasis and membrane transport in Alzheimer's disease progression.",
+      "pmid": "31926610",
+      "title": "Deep Multilayer Brain Proteomics Identifies Molecular Networks in Alzheimer's Disease Progression.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "In this multicentre proteomic study, we characterize 4,730 circulating proteins in 306 patients with histologically characterized NAFLD and integrate this with transcriptomic analysis in paired liver tissue. We identify circulating proteomic signatures for active steatohepatitis and advanced fibrosis, and correlate these with hepatic transcriptomics to develop a proteo-transcriptomic signature of 31 markers.",
+      "reason": "Provides study design, sample size and findings for molecular signatures of NAFLD progression.",
+      "claim": "A multicentre study of 306 NAFLD patients profiling 4,730 circulating proteins identified proteomic signatures of active steatohepatitis and advanced fibrosis and a 31-marker proteo-transcriptomic signature.",
+      "pmid": "37037945",
+      "title": "A proteo-transcriptomic map of non-alcoholic fatty liver disease signatures.",
+      "flags": [],
+      "label": "supported"
+    }
+  ],
+  "rejected": [],
+  "answer": "**Short answer:** The supplied claims come from different diseases (kidney, Alzheimer's, NAFLD), and most are reviews or single studies. Across the kidney papers, inflammation and fibrosis recur as progression mechanisms, and the review articles describe overlapping pathways. These claims do not allow a full comparison of methods or statistics, and no conflicting evidence appears among them.\n\n**Kidney disease (diabetic kidney disease, diabetic nephropathy, AKI-to-CKD, CKD)**\n\n- Diabetic kidney disease starts with disturbed glucose metabolism that triggers further processes. (PMID 35661785) \"Diabetic kidney disease is initiated by diabetes-related disturbances in glucose metabolism, which then trigger other metabolic, hemodynamic, inflammatory, and fibrotic processes that contribute to disease progression.\"\n- A review describes separate signaling pathways for inflammation and for fibrosis in diabetic nephropathy. (PMID 40467395) \"The activation of the NF-κB, JAK-STAT, and NLRP3 inflammasome pathways contributes to sustained inflammation by promoting proinflammatory cytokine release and immune cell infiltration. Simultaneously, the TGF-β/Smad, Wnt/β-catenin, PI3K/Akt, and MAPK signaling pathways drive fibrosis by inducing ECM deposition and epithelialmesenchymal transition (EMT).\"\n- In the AKI-to-CKD transition, maladaptive repair, persistent inflammation and fibrosis are described as the mechanisms, with shared pathways. (PMID 39298548) \"AKI often progresses to CKD due to maladaptive repair processes, persistent inflammation, and fibrosis, with both conditions sharing common pathways involving cell death, inflammation, and extracellular matrix (ECM) deposition.\"\n- The same source reports candidate biomarkers. (PMID 39298548) \"Emerging biomarkers such as kidney injury molecule-1 (KIM-1), neutrophil gelatinase-associated lipocalin (NGAL), and soluble tumor necrosis factor receptors (TNFRs) show promise in early detection and monitoring of disease progression.\"\n- **Mouse model (CKD gut microbiota):** Transplanting stool from CKD patients into antibiotic-treated CKD model mice worsened kidney outcomes. (PMID 40461059) \"FMT from patients with CKD to antibiotic-treated CKD model mice increased serum UT levels and exacerbated kidney fibrosis.\"\n- **Human cohort (non-dialysis CKD patients, same paper):** Gut species that produce uraemic toxins increased over time. (PMID 40461059) \"Over time, UT (precursor)-producing species increased, and a plant-based low protein diet appeared to mitigate these changes.\" The word \"appeared\" signals a tentative observation, so it should not be read as treatment advice.\n\n**Alzheimer's disease (brain tissue)**\n\n- Brain proteomics with multi-omics integration implicates several pathways. (PMID 31926610) \"Multi-omics integration prioritizes AD-related molecules and pathways, including amyloid cascade, inflammation, complement, WNT signaling, TGF-β and BMP signaling, lipid metabolism, iron homeostasis, and membrane transport.\"\n\n**NAFLD (patients with histologically characterized disease)**\n\n- A multicentre proteomic study (306 patients, 4,730 circulating proteins) identified signatures linked to disease severity. (PMID 37037945) \"In this multicentre proteomic study, we characterize 4,730 circulating proteins in 306 patients with histologically characterized NAFLD and integrate this with transcriptomic analysis in paired liver tissue. We identify circulating proteomic signatures for active steatohepatitis and advanced fibrosis, and correlate these with hepatic transcriptomics to develop a proteo-transcriptomic signature of 31 markers.\"\n\n**Limits**\n\n- Inflammation and fibrosis recur in the kidney papers, and TGF-β signaling appears in both the kidney review (PMID 40467395) and the Alzheimer's study (PMID 31926610). The claims do not compare these directly.\n- Only one source supports each of the microbiota, Alzheimer's and NAFLD findings.\n- Apart from the NAFLD sample size and protein count, the claims report no effect sizes or\n\n---\nBased on PubMed abstracts only, not full papers and not a systematic review. Not medical advice. Check each quote in the linked abstract before relying on it.",
+  "notes": [
+    "searcher: 3 queries, 15 PMIDs, 8 abstracts with text",
+    "extractor: 8 claims proposed",
+    "verifier: 8 kept, 0 dropped",
+    "writer: answer written from verified claims"
+  ]
+}

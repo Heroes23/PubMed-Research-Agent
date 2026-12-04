@@ -25,6 +25,8 @@ WRITER_MODEL = "claude-sonnet-5-5"
 MAX_SEARCHES = 3
 MAX_ABSTRACTS = 8
 REQUEST_DELAY = 0.4  # seconds between NCBI requests (NCBI asks for <= 3/second)
+EXTRACTOR_MAX_TOKENS = 6000  # room for the claims list so the JSON is never cut off
+EXTRACTOR_MAX_CLAIMS = 8
 
 
 def call_tool(tool_obj, **kwargs):

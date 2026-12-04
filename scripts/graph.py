@@ -1,0 +1,42 @@
+"""Connects the four agents into one LangGraph pipeline.
+
+START -> searcher -> extractor -> verifier -> writer -> END
+                 \\__ (no abstracts found) ______________/
+"""
+
+from langgraph.graph import END, START, StateGraph
+
+from extractor import extractor_node
+from searcher import searcher_node
+from state import PipelineState
+from verifier import verifier_node
+from writer import writer_node
+
+
+def route_after_search(state: PipelineState) -> str:
+    """Skip reading and verifying when the search found no abstracts."""
+    return "extractor" if state.get("abstracts") else "writer"
+
+
+def build_graph():
+    builder = StateGraph(PipelineState)
+    builder.add_node("searcher", searcher_node)
+    builder.add_node("extractor", extractor_node)
+    builder.add_node("verifier", verifier_node)
+    builder.add_node("writer", writer_node)
+
+    builder.add_edge(START, "searcher")
+    builder.add_conditional_edges(
+        "searcher", route_after_search, {"extractor": "extractor", "writer": "writer"}
+    )
+    builder.add_edge("extractor", "verifier")
+    builder.add_edge("verifier", "writer")
+    builder.add_edge("writer", END)
+    return builder.compile()
+
+
+graph = build_graph()
+
+
+def run_question(question: str) -> PipelineState:
+    return graph.invoke({"question": question})

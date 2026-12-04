@@ -42,13 +42,26 @@ def reset_chat() -> None:
     st.session_state.history = []  # what the agent remembers
 
 
-st.set_page_config(page_title="PubMed Research Agent")
-st.title("PubMed Research Agent")
+st.set_page_config(page_title="PubMed Research Agent", page_icon="🔬")
+
+EXAMPLES = [
+    "Does telehealth help manage high blood pressure?",
+    "Can walking improve blood sugar in adults with type 2 diabetes?",
+    "Does mindfulness reduce burnout in nurses?",
+]
+
+
+def pick_example(text: str) -> None:
+    st.session_state.pending = text
+
+
+st.title("🔬 PubMed Research Agent")
+st.markdown("Ask a research question and get a summary with **PubMed citations**.")
 st.caption(
-    "Independent project, not affiliated with PubMed, NLM or NIH. Research information "
-    "only, not medical advice. Uses abstracts only and can make mistakes. "
-    "**Do not enter patient or personal information.** Questions are sent to Anthropic, "
-    "and search queries are sent to NCBI. "
+    "Research information only, not medical advice. Uses abstracts only and can make "
+    "mistakes. **Do not enter patient or personal information.** Independent project, "
+    "not affiliated with PubMed, NLM or NIH. Questions are sent to Anthropic, and "
+    "search queries are sent to NCBI. "
     "[NCBI disclaimer and copyright notice](https://www.ncbi.nlm.nih.gov/home/about/policies)"
 )
 
@@ -60,15 +73,33 @@ if not st.session_state.get("allowed"):
             st.session_state.allowed = True
             st.rerun()
         st.error("Invalid access code.")
-    st.stop() 
+    st.stop()
 
 if "chat" not in st.session_state:
     reset_chat()
 
-st.sidebar.button("New chat", on_click=reset_chat)
+with st.sidebar:
+    st.button("➕ New chat", on_click=reset_chat, width="stretch")
+    st.divider()
+    st.subheader("How it works")
+    st.markdown(
+        "1. Searches PubMed (up to 3 searches per question)\n"
+        "2. Reads article abstracts\n"
+        "3. Writes a summary with PMIDs\n"
+        "4. Checks that cited abstracts were retrieved"
+    )
+    st.caption("Check important claims against the original articles.")
+
+# Show example questions on an empty chat
+if not st.session_state.chat and "pending" not in st.session_state:
+    st.markdown("#### Try an example")
+    for example in EXAMPLES:
+        st.button(example, on_click=pick_example, args=(example,), width="stretch")
+
+AVATARS = {"user": "🧑", "assistant": "🔬"}
 
 for message in st.session_state.chat:
-    with st.chat_message(message["role"]):
+    with st.chat_message(message["role"], avatar=AVATARS[message["role"]]):
         st.markdown(message["content"])
 
 turns = sum(m["role"] == "user" for m in st.session_state.chat)
@@ -76,7 +107,8 @@ if turns >= MAX_TURNS:
     st.info("This chat reached its limit. Click **New chat** in the sidebar.")
     st.stop()
 
-question = st.chat_input("Ask a research question", max_chars=500)
+typed = st.chat_input("Ask a research question", max_chars=500)
+question = typed or st.session_state.pop("pending", None)
 
 if question:
     usage = shared_usage()
@@ -93,10 +125,10 @@ if question:
             st.stop()
         usage["count"] += 1
 
-        with st.chat_message("user"):
+        with st.chat_message("user", avatar=AVATARS["user"]):
             st.markdown(question)
 
-        with st.chat_message("assistant"):
+        with st.chat_message("assistant", avatar=AVATARS["assistant"]):
             try:
                 with st.spinner("Searching PubMed and reading abstracts..."):
                     answer, history = run_agent(question, st.session_state.history)

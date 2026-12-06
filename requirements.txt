@@ -3,3 +3,4 @@ langchain-core
 langchain-anthropic
 langgraph
 python-dotenv
+mcp>=2.3,<3

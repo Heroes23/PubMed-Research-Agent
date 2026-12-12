@@ -1,0 +1,190 @@
+# PubMed RAG
+
+This folder contains the local retrieval layer for PubMed abstracts. It retrieves exact sentences for an Extractor, but it does not call Claude or verify scientific claims.
+
+## Current retrieval contract
+
+```python
+retrieve_sentences(question, pmids, top_k=8)
+```
+
+Returns up to `top_k` exact sentence candidates:
+
+```python
+[
+    {
+        "pmid": "23821088",
+        "text": "The exact original sentence.",
+    }
+]
+```
+
+The returned text must be a substring of the original abstract for the same PMID. It is never rewritten, trimmed, merged, paraphrased, or normalized.
+
+`top_k=20` is a maximum, not an assertion that exactly 20 sentences exist or are relevant. The current implementation performs direct pgvector cosine-distance ranking. It does not rerank or filter candidates before output.
+
+## Proposed downstream contract
+
+The following split is a proposed implementation direction, not a completed integration:
+
+```text
+Retriever: first-stage top 20–50 candidates
+  -> reranker or relevance filter
+  -> 5–8 evidence sentences
+  -> Extractor
+  -> Verifier
+  -> Writer
+```
+
+Final candidate counts, reranking, per-PMID limits, and weak-evidence behavior remain pending testing.
+
+## How the pieces fit together
+
+```text
+PubMed search
+  -> PMID list
+  -> get_abstract records
+  -> exact sentence splitting
+  -> local embeddings
+  -> pgvector sentence index
+  -> question embedding
+  -> PMID-filtered top-k retrieval
+  -> Extractor (pending integration)
+  -> Verifier (pending integration)
+  -> Writer (pending integration)
+```
+
+This implementation is isolated from the MCP server and LangGraph agent branches. It has no dependency on an Anthropic API key.
+
+## Files
+
+- `rag.py`: sentence splitting, embedding, pgvector indexing, and PMID-filtered retrieval.
+- `metrics.py`: precision@k, recall@k, exact-text rate, PMID scope, and source diversity metrics.
+- `test_rag.py`: unit tests for exact text, offsets, metrics, and PMID filtering.
+- `evaluate.py`: live PubMed plus pgvector retrieval evaluation runner.
+- `docker-compose.yml`: local PostgreSQL 17 and pgvector container.
+- `requirements.txt`: RAG-specific Python dependencies.
+- `TEST-QUESTIONS.json`, in `docs/rag/`: shared broad and weak-evidence test questions.
+- `CANDIDATE-RELEVANCE-LABELS.json`: human-reviewed direct/indirect/null/context labels for four questions.
+- `runs/run_*.json`: timestamped raw PubMed and retrieval records for a test command.
+
+## Retrieval strategy
+
+The MVP uses sentence-level chunks:
+
+1. Split an abstract into exact sentence spans.
+2. Preserve character start/end offsets.
+3. Embed each sentence with `all-MiniLM-L6-v2`.
+4. Store the sentence, offsets, PMID, and embedding in PostgreSQL using pgvector.
+5. Embed the question with the same model.
+6. Restrict candidates to supplied PMIDs.
+7. Rank by pgvector cosine distance and return top-$k$.
+
+Current limitations:
+
+- There are no overlapping chunks.
+- It does not use two-sentence chunks.
+- It does not use an LLM to rewrite or enrich chunks.
+- It has no reranker.
+- It has no per-PMID diversity limit.
+- It does not expose a retrieval score in the public return contract.
+
+## Local setup
+
+Start pgvector:
+
+```bash
+cd src/rag
+docker compose up -d
+```
+
+Configure the repository `.env`:
+
+```text
+RAG_DATABASE_URL=postgresql://pubmed:pubmed@127.0.0.1:5433/pubmed_rag
+```
+
+Install dependencies:
+
+```bash
+python3 -m venv src/rag/.venv
+src/rag/.venv/bin/python -m pip install -r src/rag/requirements.txt
+```
+
+## Usage
+
+```python
+from rag import index_abstracts, retrieve_sentences
+
+abstracts = {
+    "23821088": {
+        "pmid": "23821088",
+        "abstract": "Home BP monitoring improved control at 12 months.",
+    }
+}
+
+index_abstracts(abstracts)
+results = retrieve_sentences(
+    "Did telemonitoring improve blood pressure control?",
+    ["23821088"],
+    top_k=8,
+)
+```
+
+## Tests
+
+Unit tests:
+
+```bash
+src/rag/.venv/bin/python -m pytest -q src/rag/test_rag.py
+```
+
+Weak-evidence retrieval:
+
+```bash
+RAG_TEST_EMBEDDER=hashing src/rag/.venv/bin/python src/rag/evaluate.py --weak-only --top-k 20
+```
+
+All test questions:
+
+```bash
+RAG_TEST_EMBEDDER=hashing src/rag/.venv/bin/python src/rag/evaluate.py --top-k 20
+```
+
+The hashing embedder is a stable infrastructure fallback. The default is the SentenceTransformer embedder and should be used for final semantic-quality tests after MPS compatibility is resolved.
+
+## Measured status
+
+The fresh fallback-hash run (`docs/rag/runs/run_20261212_050806.json`) showed:
+
+- Exact-text rate: 100%
+- PMID scope: 100%
+- BROAD-001: precision@20 0.35, recall@20 0.875
+- BROAD-004: precision@20 0.20, recall@20 0.500
+- WEAK-001: precision@20 0.15, recall@20 1.000
+- WEAK-005: precision@20 0.05, recall@20 1.000
+- Irrelevant or cross-domain sentences can rank highly
+
+These are complete precision/recall measurements under the documented label policy. They validate the hashing-fallback retrieval implementation, not final SentenceTransformer semantic quality.
+
+## Human relevance labeling
+
+`CANDIDATE-RELEVANCE-LABELS.json` covers BROAD-001, BROAD-004, WEAK-001, and WEAK-005. Each question has 20 exact `(PMID, text)` entries and is marked `human_reviewed`.
+
+The evaluator counts `direct`, `indirect`, and `null` as relevant; `context` is retained for interpretation but excluded from precision/recall relevance; `irrelevant` is not relevant.
+
+## Still pending
+
+- Stable SentenceTransformer quality test
+- Relevance labels for the remaining broad and weak questions
+- Reranking experiment
+- Final retrieval candidate count
+- Final downstream evidence count
+- Sentence versus two-sentence chunk comparison
+- Per-PMID diversity limits
+- Weak-evidence fallback behavior
+- Extractor integration and quote-quality test
+- Verifier integration and exact-quote test
+- Full Claude Writer test
+- Final-answer citation and unsupported-claim evaluation
+- Databricks/Delta Lake migration decision

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "BROAD-001",
+    "category": "broad",
+    "question": "Review and synthesize the latest biomedical literature investigating the molecular, genetic, and clinical mechanisms underlying disease progression. Identify the most influential and relevant peer-reviewed studies, compare their methodologies and findings, highlight consensus and conflicting evidence, and provide citations, abstract summaries, direct supporting quotations, and reported statistical findings.",
+    "queries": [
+      "disease progression molecular mechanisms review",
+      "genetic biomarkers disease progression clinical review",
+      "disease progression inflammation fibrosis study"
+    ]
+  },
+  {
+    "id": "BROAD-002",
+    "category": "broad",
+    "question": "Evaluate the effectiveness and safety of competing therapeutic interventions across randomized controlled trials, systematic reviews, and observational studies. Compare patient populations, sample sizes, treatment protocols, primary and secondary endpoints, hazard ratios, odds ratios, confidence intervals, adverse events, and clinical outcomes. Rank the most relevant publications and provide supporting quotations and numerical evidence.",
+    "queries": [
+      "randomized trial therapeutic intervention outcomes",
+      "systematic review odds ratio hazard ratio adverse events",
+      "comparative clinical intervention confidence interval"
+    ]
+  },
+  {
+    "id": "BROAD-003",
+    "category": "broad",
+    "question": "Investigate the diagnostic and prognostic value of emerging molecular, genetic, biochemical, and imaging biomarkers for early disease detection and progression prediction. Identify the strongest supporting studies, compare sensitivity, specificity, AUC, predictive values, and longitudinal outcomes, extract relevant datasets and statistical findings, and identify limitations, contradictory results, and unresolved research gaps.",
+    "queries": [
+      "biomarker sensitivity specificity AUC early diagnosis",
+      "genetic biomarker prognostic disease progression",
+      "molecular imaging biomarker predictive value longitudinal"
+    ]
+  },
+  {
+    "id": "BROAD-004",
+    "category": "broad",
+    "question": "Does telehealth help manage hypertension?",
+    "queries": [
+      "telehealth hypertension blood pressure management",
+      "home blood pressure telemonitoring pharmacist management",
+      "telehealth hypertension pregnancy null trial"
+    ]
+  },
+  {
+    "id": "WEAK-001",
+    "category": "weak",
+    "question": "Does telehealth reduce stroke deaths in rural adults over 80 with high blood pressure?",
+    "queries": [
+      "telehealth rural adults over 80 stroke mortality hypertension",
+      "rural elderly telehealth stroke death hypertension"
+    ]
+  },
+  {
+    "id": "WEAK-002",
+    "category": "weak",
+    "question": "Does a two-week ketogenic diet reverse Alzheimer disease in adults over 75?",
+    "queries": [
+      "two week ketogenic diet Alzheimer adults older 75",
+      "ketogenic diet Alzheimer disease reversal randomized trial"
+    ]
+  },
+  {
+    "id": "WEAK-003",
+    "category": "weak",
+    "question": "Does continuous remote glucose monitoring prevent dementia in adults with prediabetes?",
+    "queries": [
+      "continuous glucose monitoring prediabetes dementia prevention",
+      "remote glucose monitoring dementia longitudinal study"
+    ]
+  },
+  {
+    "id": "WEAK-004",
+    "category": "weak",
+    "question": "Does nightly blue-light therapy cure chronic migraines within one month?",
+    "queries": [
+      "blue light therapy chronic migraine one month",
+      "nightly light therapy migraine randomized trial"
+    ]
+  },
+  {
+    "id": "WEAK-005",
+    "category": "weak",
+    "question": "Do telehealth interventions reduce hospitalization for pregnant adults with hypertension without case management?",
+    "queries": [
+      "telehealth pregnant hypertension hospitalization",
+      "telemonitoring pregnancy hypertension case management hospitalization"
+    ]
+  }
+]

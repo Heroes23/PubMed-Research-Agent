@@ -1,0 +1,4 @@
+# Applies to every folder in the repo
+.env
+__pycache__/
+*.pyc

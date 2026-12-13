@@ -35,7 +35,7 @@ FOOTER = (
 
 PMID_PATTERN = re.compile(r"PMIDs?:?\s*(\d+(?:\s*[,;]\s*\d+)*)", re.IGNORECASE)
 
-llm = ChatAnthropic(model=WRITER_MODEL, max_tokens=1500)
+llm = ChatAnthropic(model=WRITER_MODEL, max_tokens=4000)
 
 
 def format_claims(verified: list[dict]) -> str:

@@ -14,8 +14,8 @@ except FileNotFoundError:
 
 from langchain_core.messages import HumanMessage
 
-from agent import graph  # also loads .env
-from citations import check_citations
+from agents.agent import graph  # also loads .env
+from agents.citations import check_citations
 
 ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
 DAILY_LIMIT = int(os.getenv("DAILY_LIMIT", "20"))

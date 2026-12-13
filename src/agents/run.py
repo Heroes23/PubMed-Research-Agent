@@ -1,7 +1,7 @@
 """Run the pipeline from the terminal and save the full run.
 
 Usage (from the repo root):
-    python scripts/run.py "Does telehealth help manage hypertension?"
+    python src/agents/run.py "Does telehealth help manage hypertension?"
 
 Every run is saved to data/runs/ so you can build a test set and compare changes.
 """
@@ -9,6 +9,10 @@ Every run is saved to data/runs/ so you can build a test set and compare changes
 import json
 import sys
 from datetime import datetime
+from pathlib import Path
+
+# Put src/ on the import path so `agents` can be found
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from agents.config import RUNS_DIR
 from agents.graph import run_question

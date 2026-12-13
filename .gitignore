@@ -1,4 +1,0 @@
-.env
-.dockerignore
-docker-compose.yml
-dockerfile

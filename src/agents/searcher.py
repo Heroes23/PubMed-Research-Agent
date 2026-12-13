@@ -1,10 +1,12 @@
 """Agent 1: Searcher.
 
 Claude (Haiku) plans up to MAX_SEARCHES PubMed queries.
-Python runs them, then fetches abstracts for the top PMIDs.
+Python runs them, then fetches abstracts for the top PMIDs of every query.
+A failed PubMed request is skipped; the run stops only if all of them fail.
 """
 
 import time
+from itertools import zip_longest
 
 from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import HumanMessage, SystemMessage
@@ -18,7 +20,7 @@ from agents.config import (
     call_tool,
 )
 from agents.state import PipelineState
-from tools import get_abstract, search_pubmed
+from agents.tools import get_abstract, search_pubmed
 
 SYSTEM_PROMPT = f"""You plan PubMed searches for a biomedical research question.
 
@@ -50,31 +52,56 @@ def plan_queries(question: str) -> list[str]:
     return (queries or [question])[:MAX_SEARCHES]
 
 
+def merge_results(search_log: list[dict]) -> list[str]:
+    """Take PMIDs from each search in turn, so every query gets a share of MAX_ABSTRACTS."""
+    pmids: list[str] = []
+    for same_rank in zip_longest(*(search["pmids"] for search in search_log)):
+        for pmid in same_rank:
+            if pmid and pmid not in pmids:
+                pmids.append(pmid)
+    return pmids
+
+
 def searcher_node(state: PipelineState) -> dict:
     question = state["question"]
     queries = plan_queries(question)
+    notes = list(state.get("notes", []))
 
-    # Run each search, collect unique PMIDs in order
     search_log = []
-    pmids: list[str] = []
+    failed_searches = 0
     for query in queries:
-        found = call_tool(search_pubmed, query=query)
+        try:
+            found = call_tool(search_pubmed, query=query)
+        except Exception as error:
+            found = []
+            failed_searches += 1
+            notes.append(f"searcher: search failed for '{query}': {error}")
         time.sleep(REQUEST_DELAY)
-        found = [str(p) for p in (found or [])]
-        search_log.append({"query": query, "pmids": found})
-        for pmid in found:
-            if pmid not in pmids:
-                pmids.append(pmid)
+        search_log.append({"query": query, "pmids": [str(p) for p in (found or [])]})
+
+    # An outage must not be reported to the user as "no evidence"
+    if failed_searches == len(queries):
+        raise RuntimeError("Every PubMed search failed. Check the connection and try again.")
 
     # Fetch abstracts; keep only records that really have abstract text
+    pmids = merge_results(search_log)
+    selected = pmids[:MAX_ABSTRACTS]
     abstracts: dict = {}
-    for pmid in pmids[:MAX_ABSTRACTS]:
-        record = call_tool(get_abstract, pmid=pmid)
+    failed_fetches = 0
+    for pmid in selected:
+        try:
+            record = call_tool(get_abstract, pmid=pmid)
+        except Exception as error:
+            record = None
+            failed_fetches += 1
+            notes.append(f"searcher: could not fetch PMID {pmid}: {error}")
         time.sleep(REQUEST_DELAY)
         if record and record.get("found") and record.get("abstract"):
             abstracts[pmid] = record
 
-    notes = list(state.get("notes", []))
+    if selected and failed_fetches == len(selected):
+        raise RuntimeError("Every PubMed abstract request failed. Check the connection and try again.")
+
     notes.append(
         f"searcher: {len(queries)} queries, {len(pmids)} PMIDs, "
         f"{len(abstracts)} abstracts with text"

@@ -1,7 +1,9 @@
 import os
 import secrets
+import sys
 import threading
 from datetime import date
+from pathlib import Path
 
 import streamlit as st
 
@@ -14,8 +16,13 @@ except FileNotFoundError:
 
 from langchain_core.messages import HumanMessage
 
-from agent import graph  # also loads .env
-from citations import check_citations
+# Put src/ on the import path so `agents` can be found when this file is run directly
+SRC_DIR = str(Path(__file__).resolve().parents[1])
+if SRC_DIR not in sys.path:
+    sys.path.insert(0, SRC_DIR)
+
+from agents.agent import graph  # also loads .env
+from agents.citations import check_citations
 
 ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
 DAILY_LIMIT = int(os.getenv("DAILY_LIMIT", "20"))

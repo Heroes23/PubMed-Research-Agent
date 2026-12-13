@@ -11,6 +11,8 @@ These were manual runs on November 28, 2026, mostly on one question: whether tel
 
 Results varied between runs, including which studies were read.
 
+On December 12, 2026, one telehealth question was run through both paths. The pipeline read 8 abstracts and kept all 8 proposed claims. The chatbot agent used 2 searches and passed the citation check. Claims were not compared with the full papers.
+
 ## Quality issues seen in summaries
 | Issue | Why it matters |
 |---|---|
@@ -37,10 +39,7 @@ There are no automated tests in the repository.
 - [ ] Return the publication year from `get_abstract`
 - [ ] Tighten the rules for population groups and number summaries
 - [ ] Improve the UI
-- [ ] Keep one Streamlit file instead of both `api.py` and `app.py`
-- [ ] Stop tracking `src/__pycache__` and add `__pycache__/` to `.gitignore`
 - [ ] Rename `dockerfile` to `Dockerfile` and confirm a build
-- [ ] Pin package versions
 - [ ] Update the main `README.md`, which still describes the project as planned
 - [ ] Record a demo
 

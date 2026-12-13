@@ -11,8 +11,8 @@ from langchain_core.exceptions import OutputParserException
 from langchain_core.messages import HumanMessage, SystemMessage
 from pydantic import BaseModel, Field
 
-from config import EXTRACTOR_MAX_CLAIMS, EXTRACTOR_MAX_TOKENS, EXTRACTOR_MODEL
-from state import PipelineState
+from agents.config import EXTRACTOR_MAX_CLAIMS, EXTRACTOR_MAX_TOKENS, EXTRACTOR_MODEL
+from agents.state import PipelineState
 
 SYSTEM_PROMPT = f"""You extract evidence from PubMed abstracts to answer a research question.
 

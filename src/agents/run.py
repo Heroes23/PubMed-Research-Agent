@@ -10,8 +10,8 @@ import json
 import sys
 from datetime import datetime
 
-from config import RUNS_DIR
-from graph import run_question
+from agents.config import RUNS_DIR
+from agents.graph import run_question
 
 DEFAULT_QUESTION = "Does telehealth help manage hypertension?"
 

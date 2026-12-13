@@ -10,14 +10,14 @@ from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import HumanMessage, SystemMessage
 from pydantic import BaseModel, Field
 
-from config import (
+from agents.config import (
     MAX_ABSTRACTS,
     MAX_SEARCHES,
     REQUEST_DELAY,
     SEARCHER_MODEL,
     call_tool,
 )
-from state import PipelineState
+from agents.state import PipelineState
 from tools import get_abstract, search_pubmed
 
 SYSTEM_PROMPT = f"""You plan PubMed searches for a biomedical research question.

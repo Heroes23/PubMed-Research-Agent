@@ -10,8 +10,8 @@ import re
 from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import HumanMessage, SystemMessage
 
-from config import WRITER_MODEL
-from state import PipelineState
+from agents.config import WRITER_MODEL
+from agents.state import PipelineState
 
 SYSTEM_PROMPT = """You write a short, careful answer for a biomedical researcher.
 

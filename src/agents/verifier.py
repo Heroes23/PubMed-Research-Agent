@@ -17,7 +17,7 @@ It cannot judge whether a real quote has been interpreted correctly.
 import re
 import unicodedata
 
-from state import PipelineState
+from agents.state import PipelineState
 
 CAUSAL_WORDS = [
     "cause", "causes", "caused", "causing",

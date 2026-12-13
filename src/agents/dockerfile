@@ -5,11 +5,11 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY src/ ./src/
+COPY . ./src/agents/
 
 RUN useradd --create-home appuser
 USER appuser
 
 EXPOSE 8501
 
-CMD ["sh", "-c", "streamlit run src/app.py --server.address=0.0.0.0 --server.port=${PORT:-8501} --server.headless=true"]
+CMD ["sh", "-c", "streamlit run src/agents/api.py --server.address=0.0.0.0 --server.port=${PORT:-8501} --server.headless=true"]

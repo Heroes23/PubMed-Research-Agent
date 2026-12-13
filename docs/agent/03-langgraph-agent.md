@@ -1,6 +1,6 @@
 # 03. LangGraph Agent
 
-The agent is in `src/agent.py`.
+The agent is in `src/agents/agent.py`.
 
 ## Tool calling
 ```python
@@ -38,6 +38,6 @@ Prompt rules guide the model but do not guarantee its behavior.
 
 ## Run it
 ```bash
-python src/agent.py
+python src/agents/agent.py
 ```
-Requires `ANTHROPIC_API_KEY` in a `.env` file in the repo root. The command-line question is set in the `__main__` block of `agent.py`.
+Requires `ANTHROPIC_API_KEY` in `src/agents/.env`. The command-line question is set in the `__main__` block of `agent.py`.

@@ -1,17 +1,23 @@
 # Importing Libraries: 
 import json
+import sys
 import time
 from pathlib import Path
 from dotenv import load_dotenv
 from langchain_anthropic import ChatAnthropic
 from langchain_core.messages import HumanMessage, SystemMessage, ToolMessage
 from langgraph.graph import END, START, MessagesState, StateGraph
-from citations import check_citations
 
-from tools import get_abstract, search_pubmed
+# Put src/ on the import path so `agents` can be found when this file is run directly
+SRC_DIR = str(Path(__file__).resolve().parents[1])
+if SRC_DIR not in sys.path:
+    sys.path.insert(0, SRC_DIR)
 
-# Load the API key from .env in the repo root
-load_dotenv(Path(__file__).resolve().parent.parent / ".env")
+from agents.citations import check_citations
+from agents.tools import get_abstract, search_pubmed
+
+# Load the API key from .env in this folder
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 MAX_SEARCHES = 3
 

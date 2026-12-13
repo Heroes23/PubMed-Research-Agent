@@ -1,10 +1,11 @@
 # 05. Streamlit Chatbot
 
-The live chatbot is `src/api.py`. It imports the LangGraph agent directly, so no separate API server is needed.
+The live chatbot is `src/agents/api.py`. It imports the LangGraph agent directly, so no separate API server is needed.
 
 ## Features
 | Feature | How it works |
 |---|---|
+| Example questions | Buttons shown on an empty chat |
 | Chat input | `st.chat_input`, up to 500 characters |
 | Chat display | `st.session_state.chat` |
 | Agent memory | `st.session_state.history`, including tool results |
@@ -26,7 +27,6 @@ Each question, including a follow-up, can use up to 3 new searches.
 
 ## UI ideas (not in the current code)
 - Shorter header, with extra detail in the sidebar
-- Example question buttons
 - Clickable PMID links
 - A color theme in `.streamlit/config.toml`
 - Progress messages showing searches and abstracts read

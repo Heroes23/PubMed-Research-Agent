@@ -14,8 +14,8 @@ except FileNotFoundError:
 
 from langchain_core.messages import HumanMessage
 
-from agent import graph  # also loads .env
-from citations import check_citations
+from agents.agent import graph  # also loads .env
+from agents.citations import check_citations
 
 ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
 DAILY_LIMIT = int(os.getenv("DAILY_LIMIT", "20"))
@@ -60,7 +60,7 @@ if not st.session_state.get("allowed"):
             st.session_state.allowed = True
             st.rerun()
         st.error("Invalid access code.")
-    st.stop() 
+    st.stop()
 
 if "chat" not in st.session_state:
     reset_chat()

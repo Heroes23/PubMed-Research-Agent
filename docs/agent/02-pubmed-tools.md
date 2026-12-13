@@ -1,6 +1,6 @@
 # 02. PubMed Tools
 
-Both tools are in `src/tools.py`. They call the PubMed E-utilities API and use LangChain's `@tool` decorator.
+Both tools are in `src/agents/tools.py`. They call the PubMed E-utilities API and use LangChain's `@tool` decorator.
 
 | Tool | Input | Output | Endpoint | Response format |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Both tools are in `src/tools.py`. They call the PubMed E-utilities API and use L
 ## Example
 Run from the `src` folder:
 ```python
-from tools import get_abstract, search_pubmed
+from agents.tools import get_abstract, search_pubmed
 
 pmids = search_pubmed.invoke({"query": "telehealth hypertension management"})
 print(pmids)
@@ -26,7 +26,7 @@ print(get_abstract.invoke({"pmid": pmids[0]}))
 ## Test it
 From the repo root:
 ```bash
-python src/tools.py
+python src/agents/tools.py
 ```
 During the build, the search returned five PMIDs. For the first one (`36357066`, "Telehealth and Hypertension Management."), `get_abstract` returned the title and abstract. Search results can change over time.
 

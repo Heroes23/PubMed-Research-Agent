@@ -1,14 +1,14 @@
 # 07. Docker
 
-**Status:** the container files are in the repo. A successful image build and container run have **not been confirmed**. The live Streamlit app does not use Docker.
+**Status:** the image build and a database-backed RAG smoke test inside the container have been confirmed. The full interactive Streamlit container workflow has not been tested. The live Streamlit app does not use Docker.
 
-All container files are in `src/agents/`, which is also the build context.
+Container files live in `src/agents/`. The build context must be the repository root because the Dockerfile copies both `src/agents/` and `src/rag/`.
 
 ## Files
 | File | Purpose |
 |---|---|
 | `dockerfile` | Steps to build the image |
-| `.dockerignore` | Keeps `.env`, Git data and cache files out of the build |
+| `../../.dockerignore` | Keeps `.env`, Git data and cache files out of the repository-root build context |
 | `docker-compose.yml` | Saves the run settings |
 
 ## What the dockerfile does
@@ -34,11 +34,13 @@ docker compose -f src/agents/docker-compose.yml down
 
 Without Compose:
 ```bash
-docker build -t pubmed-research-agent src/agents
+docker build -f src/agents/dockerfile -t pubmed-research-agent .
 docker run --rm --env-file src/agents/.env -p 127.0.0.1:8501:8501 pubmed-research-agent
 ```
 
 Secrets are passed in when the container runs. They are not built into the image. For `docker run --env-file`, do not put quotes around values.
+
+RAG is required by default, and the `pgvector` host in `.env.example` exists only on the Compose network. Without Compose, set `RAG_DATABASE_URL` in `src/agents/.env` to a database the container can reach, or set `RAG_REQUIRED=false` to answer from full abstracts. Otherwise every question fails with "The evidence database is unavailable".
 
 ## Image vs container
 An **image** is the packaged app. A **container** is a running copy of it.

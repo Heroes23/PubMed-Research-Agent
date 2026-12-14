@@ -10,6 +10,7 @@ services:
     environment:
       RAG_DATABASE_URL: postgresql://pubmed:pubmed@pgvector:5432/pubmed_rag
       RAG_TOP_K: "20"
+      RAG_REQUIRED: "true"
     depends_on:
       pgvector:
         condition: service_healthy

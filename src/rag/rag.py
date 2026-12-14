@@ -3,6 +3,7 @@
 import os
 import re
 from dataclasses import dataclass
+from functools import lru_cache
 from pathlib import Path
 from typing import Iterable, Protocol
 
@@ -78,8 +79,13 @@ class SentenceTransformerEmbedder:
         return [vector.tolist() for vector in vectors]
 
 
+@lru_cache(maxsize=1)
+def _default_embedder() -> Embedder:
+    return SentenceTransformerEmbedder()
+
+
 def get_embedder(embedder: Embedder | None = None) -> Embedder:
-    return embedder or SentenceTransformerEmbedder()
+    return embedder if embedder is not None else _default_embedder()
 
 
 def _abstract_records(abstracts: dict | Iterable[dict]) -> Iterable[dict]:

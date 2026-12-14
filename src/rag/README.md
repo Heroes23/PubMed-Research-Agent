@@ -1,6 +1,6 @@
 # PubMed RAG
 
-This folder contains the local retrieval layer for PubMed abstracts. It retrieves exact sentences for an Extractor, but it does not call Claude or verify scientific claims.
+This folder contains the retrieval layer used by the LangGraph PubMed agent. It retrieves exact sentences for the Extractor; the Verifier checks quotes against the original abstracts, and this module does not call Claude or make scientific claims.
 
 ## Current retrieval contract
 
@@ -23,20 +23,16 @@ The returned text must be a substring of the original abstract for the same PMID
 
 `top_k=20` is a maximum, not an assertion that exactly 20 sentences exist or are relevant. The current implementation performs direct pgvector cosine-distance ranking. It does not rerank or filter candidates before output.
 
-## Proposed downstream contract
-
-The following split is a proposed implementation direction, not a completed integration:
+## Downstream contract
 
 ```text
-Retriever: first-stage top 20–50 candidates
-  -> reranker or relevance filter
-  -> 5–8 evidence sentences
-  -> Extractor
+Retriever: up to RAG_TOP_K exact sentences (default 20)
+    -> Extractor
   -> Verifier
   -> Writer
 ```
 
-Final candidate counts, reranking, per-PMID limits, and weak-evidence behavior remain pending testing.
+There is no reranker or relevance threshold yet. If retrieval completes with zero candidates, the Extractor receives no abstracts; it does not silently fall back to the full abstracts. RAG is required by default: if the database URL is missing, the database cannot be reached, or embedding fails, the question fails with `RagUnavailableError`. Full-abstract fallback happens only when `RAG_REQUIRED=false` is set explicitly, for local work without a database.
 
 ## How the pieces fit together
 
@@ -49,18 +45,19 @@ PubMed search
   -> pgvector sentence index
   -> question embedding
   -> PMID-filtered top-k retrieval
-  -> Extractor (pending integration)
-  -> Verifier (pending integration)
-  -> Writer (pending integration)
+    -> Extractor receives retrieved sentences
+    -> Verifier checks quotes against original abstracts
+    -> Writer uses verified claims
 ```
 
-This implementation is isolated from the MCP server and LangGraph agent branches. It has no dependency on an Anthropic API key.
+The RAG package itself has no dependency on an Anthropic API key. The complete agent pipeline uses the configured Anthropic models for extraction and writing.
 
 ## Files
 
 - `rag.py`: sentence splitting, embedding, pgvector indexing, and PMID-filtered retrieval.
 - `metrics.py`: precision@k, recall@k, exact-text rate, PMID scope, and source diversity metrics.
 - `test_rag.py`: unit tests for exact text, offsets, metrics, and PMID filtering.
+- `test_integration.py`: agent conversation and RAG fallback/evidence-selection contracts.
 - `evaluate.py`: live PubMed plus pgvector retrieval evaluation runner.
 - `docker-compose.yml`: local PostgreSQL 17 and pgvector container.
 - `requirements.txt`: RAG-specific Python dependencies.
@@ -183,8 +180,7 @@ The evaluator counts `direct`, `indirect`, and `null` as relevant; `context` is 
 - Sentence versus two-sentence chunk comparison
 - Per-PMID diversity limits
 - Weak-evidence fallback behavior
-- Extractor integration and quote-quality test
-- Verifier integration and exact-quote test
+- Semantic-quality evaluation on the production SentenceTransformer model
 - Full Claude Writer test
 - Final-answer citation and unsupported-claim evaluation
 - Databricks/Delta Lake migration decision

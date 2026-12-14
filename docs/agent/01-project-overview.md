@@ -14,20 +14,21 @@ Take a healthcare research question, find studies on PubMed, read their abstract
 
 ## Architecture
 ```text
-User -> Streamlit chat (api.py) -> LangGraph agent (agent.py) <-> Claude
-                                          |
-                                          v
-                                  tools (tools.py) <-> PubMed E-utilities
+User -> Streamlit chat (api.py) -> multi-agent pipeline (graph.py)
+          searcher -> rag (pgvector) -> extractor -> verifier -> writer
 
-Summary -> citation check (citations.py) -> chat page
+Answer -> citation check (citations.py) -> chat page
 ```
+
+The original single agent (`agent.py`) still runs from the command line, but the chatbot no longer uses it.
 
 ## Files
 | File | Purpose |
 |---|---|
 | `src/agents/tools.py` | PubMed tools |
-| `src/agents/agent.py` | LangGraph agent and command-line run |
+| `src/agents/agent.py` | Original single LangGraph agent, command-line run only |
 | `src/agents/citations.py` | Citation check |
+| `src/agents/conversation.py` | Builds the follow-up question text and the shorter RAG retrieval text |
 | `src/agents/api.py` | Streamlit chatbot, used by the live app and Docker |
 | `src/agents/requirements.txt` | Python packages, with pinned versions |
 | `src/agents/dockerfile`, `.dockerignore`, `docker-compose.yml` | Container setup |
@@ -39,11 +40,11 @@ Summary -> citation check (citations.py) -> chat page
 Everything this agent needs to run is in `src/agents/`, so other agents can have their own folders.
 
 ## Multi-agent pipeline
-A second way to answer a question. It runs from the command line; the chatbot does not use it.
+The chatbot answers every question with this pipeline. It also runs from the command line.
 
 ```text
-searcher -> extractor -> verifier -> writer
-    |__ no abstracts found _______________^
+searcher -> rag -> extractor -> verifier -> writer
+    |__ no abstracts found ______________________^
 ```
 
 | File | Purpose |
@@ -51,8 +52,9 @@ searcher -> extractor -> verifier -> writer
 | `run.py` | Runs one question and saves the run to `data/runs/` |
 | `graph.py` | Connects the steps |
 | `searcher.py` | Claude plans up to 3 queries; Python fetches up to 8 abstracts, taking from each query in turn |
-| `extractor.py` | Claude returns up to 8 claims, each with a quote and PMID |
-| `verifier.py` | Python checks each quote and PMID against the retrieved abstracts |
+| `retrieval.py` | RAG node: indexes the abstracts' sentences in pgvector and keeps the top `RAG_TOP_K` for the question. Named so it does not shadow the `src/rag/` package |
+| `extractor.py` | Claude returns up to 8 claims, each with a quote and PMID, from the retrieved sentences |
+| `verifier.py` | Python checks each quote and PMID against the full retrieved abstracts |
 | `writer.py` | Claude writes the answer from verified claims only |
 | `state.py`, `config.py` | Shared state, models and limits |
 

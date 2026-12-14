@@ -30,7 +30,11 @@ def parse_rag_required(value: str | None) -> bool:
 # Required by default: if the database or embedding step fails, the question fails.
 # Set RAG_REQUIRED=false only for local work without a database (falls back to full abstracts).
 RAG_REQUIRED = parse_rag_required(os.getenv("RAG_REQUIRED"))
-RAG_CONNECT_TIMEOUT = 10  # seconds; an unreachable database must not hang the app's global lock
+# The app serves one question at a time under a global lock, so a slow, locked or
+# unreachable database must fail fast instead of blocking every other visitor.
+RAG_CONNECT_TIMEOUT = 10  # seconds to establish the connection
+RAG_STATEMENT_TIMEOUT = "15s"  # longest any single query may run
+RAG_LOCK_TIMEOUT = "5s"  # longest any query may wait for a table lock
 
 logger = logging.getLogger(__name__)
 
@@ -49,6 +53,18 @@ def check_rag_configured() -> None:
     """Fail before any Claude or PubMed call when required RAG has no database URL."""
     if RAG_REQUIRED and not os.getenv("RAG_DATABASE_URL"):
         raise RagUnavailableError("RAG_DATABASE_URL is not configured (RAG is required)")
+
+
+def _limit_transaction(connection) -> None:
+    """Apply query and lock timeouts to the transaction that is starting.
+
+    SET LOCAL (rather than a connection option) is scoped to one transaction, so
+    it also works behind connection poolers such as PgBouncer, which can reject
+    startup options or hand each transaction to a different server connection.
+    """
+    with connection.cursor() as cursor:
+        cursor.execute(f"SET LOCAL statement_timeout = '{RAG_STATEMENT_TIMEOUT}'")
+        cursor.execute(f"SET LOCAL lock_timeout = '{RAG_LOCK_TIMEOUT}'")
 
 
 def abstracts_for_extraction(state: PipelineState) -> dict:
@@ -100,7 +116,9 @@ def rag_node(state: PipelineState) -> dict:
 
     try:
         with psycopg.connect(database_url, connect_timeout=RAG_CONNECT_TIMEOUT) as connection:
+            _limit_transaction(connection)  # index_abstracts commits, ending this transaction
             indexed = index_abstracts(abstracts, connection=connection)
+            _limit_transaction(connection)
             candidates = retrieve_sentences(
                 # The full question can carry chat history, which would swamp the
                 # embedding (the model truncates at 256 tokens), so use the short form

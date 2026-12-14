@@ -107,12 +107,25 @@ def test_retrieval_question_puts_current_question_first_without_answers():
 def test_rag_node_embeds_rag_question_not_chat_history(monkeypatch):
     seen = {}
 
+    class FakeCursor:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def execute(self, sql):
+            seen.setdefault("sql", []).append(sql)
+
     class FakeConnection:
         def __enter__(self):
             return self
 
         def __exit__(self, *exc):
             return False
+
+        def cursor(self):
+            return FakeCursor()
 
     def fake_connect(url, **kwargs):
         seen["connect_timeout"] = kwargs.get("connect_timeout")
@@ -136,6 +149,9 @@ def test_rag_node_embeds_rag_question_not_chat_history(monkeypatch):
 
     assert seen["question"] == "What about pregnancy?\nDoes telehealth help hypertension?"
     assert seen["connect_timeout"] == agent_retrieval.RAG_CONNECT_TIMEOUT
+    # Query and lock timeouts are set for both the indexing and the retrieval transaction
+    assert sum("SET LOCAL statement_timeout" in sql for sql in seen["sql"]) == 2
+    assert sum("SET LOCAL lock_timeout" in sql for sql in seen["sql"]) == 2
     assert result["rag_succeeded"] is True
     assert result["rag_abstracts"]["123"]["abstract"] == "Blood pressure improved."
 

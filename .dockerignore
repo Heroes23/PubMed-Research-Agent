@@ -3,9 +3,11 @@
 **/venv
 **/__pycache__
 **/*.py[cod]
-.env
-.env.*
-!src/agents/.env.example
+# Secrets: the build context is the repo root, so match .env files in every folder
+**/.env
+**/.env.*
+!**/.env.example
+**/.streamlit/secrets.toml
 **/.pytest_cache
 **/.ruff_cache
 **/node_modules

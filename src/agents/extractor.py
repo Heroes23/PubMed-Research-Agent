@@ -12,6 +12,7 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from pydantic import BaseModel, Field
 
 from agents.config import EXTRACTOR_MAX_CLAIMS, EXTRACTOR_MAX_TOKENS, EXTRACTOR_MODEL
+from agents.retrieval import abstracts_for_extraction
 from agents.state import PipelineState
 
 SYSTEM_PROMPT = f"""You extract evidence from PubMed abstracts to answer a research question.
@@ -80,7 +81,7 @@ def run_extraction(messages):
 
 
 def extractor_node(state: PipelineState) -> dict:
-    abstracts = state.get("abstracts", {})
+    abstracts = abstracts_for_extraction(state)
     user_message = (
         f"Question: {state['question']}\n\nAbstracts:\n\n{format_abstracts(abstracts)}"
     )

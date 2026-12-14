@@ -1,7 +1,10 @@
+import json
+import logging
 import os
 import secrets
 import sys
 import threading
+import traceback
 from datetime import date
 from pathlib import Path
 
@@ -14,15 +17,27 @@ try:
 except FileNotFoundError:
     pass  # running locally with .env
 
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 
 # Put src/ on the import path so `agents` can be found when this file is run directly
 SRC_DIR = str(Path(__file__).resolve().parents[1])
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-from agents.agent import graph  # also loads .env
 from agents.citations import check_citations
+from agents.conversation import question_with_history, retrieval_question
+from agents.graph import run_question  # RAG-integrated LangGraph pipeline
+from agents.retrieval import RagUnavailableError, rag_notice
+
+# Send pipeline warnings (e.g. RAG fallback) to stderr, which is the Streamlit Cloud app log.
+# Streamlit reruns this script on every interaction, so add the handler only once.
+_agents_logger = logging.getLogger("agents")
+if not _agents_logger.handlers:
+    _handler = logging.StreamHandler()
+    _handler.setFormatter(logging.Formatter("%(asctime)s %(levelname)s %(name)s: %(message)s"))
+    _agents_logger.addHandler(_handler)
+    _agents_logger.setLevel(logging.INFO)
+    _agents_logger.propagate = False
 
 ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
 DAILY_LIMIT = int(os.getenv("DAILY_LIMIT", "20"))
@@ -35,13 +50,30 @@ def shared_usage() -> dict:
     return {"lock": threading.Lock(), "day": date.today(), "count": 0}
 
 
-def run_agent(question: str, history: list) -> tuple[str, list]:
-    """Run the agent with earlier messages so follow-up questions work."""
-    state = graph.invoke(
-        {"messages": history + [HumanMessage(content=question)], "search_count": 0},
-        {"recursion_limit": 50},
+def run_agent(question: str, history: list) -> tuple[str, list, str]:
+    """Run the RAG-integrated agent; return the answer, a citation-checkable history,
+    and a notice to show (kept out of the history) if RAG_REQUIRED=false and RAG fell back."""
+    state = run_question(
+        question_with_history(question, history),
+        rag_question=retrieval_question(question, history),
     )
-    return str(state["messages"][-1].text), state["messages"]
+    answer = str(state.get("answer", "No answer was produced."))
+
+    citation_history = list(history)
+    citation_history.append(HumanMessage(content=question))
+
+    retrieved = state.get("rag_abstracts") or state.get("abstracts", {})
+    for pmid, record in retrieved.items():
+        citation_history.append(
+            ToolMessage(
+                content=json.dumps({**record, "pmid": str(pmid)}),
+                tool_call_id=f"rag-{pmid}",
+                status="success",
+            )
+        )
+
+    citation_history.append(AIMessage(content=answer))
+    return answer, citation_history, rag_notice(state)
 
 
 def reset_chat() -> None:
@@ -138,9 +170,17 @@ if question:
         with st.chat_message("assistant", avatar=AVATARS["assistant"]):
             try:
                 with st.spinner("Searching PubMed and reading abstracts..."):
-                    answer, history = run_agent(question, st.session_state.history)
-            except Exception as error:
-                print(f"Agent run failed: {error!r}")
+                    answer, history, notice = run_agent(question, st.session_state.history)
+            except RagUnavailableError:
+                # Full traceback, including the database or embedding cause, goes to the app logs
+                traceback.print_exc()
+                st.error(
+                    "The evidence database is unavailable right now, so no answer was produced. "
+                    "Please try again later."
+                )
+                st.stop()
+            except Exception:
+                traceback.print_exc()
                 st.error("Something went wrong. Please try again.")
                 st.stop()
 
@@ -151,6 +191,8 @@ if question:
                 answer += "\n\n*Citation check: abstracts were retrieved for all detected PMIDs. Claims are not verified.*"
             else:
                 answer += "\n\n*Citation check failed. Abstracts not retrieved for: " + ", ".join(report["not_retrieved"]) + "*"
+            if notice:
+                answer += "\n\n" + notice
             st.markdown(answer)
     finally:
         usage["lock"].release()

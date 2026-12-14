@@ -1,0 +1,13 @@
+**/.git
+**/.venv
+**/venv
+**/__pycache__
+**/*.py[cod]
+# Secrets: the build context is the repo root, so match .env files in every folder
+**/.env
+**/.env.*
+!**/.env.example
+**/.streamlit/secrets.toml
+**/.pytest_cache
+**/.ruff_cache
+**/node_modules

@@ -1,6 +1,6 @@
 # 04. Citation Check
 
-The check is in `src/citations.py`.
+The check is in `src/agents/citations.py`.
 
 ## How it works
 1. A regular expression finds PMIDs written after `PMID` or `PMIDs`.

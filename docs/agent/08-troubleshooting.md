@@ -14,8 +14,8 @@ The likely cause was running a Python environment that did not have the packages
 
 ```bash
 conda activate zaed_sessions_11
-python -m pip install -r requirements.txt
-python -m streamlit run src/api.py
+python -m pip install -r src/agents/requirements.txt
+python -m streamlit run src/agents/api.py
 ```
 
 ## Debugging the connection error

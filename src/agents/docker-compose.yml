@@ -1,6 +1,8 @@
 services:
   chatbot:
-    build: .
+    build:
+      context: .
+      dockerfile: dockerfile
     image: pubmed-research-agent
     env_file:
       - .env

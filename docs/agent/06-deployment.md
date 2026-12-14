@@ -7,7 +7,7 @@
 | `APP_ACCESS_CODE` | Unlocks the chat |
 | `DAILY_LIMIT` | Questions allowed per day |
 
-**Never commit real values.** Locally they go in `.env`, which `.gitignore` excludes.
+**Never commit real values.** Locally they go in `src/agents/.env`, which `src/agents/.gitignore` excludes. That rule covers only `src/agents/`.
 
 `.env` format:
 ```
@@ -27,8 +27,8 @@ DAILY_LIMIT = "20"
 From the repo root:
 ```bash
 conda activate zaed_sessions_11
-python -m pip install -r requirements.txt
-python -m streamlit run src/api.py
+python -m pip install -r src/agents/requirements.txt
+python -m streamlit run src/agents/api.py
 ```
 
 ## Streamlit Community Cloud
@@ -36,10 +36,11 @@ python -m streamlit run src/api.py
 |---|---|
 | Repository | `Heroes23/PubMed-Research-Agent` |
 | Branch | `main` |
-| Main file | `src/api.py` |
+| Main file | `src/agents/api.py` |
 | URL | https://pubmedresearchagent01.streamlit.app/ |
 
-- `requirements.txt` must be on GitHub, so the packages get installed.
+- `src/agents/requirements.txt` must be on GitHub, so the packages get installed. Community Cloud looks in the main file's folder first.
+- If the app was deployed with `src/api.py` as its main file, it has to be set up again with the new path. Copy the secrets first.
 - Find secrets at share.streamlit.io: the menu next to the app, then Settings, then Secrets.
 - After changing secrets, reboot the app if it still uses old values.
 
@@ -53,4 +54,4 @@ git push
 ## Note
 Free apps can go to sleep after a period without traffic. Check Streamlit's current terms.
 
-`requirements.txt` has no version numbers, so a later rebuild can install newer releases. Pinning versions is a next step.
+`requirements.txt` pins the main packages, so a rebuild installs the same versions. Their own dependencies can still change.

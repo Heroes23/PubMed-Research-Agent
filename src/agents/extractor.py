@@ -80,7 +80,7 @@ def run_extraction(messages):
 
 
 def extractor_node(state: PipelineState) -> dict:
-    abstracts = state.get("abstracts", {})
+    abstracts = state.get("rag_abstracts") or state.get("abstracts", {})
     user_message = (
         f"Question: {state['question']}\n\nAbstracts:\n\n{format_abstracts(abstracts)}"
     )

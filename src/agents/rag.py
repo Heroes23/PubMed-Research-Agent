@@ -1,10 +1,17 @@
 """Optional RAG retrieval node for the agent LangGraph pipeline."""
 
 import os
+from pathlib import Path
+
+from dotenv import load_dotenv
 
 from agents.state import PipelineState
 
 
+AGENT_DIR = Path(__file__).resolve().parent
+ROOT = AGENT_DIR.parents[1]
+load_dotenv(ROOT / ".env")
+load_dotenv(AGENT_DIR / ".env")
 RAG_TOP_K = int(os.getenv("RAG_TOP_K", "20"))
 
 

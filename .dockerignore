@@ -1,0 +1,11 @@
+**/.git
+**/.venv
+**/venv
+**/__pycache__
+**/*.py[cod]
+.env
+.env.*
+!src/agents/.env.example
+**/.pytest_cache
+**/.ruff_cache
+**/node_modules

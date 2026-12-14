@@ -1,8 +1,6 @@
 # Environment variables and secrets
 .env
 .dockerignore
-docker-compose.yml
-dockerfile
 __pycache__/
 *.py[cod]
 

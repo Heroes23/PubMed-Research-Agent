@@ -1,3 +1,4 @@
+import json
 import os
 import secrets
 import sys
@@ -14,15 +15,15 @@ try:
 except FileNotFoundError:
     pass  # running locally with .env
 
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 
 # Put src/ on the import path so `agents` can be found when this file is run directly
 SRC_DIR = str(Path(__file__).resolve().parents[1])
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-from agents.agent import graph  # also loads .env
 from agents.citations import check_citations
+from agents.graph import run_question  # RAG-integrated LangGraph pipeline
 
 ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
 DAILY_LIMIT = int(os.getenv("DAILY_LIMIT", "20"))
@@ -36,12 +37,25 @@ def shared_usage() -> dict:
 
 
 def run_agent(question: str, history: list) -> tuple[str, list]:
-    """Run the agent with earlier messages so follow-up questions work."""
-    state = graph.invoke(
-        {"messages": history + [HumanMessage(content=question)], "search_count": 0},
-        {"recursion_limit": 50},
-    )
-    return str(state["messages"][-1].text), state["messages"]
+    """Run the RAG-integrated agent and return a citation-checkable history."""
+    state = run_question(question)
+    answer = str(state.get("answer", "No answer was produced."))
+
+    citation_history = list(history)
+    citation_history.append(HumanMessage(content=question))
+
+    retrieved = state.get("rag_abstracts") or state.get("abstracts", {})
+    for pmid, record in retrieved.items():
+        citation_history.append(
+            ToolMessage(
+                content=json.dumps({**record, "pmid": str(pmid)}),
+                tool_call_id=f"rag-{pmid}",
+                status="success",
+            )
+        )
+
+    citation_history.append(AIMessage(content=answer))
+    return answer, citation_history
 
 
 def reset_chat() -> None:

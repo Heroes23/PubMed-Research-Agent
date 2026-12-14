@@ -32,17 +32,19 @@ RAG_TOP_K = "20"
 
 The RAG database is separate from Streamlit Community Cloud. Provision an externally reachable PostgreSQL database with the pgvector extension enabled, use a database role that can create and update `rag_sentences`, and require TLS for the connection. Put its connection URL in Streamlit Secrets; never commit the real URL. The app creates and updates the sentence table as questions are answered.
 
-RAG is required by default. If `RAG_DATABASE_URL` is missing, the database cannot be reached, or the embedding step fails, the question fails: the chat shows "The evidence database is unavailable right now, so no answer was produced", and the full error, with its cause, goes to the app logs. No answer is written from the full abstracts instead.
+RAG is required by default. If `RAG_DATABASE_URL` is missing, the database cannot be reached, or the embedding step fails, the question fails: the chat shows "The evidence database is unavailable right now, so no answer was produced", and the full error, with its cause, goes to the app logs. The same happens if a database query runs longer than 15 seconds or waits more than 5 seconds for a lock, so a slow database cannot block the app (which answers one question at a time). No answer is written from the full abstracts instead.
 
 To work locally without a database, set `RAG_REQUIRED=false` in `src/agents/.env`. The app then falls back to the full abstracts, logs the failure, and adds a note to the answer saying RAG was unavailable. Any value other than `false`, `0`, `no` or `off` keeps RAG required, so a typo cannot turn it off.
 
 ## Run locally
-From the repo root:
+RAG is required, so start the local pgvector database first, or every question fails. From the repo root:
 ```bash
+docker compose -f src/rag/docker-compose.yml up -d
 conda activate zaed_sessions_11
 python -m pip install -r src/agents/requirements.txt
 python -m streamlit run src/agents/api.py
 ```
+In `src/agents/.env`, set `RAG_DATABASE_URL=postgresql://pubmed:pubmed@127.0.0.1:5433/pubmed_rag`. The `pgvector` host in `.env.example` works only inside Docker Compose. To run without a database, set `RAG_REQUIRED=false` instead.
 
 ## Streamlit Community Cloud
 | Setting | Value |

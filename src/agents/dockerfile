@@ -2,10 +2,13 @@ FROM python:3.11-slim
 
 WORKDIR /app
 
-COPY requirements.txt .
+COPY src/agents/requirements.txt ./requirements.txt
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY . ./src/agents/
+COPY src/agents ./src/agents
+COPY src/rag ./src/rag
+
+ENV PYTHONPATH=/app/src:/app/src/rag
 
 RUN useradd --create-home appuser
 USER appuser

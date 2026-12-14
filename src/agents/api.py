@@ -23,6 +23,7 @@ if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
 from agents.citations import check_citations
+from agents.conversation import question_with_history
 from agents.graph import run_question  # RAG-integrated LangGraph pipeline
 
 ACCESS_CODE = os.getenv("APP_ACCESS_CODE")
@@ -38,7 +39,7 @@ def shared_usage() -> dict:
 
 def run_agent(question: str, history: list) -> tuple[str, list]:
     """Run the RAG-integrated agent and return a citation-checkable history."""
-    state = run_question(question)
+    state = run_question(question_with_history(question, history))
     answer = str(state.get("answer", "No answer was produced."))
 
     citation_history = list(history)

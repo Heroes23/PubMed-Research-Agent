@@ -8,6 +8,7 @@
 | Cloud `ModuleNotFoundError` for LangChain | `requirements.txt` was not on GitHub | Commit and push it |
 | No access code screen on the live app | The code for it was commented out | Uncomment it and push |
 | `AnthropicConnectionError` with `LocalProtocolError` | See below | See below |
+| Chat says "The evidence database is unavailable right now" | RAG is required by default, and `RAG_DATABASE_URL` is missing, the database is unreachable, or the embedding model failed to load | Read the `RagUnavailableError` traceback in the app logs; its cause names the real error. Check the secret, the database's network access and the `vector` extension. For local work without a database, set `RAG_REQUIRED=false` |
 
 ## Local `ModuleNotFoundError: langchain_core`
 The likely cause was running a Python environment that did not have the packages. A later terminal prompt showed `(base)` instead of the project environment. A local fix was not confirmed.

@@ -1,4 +1,5 @@
 from rag import split_abstract_sentences
+from rag import rag as rag_module
 from rag.metrics import (
     exact_text_rate,
     pmid_scope_rate,
@@ -34,6 +35,28 @@ def test_sentence_offsets_handle_newlines():
 
 def test_empty_abstract_has_no_sentences():
     assert split_abstract_sentences("") == []
+
+
+def test_default_embedder_is_cached_per_process(monkeypatch):
+    calls = []
+
+    class StubEmbedder:
+        pass
+
+    def create_embedder():
+        calls.append(True)
+        return StubEmbedder()
+
+    monkeypatch.setattr(rag_module, "SentenceTransformerEmbedder", create_embedder)
+    rag_module._default_embedder.cache_clear()
+    try:
+        first = rag_module.get_embedder()
+        second = rag_module.get_embedder()
+    finally:
+        rag_module._default_embedder.cache_clear()
+
+    assert first is second
+    assert len(calls) == 1
 
 
 def test_precision_recall_and_pmid_metrics():

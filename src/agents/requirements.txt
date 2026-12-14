@@ -1,3 +1,6 @@
+# CPU-only torch on Linux (Streamlit Cloud, Docker): the default Linux wheel adds several GB
+# of CUDA packages. This page lists only torch wheels, so every other package still comes from PyPI.
+--find-links https://download.pytorch.org/whl/cpu/torch/
 streamlit==1.57.0
 langchain-core==1.4.0
 langchain-anthropic==1.4.3
@@ -8,3 +11,5 @@ starlette==0.52.1
 psycopg[binary]==3.3.2
 pgvector==0.4.2
 sentence-transformers==5.2.0
+torch==2.15.0+cpu; sys_platform == "linux"
+torch==2.15.0; sys_platform != "linux"

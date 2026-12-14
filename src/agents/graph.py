@@ -1,4 +1,4 @@
-"""Connect the Searcher, optional RAG retriever, Extractor, Verifier and Writer.
+"""Connect the Searcher, RAG retriever (required by default), Extractor, Verifier and Writer.
 
 START -> searcher -> rag -> extractor -> verifier -> writer -> END
                  \\__ (no abstracts found) ______________/
@@ -7,7 +7,7 @@ START -> searcher -> rag -> extractor -> verifier -> writer -> END
 from langgraph.graph import END, START, StateGraph
 
 from agents.extractor import extractor_node
-from agents.rag import rag_node
+from agents.retrieval import check_rag_configured, rag_node
 from agents.searcher import searcher_node
 from agents.state import PipelineState
 from agents.verifier import verifier_node
@@ -41,5 +41,8 @@ def build_graph():
 graph = build_graph()
 
 
-def run_question(question: str) -> PipelineState:
-    return graph.invoke({"question": question})
+def run_question(question: str, rag_question: str | None = None) -> PipelineState:
+    # A missing database URL is known up front, so fail before spending Claude and PubMed calls
+    check_rag_configured()
+    exact_question = rag_question or question
+    return graph.invoke({"question": question, "rag_question": exact_question})

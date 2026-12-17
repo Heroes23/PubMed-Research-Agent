@@ -1,6 +1,6 @@
+# Applies to every folder in the repo
 .env
-.dockerignore
-docker-compose.yml
-dockerfile
+__pycache__/
+*.pyc
 
 # Test Edit for Webhook

@@ -43,7 +43,7 @@ class RagUnavailableError(RuntimeError):
     """RAG is required but could not run (missing URL, database or embedding failure)."""
 
 RAG_FALLBACK_NOTICE = (
-    "*Note: evidence retrieval (RAG) was unavailable for this question, so the answer was "
+    "*Note: evidence retrieval was unavailable for this question, so the answer was "
     "written from the full abstracts instead of the most relevant sentences. "
     "The error has been logged.*"
 )
@@ -79,6 +79,27 @@ def rag_notice(state: PipelineState) -> str:
     return RAG_FALLBACK_NOTICE if state.get("rag_error") else ""
 
 
+def rag_caption(state: PipelineState) -> str:
+    """User-facing line showing what evidence the Extractor read (RAG is not named)."""
+    n_abstracts = len(state.get("abstracts") or {})
+    if state.get("rag_succeeded"):
+        n_sentences = len(state.get("rag_candidates") or [])
+        n_used = len(state.get("rag_abstracts") or {})
+        return (
+            f"Evidence retrieval: {n_sentences} sentence{'s' if n_sentences != 1 else ''} "
+            f"from {n_used} of {n_abstracts} abstract{'s' if n_abstracts != 1 else ''}"
+        )
+    if "abstracts" in state and not n_abstracts:
+        return "Evidence retrieval: no abstracts found"
+    # `use_rag is False` is the DEV ONLY sidebar toggle; remove that part with the toggle
+    if state.get("rag_error") or state.get("use_rag") is False:
+        return (
+            f"Evidence retrieval: full text of {n_abstracts} "
+            f"abstract{'s' if n_abstracts != 1 else ''}"
+        )
+    return ""
+
+
 def _fallback(state: PipelineState, error: str) -> dict:
     """Continue with full abstracts, but record why so the app can surface it."""
     return {
@@ -105,6 +126,19 @@ def rag_node(state: PipelineState) -> dict:
             "rag_abstracts": {},
             "rag_succeeded": False,
             "notes": list(state.get("notes", [])) + ["rag: skipped because no abstracts were retrieved"],
+        }
+
+    # DEV ONLY: the "Use RAG (dev)" sidebar toggle sets use_rag=False to compare answers with
+    # and without RAG. This is a deliberate skip, not a failure, so it bypasses RAG_REQUIRED,
+    # needs no database, and sets no rag_error; the Extractor reads the full abstracts.
+    if state.get("use_rag") is False:
+        return {
+            "rag_candidates": [],
+            "rag_abstracts": {},
+            "rag_succeeded": False,
+            "notes": list(state.get("notes", [])) + [
+                "rag: turned off for this run by the developer toggle; using full abstracts"
+            ],
         }
 
     database_url = os.getenv("RAG_DATABASE_URL")

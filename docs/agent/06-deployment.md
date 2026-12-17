@@ -34,6 +34,8 @@ The RAG database is separate from Streamlit Community Cloud. Provision an extern
 
 RAG is required by default. If `RAG_DATABASE_URL` is missing, the database cannot be reached, or the embedding step fails, the question fails: the chat shows "The evidence database is unavailable right now, so no answer was produced", and the full error, with its cause, goes to the app logs. The same happens if a database query runs longer than 15 seconds or waits more than 5 seconds for a lock, so a slow database cannot block the app (which answers one question at a time). No answer is written from the full abstracts instead.
 
+To compare answers with and without RAG on the live app, use the **"Use RAG (dev)"** sidebar toggle. It is a developer-only setting that applies to one browser session; see `05-streamlit-chatbot.md`. No secrets change is needed.
+
 To work locally without a database, set `RAG_REQUIRED=false` in `src/agents/.env`. The app then falls back to the full abstracts, logs the failure, and adds a note to the answer saying RAG was unavailable. Any value other than `false`, `0`, `no` or `off` keeps RAG required, so a typo cannot turn it off.
 
 ## Run locally

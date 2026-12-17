@@ -41,8 +41,14 @@ def build_graph():
 graph = build_graph()
 
 
-def run_question(question: str, rag_question: str | None = None) -> PipelineState:
-    # A missing database URL is known up front, so fail before spending Claude and PubMed calls
-    check_rag_configured()
+def run_question(
+    question: str, rag_question: str | None = None, use_rag: bool = True
+) -> PipelineState:
+    """Run the pipeline. use_rag=False is for DEV comparisons only (sidebar toggle)."""
+    if use_rag:
+        # A missing database URL is known up front, so fail before spending Claude and PubMed calls
+        check_rag_configured()
     exact_question = rag_question or question
-    return graph.invoke({"question": question, "rag_question": exact_question})
+    return graph.invoke(
+        {"question": question, "rag_question": exact_question, "use_rag": use_rag}
+    )

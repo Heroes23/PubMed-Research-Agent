@@ -6,6 +6,7 @@ from typing import TypedDict
 class PipelineState(TypedDict, total=False):
     question: str            # the user's question
     rag_question: str        # short text embedded for RAG retrieval (no chat answers)
+    use_rag: bool            # DEV ONLY: False skips RAG for this run (sidebar toggle); default True
     queries: list[str]       # PubMed queries the Searcher ran
     search_log: list[dict]   # [{"query": ..., "pmids": [...]}]
     abstracts: dict          # {pmid: {"pmid", "title", "abstract", ...}}

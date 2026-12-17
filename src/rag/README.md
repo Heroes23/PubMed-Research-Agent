@@ -32,7 +32,7 @@ Retriever: up to RAG_TOP_K exact sentences (default 20)
   -> Writer
 ```
 
-There is no reranker or relevance threshold yet. If retrieval completes with zero candidates, the Extractor receives no abstracts; it does not silently fall back to the full abstracts. RAG is required by default: if the database URL is missing, the database cannot be reached, or embedding fails, the question fails with `RagUnavailableError`. Full-abstract fallback happens only when `RAG_REQUIRED=false` is set explicitly, for local work without a database.
+There is no reranker or relevance threshold yet. If retrieval completes with zero candidates, the Extractor receives no abstracts; it does not silently fall back to the full abstracts. RAG is required by default: if the database URL is missing, the database cannot be reached, or embedding fails, the question fails with `RagUnavailableError`. Full-abstract fallback happens only when `RAG_REQUIRED=false` is set explicitly, for local work without a database. Separately, the Streamlit app has a developer-only **"Use RAG (dev)"** sidebar toggle (per browser session, on by default) that skips RAG on purpose, for with/without comparisons. See `docs/agent/05-streamlit-chatbot.md`.
 
 ## How the pieces fit together
 

@@ -4,6 +4,7 @@ import os
 import secrets
 import sys
 import threading
+import time
 import traceback
 from datetime import date
 from pathlib import Path
@@ -27,7 +28,7 @@ if SRC_DIR not in sys.path:
 from agents.citations import check_citations
 from agents.conversation import question_with_history, retrieval_question
 from agents.graph import run_question  # RAG-integrated LangGraph pipeline
-from agents.retrieval import RagUnavailableError, rag_notice
+from agents.retrieval import RagUnavailableError, rag_caption, rag_notice
 
 # Send pipeline warnings (e.g. RAG fallback) to stderr, which is the Streamlit Cloud app log.
 # Streamlit reruns this script on every interaction, so add the handler only once.
@@ -50,12 +51,15 @@ def shared_usage() -> dict:
     return {"lock": threading.Lock(), "day": date.today(), "count": 0}
 
 
-def run_agent(question: str, history: list) -> tuple[str, list, str]:
+def run_agent(question: str, history: list, use_rag: bool = True) -> tuple[str, list, str, str]:
     """Run the RAG-integrated agent; return the answer, a citation-checkable history,
-    and a notice to show (kept out of the history) if RAG_REQUIRED=false and RAG fell back."""
+    a notice to show if RAG_REQUIRED=false and RAG fell back, and an evidence caption.
+    The notice and caption are display-only and kept out of the history.
+    use_rag=False comes from the DEV-only sidebar toggle."""
     state = run_question(
         question_with_history(question, history),
         rag_question=retrieval_question(question, history),
+        use_rag=use_rag,
     )
     answer = str(state.get("answer", "No answer was produced."))
 
@@ -73,7 +77,7 @@ def run_agent(question: str, history: list) -> tuple[str, list, str]:
         )
 
     citation_history.append(AIMessage(content=answer))
-    return answer, citation_history, rag_notice(state)
+    return answer, citation_history, rag_notice(state), rag_caption(state)
 
 
 def reset_chat() -> None:
@@ -129,6 +133,19 @@ with st.sidebar:
     )
     st.caption("Check important claims against the original articles.")
 
+    # DEV ONLY: lets the team compare answers with and without RAG on the live app,
+    # without changing Streamlit secrets or redeploying. It is per browser session,
+    # on by default, and turning it off skips the RAG database for this session only.
+    # Remove it (and run_question's use_rag argument) once the RAG comparison is done.
+    st.divider()
+    st.toggle(
+        "Use RAG (dev)",
+        value=True,
+        key="use_rag",
+        help="Developer setting for testing. Off: answers are written from the full abstracts "
+        "instead of the most relevant sentences. Leave it on for normal use.",
+    )
+
 # Show example questions on an empty chat
 if not st.session_state.chat and "pending" not in st.session_state:
     st.markdown("#### Try an example")
@@ -140,6 +157,8 @@ AVATARS = {"user": "🧑", "assistant": "🔬"}
 for message in st.session_state.chat:
     with st.chat_message(message["role"], avatar=AVATARS[message["role"]]):
         st.markdown(message["content"])
+        if message.get("caption"):
+            st.caption(message["caption"])
 
 turns = sum(m["role"] == "user" for m in st.session_state.chat)
 if turns >= MAX_TURNS:
@@ -169,8 +188,14 @@ if question:
 
         with st.chat_message("assistant", avatar=AVATARS["assistant"]):
             try:
+                started = time.perf_counter()
                 with st.spinner("Searching PubMed and reading abstracts..."):
-                    answer, history, notice = run_agent(question, st.session_state.history)
+                    answer, history, notice, caption = run_agent(
+                        question,
+                        st.session_state.history,
+                        use_rag=st.session_state.get("use_rag", True),  # DEV toggle
+                    )
+                elapsed = time.perf_counter() - started
             except RagUnavailableError:
                 # Full traceback, including the database or embedding cause, goes to the app logs
                 traceback.print_exc()
@@ -193,13 +218,15 @@ if question:
                 answer += "\n\n*Citation check failed. Abstracts not retrieved for: " + ", ".join(report["not_retrieved"]) + "*"
             if notice:
                 answer += "\n\n" + notice
+            caption = " · ".join(part for part in (caption, f"Answered in {elapsed:.0f} s") if part)
             st.markdown(answer)
+            st.caption(caption)
     finally:
         usage["lock"].release()
 
     st.session_state.history = history
     st.session_state.chat += [
         {"role": "user", "content": question},
-        {"role": "assistant", "content": answer},
+        {"role": "assistant", "content": answer, "caption": caption},
     ]
     st.rerun()

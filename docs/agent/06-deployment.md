@@ -69,6 +69,8 @@ git commit -m "Describe the change"
 git push
 ```
 
+Merging to `main` redeploys the app. Streamlit Cloud updates the files but keeps the running Python process, and that process still holds the modules it imported before the merge. `src/agents/api.py` handles this itself on the next page load. If any file under `src/agents/` or `src/rag/` changed since it was imported, the app drops those modules and imports them fresh. If an import still fails, it does the same and tries once more. The app log then shows "reloading src/agents and src/rag". No reboot is needed. If the app still fails after a merge, someone with admin access can use Manage app, then the ⋮ menu, then **Reboot app**.
+
 ## Note
 Free apps can go to sleep after a period without traffic. Check Streamlit's current terms.
 

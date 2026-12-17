@@ -25,10 +25,85 @@ SRC_DIR = str(Path(__file__).resolve().parents[1])
 if SRC_DIR not in sys.path:
     sys.path.insert(0, SRC_DIR)
 
-from agents.citations import check_citations
-from agents.conversation import question_with_history, retrieval_question
-from agents.graph import run_question  # RAG-integrated LangGraph pipeline
-from agents.retrieval import RagUnavailableError, rag_caption, rag_notice
+# Streamlit Cloud updates the files when a PR is merged, but the running process keeps
+# modules it already imported. This script is re-read on every run, the rest of our code
+# is not, so without this a merge that changes src/agents/ or src/rag/ leaves old code
+# running (or crashes with ImportError) until someone with admin access reboots the app.
+_PROJECT_PACKAGES = ("agents", "rag")
+# Each module we import is stamped with its file's timestamp at import time. The stamp
+# lives on the module object itself, so it cannot go stale or be reset by Streamlit's cache.
+_STAMP = "_pubmed_agent_loaded_mtime"
+
+
+@st.cache_resource(show_spinner=False)
+def _reload_lock() -> threading.Lock:
+    """One lock for all sessions, so two page loads never reload modules at the same time."""
+    return threading.Lock()
+
+
+def _project_modules() -> dict:
+    prefixes = tuple(package + "." for package in _PROJECT_PACKAGES)
+    return {
+        name: module
+        for name, module in list(sys.modules.items())
+        if name in _PROJECT_PACKAGES or name.startswith(prefixes)
+    }
+
+
+def _file_mtime(module) -> float | None:
+    try:
+        return os.path.getmtime(module.__file__)
+    except (AttributeError, TypeError, OSError):
+        return None
+
+
+def _is_stale(module) -> bool:
+    """Unstamped (loaded before this check existed) or its file changed since import."""
+    if _file_mtime(module) is None:
+        return False  # nothing on disk to compare with
+    return getattr(module, _STAMP, None) != _file_mtime(module)
+
+
+def _forget_project_modules() -> None:
+    """Drop our modules so the next import reads the current files from disk."""
+    for name in _project_modules():
+        del sys.modules[name]
+
+
+def _import_app_modules():
+    from agents.citations import check_citations
+    from agents.conversation import question_with_history, retrieval_question
+    from agents.graph import run_question  # RAG-integrated LangGraph pipeline
+    from agents.retrieval import RagUnavailableError, rag_caption, rag_notice
+
+    return (
+        check_citations, question_with_history, retrieval_question, run_question,
+        RagUnavailableError, rag_caption, rag_notice,
+    )
+
+
+with _reload_lock():
+    # 1. Any of our modules is out of date with its file (a merge was deployed): start fresh
+    if any(_is_stale(module) for module in _project_modules().values()):
+        print("Project files changed since they were imported; reloading src/agents and src/rag")
+        _forget_project_modules()
+    try:
+        _app_modules = _import_app_modules()
+    except ImportError:
+        # 2. Backstop, e.g. a file edited twice within the clock's resolution: start fresh, retry once
+        print("Stale modules caused an ImportError; reloading src/agents and src/rag")
+        _forget_project_modules()
+        _app_modules = _import_app_modules()
+    # Stamp newly imported modules. Modules Streamlit's own file watcher re-imported during
+    # local development are new objects without a stamp, so they are stamped here too.
+    for _module in _project_modules().values():
+        if not hasattr(_module, _STAMP):
+            setattr(_module, _STAMP, _file_mtime(_module))
+
+(
+    check_citations, question_with_history, retrieval_question, run_question,
+    RagUnavailableError, rag_caption, rag_notice,
+) = _app_modules
 
 # Send pipeline warnings (e.g. RAG fallback) to stderr, which is the Streamlit Cloud app log.
 # Streamlit reruns this script on every interaction, so add the handler only once.

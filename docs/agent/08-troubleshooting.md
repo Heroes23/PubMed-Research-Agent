@@ -8,6 +8,7 @@
 | Cloud `ModuleNotFoundError` for LangChain | `requirements.txt` was not on GitHub | Commit and push it |
 | No access code screen on the live app | The code for it was commented out | Uncomment it and push |
 | `AnthropicConnectionError` with `LocalProtocolError` | See below | See below |
+| `ImportError` at an `agents.*` import in `api.py` right after a merge (for example `cannot import name 'rag_caption'`) | Streamlit Cloud updated the files but kept the old modules in memory. This happened after PR #5, before `api.py` reloaded stale modules itself | Fixed in `api.py`: it reloads `src/agents/` and `src/rag/` when their files change. If it happens again, check the app log, then **Reboot app** (needs admin access) |
 | Chat says "The evidence database is unavailable right now" | RAG is required by default, and `RAG_DATABASE_URL` is missing, the database is unreachable, a query timed out (15 s statement or 5 s lock timeout), or the embedding model failed to load | Read the `RagUnavailableError` traceback in the app logs; its cause names the real error. Check the secret, the database's network access and the `vector` extension. For local work without a database, set `RAG_REQUIRED=false` |
 
 ## Local `ModuleNotFoundError: langchain_core`

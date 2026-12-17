@@ -83,5 +83,15 @@
       "telehealth pregnant hypertension hospitalization",
       "telemonitoring pregnancy hypertension case management hospitalization"
     ]
+  },
+  {
+    "id": "SPECIFIC-001",
+    "category": "specific",
+    "question": "In adults with type 2 diabetes and cardiovascular disease, does empagliflozin reduce hospitalization for heart failure compared with placebo?",
+    "queries": [
+      "empagliflozin heart failure hospitalization type 2 diabetes",
+      "empagliflozin cardiovascular outcomes placebo trial",
+      "SGLT2 inhibitor heart failure hospitalization placebo"
+    ]
   }
 ]

@@ -11,13 +11,14 @@ from pathlib import Path
 import psycopg
 from sklearn.feature_extraction.text import HashingVectorizer
 
-ROOT = Path(__file__).resolve().parents[2]
+HERE = Path(__file__).resolve().parent  # src/rag/evaluation
+ROOT = HERE.parents[2]  # repo root
 SRC = ROOT / "src"
 if str(SRC) not in sys.path:
     sys.path.insert(0, str(SRC))
 
 from rag import index_abstracts, retrieve_sentences
-from rag.metrics import (
+from rag.evaluation.metrics import (
     exact_text_rate,
     pmid_scope_rate,
     precision_at_k,
@@ -30,8 +31,8 @@ REQUEST_DELAY = 0.4
 DATABASE_URL = "postgresql://pubmed:pubmed@127.0.0.1:5433/pubmed_rag"
 MAX_ABSTRACTS = 8
 
-TEST_QUESTIONS_PATH = ROOT / "docs" / "rag" / "TEST-QUESTIONS.json"
-CANDIDATE_LABELS_PATH = ROOT / "docs" / "rag" / "CANDIDATE-RELEVANCE-LABELS.json"
+TEST_QUESTIONS_PATH = HERE / "TEST-QUESTIONS.json"
+CANDIDATE_LABELS_PATH = HERE / "CANDIDATE-RELEVANCE-LABELS.json"
 RELEVANT_LABEL_TYPES = {"direct", "indirect", "null"}
 
 
@@ -191,10 +192,10 @@ def main() -> None:
     }
 
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    output = Path(__file__).resolve().parent / f"evaluation-results_{timestamp}.json"
+    output = HERE / f"evaluation-results_{timestamp}.json"
     output.write_text(json.dumps(report, indent=2), encoding="utf-8")
 
-    runs_dir = ROOT / "docs" / "rag" / "runs"
+    runs_dir = HERE / "runs"
     runs_dir.mkdir(parents=True, exist_ok=True)
     run_output = runs_dir / f"run_{timestamp}.json"
     run_output.write_text(json.dumps(report, indent=2), encoding="utf-8")

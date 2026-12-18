@@ -1,64 +1,47 @@
-# RAG Retrieval
+# RAG
 
-This folder picks the abstract sentences most relevant to a question, so the Extractor reads those instead of full abstracts. Every sentence it returns is copied exactly from the abstract, which lets the Verifier check quotes word for word. It does not call Claude.
+RAG picks the abstract sentences most relevant to a question, so the Extractor reads a focused set instead of full abstracts. It has been live in the app since December 14, 2026 (PR #4).
 
-For status, test results and next steps, see [`docs/rag/RAG.md`](../../docs/rag/RAG.md).
-
-## How it works
-1. Split each abstract into sentences, keeping their exact text and character offsets.
-2. Embed each sentence with `all-MiniLM-L6-v2`, running locally on CPU.
-3. Store the sentences and embeddings in PostgreSQL with pgvector (table `rag_sentences`, created automatically).
-4. Embed the question with the same model.
-5. Return up to `top_k` sentences closest to the question, only from the PMIDs the Searcher found.
-
-```python
-index_abstracts(abstracts)                       # store sentences and embeddings first
-retrieve_sentences(question, pmids, top_k=20)
-# -> [{"pmid": "23821088", "text": "The exact original sentence."}, ...]
+## Where it sits
+```text
+Searcher → RAG → Extractor → Verifier → Writer
 ```
+- RAG runs only when the Searcher found abstracts. With none, the Writer says there is not enough evidence, without calling Claude.
+- The Extractor reads up to `RAG_TOP_K` retrieved sentences (default 20). The Verifier still checks every quote against the full abstract.
+- RAG is required by default. If the database or embedding step fails, the question fails with "The evidence database is unavailable", and the full error goes to the app logs.
 
-The text is never rewritten. `top_k` is a maximum (the function's default is 8; the app passes `RAG_TOP_K`, default 20), and there is no reranking or relevance cut-off.
+The pipeline step that calls this folder is `src/agents/retrieval.py`.
 
-In the app, `src/agents/retrieval.py` runs this between the Searcher and the Extractor.
+## Sections
+Each folder has its own README.
 
-## Files
-| File | Purpose |
+| Folder | What it holds |
 |---|---|
-| `rag.py` | Sentence splitting, embedding, indexing and retrieval |
-| `metrics.py` | Precision@k, recall@k, exact-text rate, PMID scope |
-| `evaluate.py` | Runs the test questions against live PubMed and saves a report |
-| `test_rag.py`, `test_integration.py` | Unit tests, and tests of how the agent uses RAG |
-| `docker-compose.yml` | Local PostgreSQL 17 with pgvector |
-| `requirements.txt` | Python packages for this folder |
+| [`retrieval/`](retrieval/README.md) | The sentence retrieval the app uses: code, local database, settings, setup and tests |
+| [`evaluation/`](evaluation/README.md) | The retrieval evaluator, metrics, test questions, relevance labels and run reports |
+| [`comparison/`](comparison/README.md) | The live-app comparison of answers with and without RAG |
+| [`indicator/`](indicator/README.md) | The evidence caption under each answer and the developer-only "Use RAG (dev)" toggle |
 
-## Settings
-| Name | Purpose |
-|---|---|
-| `RAG_DATABASE_URL` | PostgreSQL connection URL (Supabase in production) |
-| `RAG_TOP_K` | Maximum sentences per question (default `20`) |
-| `RAG_REQUIRED` | Default `true`: if RAG cannot run, the question fails. Set `false` for local work without a database; the Extractor then reads the full abstracts and the answer says so |
+Run every RAG test from the repo root with `PYTHONPATH=src src/rag/.venv/bin/python -m pytest -q src/rag` (setup in [`retrieval/`](retrieval/README.md#run-it-locally)).
 
-Keep the Supabase URL in `.env` or the app's secrets only; never commit it.
+## Status
+**Done**
+- Exact-sentence retrieval with pgvector: local Docker for development, Supabase in production
+- Connected to the pipeline and the live app, with query and connection timeouts
+- Evidence caption under each answer, and a developer-only "Use RAG (dev)" toggle (PR #5)
+- Unit and integration tests, an evaluator, and human relevance labels for four questions
 
-The Streamlit sidebar also has a developer-only **"Use RAG (dev)"** toggle for comparing answers with and without RAG. See [`docs/agent/05-streamlit-chatbot.md`](../../docs/agent/05-streamlit-chatbot.md).
+**Not done**
+- Reranking, overlapping chunks or a per-abstract limit
+- A quality test with the real embedding model (the retrieval test used a simple fallback)
+- Cleanup of old rows: the `rag_sentences` table only grows
 
-## Run it locally
-```bash
-docker compose -f src/rag/docker-compose.yml up -d
-python3 -m venv src/rag/.venv
-src/rag/.venv/bin/python -m pip install -r src/agents/requirements.txt
-```
-Then set `RAG_DATABASE_URL=postgresql://pubmed:pubmed@127.0.0.1:5433/pubmed_rag` in the repo-root `.env`. The agent's `requirements.txt` covers the code. For the tests and the evaluator, also run `src/rag/.venv/bin/python -m pip install pytest scikit-learn`.
+## Results so far
+- **Retrieval test (December 12):** every sentence was word for word and from the right PMID, and recall was mostly high, but many retrieved sentences were off-topic (low precision). See [`evaluation/`](evaluation/README.md#results-december-12).
+- **Production comparison (December 17):** RAG did not clearly help. Answers without RAG were more complete and about 4 seconds faster, and an AI reviewer judged them better on 5 of 6 questions. See [`comparison/`](comparison/README.md).
 
-## Test it
-```bash
-PYTHONPATH=src src/rag/.venv/bin/python -m pytest -q src/rag
-RAG_TEST_EMBEDDER=hashing src/rag/.venv/bin/python src/rag/evaluate.py --top-k 20
-```
-The evaluator searches live PubMed and always uses the local Docker database, not `RAG_DATABASE_URL`. `--top-k` defaults to 10, and `--weak-only` runs only the weak-evidence questions. `RAG_TEST_EMBEDDER=hashing` swaps in a simple keyword-based embedder for infrastructure tests. Reports are saved to `docs/rag/runs/`, with a copy in `src/rag/evaluation-results_<timestamp>.json`.
-
-## Current limits
-- One sentence per chunk, with no overlap, so a finding split across two sentences can lose half.
-- No reranking, relevance cut-off or per-abstract limit.
-- Rows are never deleted, so the table only grows.
-- The first question after a restart is slower while the embedding model loads (and downloads, on a fresh machine).
+## Next steps
+1. **Weak-evidence behavior:** decide how answers handle no, indirect, null and insufficient evidence. The first sentence should say whether the exact question is answered.
+2. **Brand vs generic drug names** (e.g. Lipfendra / enlicitide): check whether the Searcher or RAG drops the brand name.
+3. **Keep key findings in the top results:** try a bigger top-k, overlapping or two-sentence chunks, a minimum per abstract, and hybrid keyword plus embedding search. Reranking opens a separate choice: retrieve wide (e.g. 50), rerank, and send the Extractor only the best 5 to 20. Re-run the comparison questions to measure each change.
+4. **Database upkeep:** delete or expire old rows, and move table setup out of the request path.

@@ -41,7 +41,7 @@ To work locally without a database, set `RAG_REQUIRED=false` in `src/agents/.env
 ## Run locally
 RAG is required, so start the local pgvector database first, or every question fails. From the repo root:
 ```bash
-docker compose -f src/rag/docker-compose.yml up -d
+docker compose -f src/rag/retrieval/docker-compose.yml up -d
 conda activate zaed_sessions_11
 python -m pip install -r src/agents/requirements.txt
 python -m streamlit run src/agents/api.py

@@ -9,7 +9,7 @@ from typing import Iterable, Protocol
 
 from dotenv import load_dotenv
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]  # repo root
 load_dotenv(ROOT / ".env")
 
 
@@ -68,7 +68,7 @@ class SentenceTransformerEmbedder:
             from sentence_transformers import SentenceTransformer
         except ImportError as error:
             raise RuntimeError(
-                "Install RAG dependencies with: python -m pip install -r src/rag/requirements.txt"
+                "Install RAG dependencies with: python -m pip install -r src/rag/retrieval/requirements.txt"
             ) from error
         self.model = SentenceTransformer(model_name, device="cpu")
 

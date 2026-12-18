@@ -8,4 +8,4 @@ The same questions asked in the live app with and without RAG (December 17), usi
 - RAG was about 4 s slower (32 s vs 28 s).
 - An AI reviewer rated the answer without RAG better on 5 of 6 questions.
 
-To repeat it, ask the questions in [`TEST-QUESTIONS.json`](../evaluation/TEST-QUESTIONS.json) with the toggle on, then off, and add the runs to the log.
+To repeat it, ask the same six questions (from [`TEST-QUESTIONS.json`](../evaluation/TEST-QUESTIONS.json)) in the order and chats listed in the log, with the toggle on, then off, and add the runs to the log.

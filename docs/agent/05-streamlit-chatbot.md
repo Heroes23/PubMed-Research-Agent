@@ -34,7 +34,7 @@ Each question, including a follow-up, can use up to 3 new searches.
   - `src/agents/graph.py`: the `use_rag` argument of `run_question`, which also guards `check_rag_configured()`
   - `src/agents/state.py`: the `use_rag` key in `PipelineState`
   - `src/agents/retrieval.py`: the early return in `rag_node`, and the `use_rag is False` check in `rag_caption`
-- **Remove it once the RAG comparison is finished.** Delete every spot listed above, plus the toggle tests in `src/rag/test_integration.py` (`test_dev_toggle_skips_rag_without_database_or_error`, `test_use_rag_is_declared_in_pipeline_state`, `test_run_question_with_toggle_off_skips_the_required_rag_check`, and the `use_rag` caption assertion).
+- **Remove it once the RAG comparison is finished.** Delete every spot listed above, plus the toggle tests in `src/rag/indicator/test_indicator.py` (`test_dev_toggle_skips_rag_without_database_or_error`, `test_use_rag_is_declared_in_pipeline_state`, `test_run_question_with_toggle_off_skips_the_required_rag_check`, and the `use_rag` caption assertion).
 
 ## Limits of these protections
 - The daily count is stored in memory, so it **resets when the app restarts**. It is not a firm spending cap.

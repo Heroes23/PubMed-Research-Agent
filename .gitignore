@@ -1,4 +1,12 @@
-# Applies to every folder in the repo
+# Environment variables and secrets
 .env
+.dockerignore
 __pycache__/
-*.pyc
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store

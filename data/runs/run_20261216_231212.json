@@ -1,0 +1,380 @@
+{
+  "question": "Does telehealth help manage hypertension?",
+  "rag_question": "Does telehealth help manage hypertension?",
+  "queries": [
+    "telehealth hypertension management blood pressure control",
+    "telemonitoring hypertension randomized trial systolic blood pressure",
+    "telemedicine hypertension adherence outcomes meta-analysis"
+  ],
+  "search_log": [
+    {
+      "query": "telehealth hypertension management blood pressure control",
+      "pmids": [
+        "33468518",
+        "38829618",
+        "30190007",
+        "38973553",
+        "35503345"
+      ]
+    },
+    {
+      "query": "telemonitoring hypertension randomized trial systolic blood pressure",
+      "pmids": [
+        "38842799",
+        "28926573",
+        "35503345",
+        "23821088",
+        "33468518"
+      ]
+    },
+    {
+      "query": "telemedicine hypertension adherence outcomes meta-analysis",
+      "pmids": [
+        "40854231",
+        "38973553",
+        "39332937",
+        "41101281",
+        "34601205"
+      ]
+    }
+  ],
+  "abstracts": {
+    "33468518": {
+      "pmid": "33468518",
+      "found": true,
+      "title": "Home and Online Management and Evaluation of Blood Pressure (HOME BP) using a digital intervention in poorly controlled hypertension: randomised controlled trial.",
+      "abstract": "OBJECTIVE: The HOME BP (Home and Online Management and Evaluation of Blood Pressure) trial aimed to test a digital intervention for hypertension management in primary care by combining self-monitoring of blood pressure with guided self-management.\nDESIGN: Unmasked randomised controlled trial with automated ascertainment of primary endpoint.\nSETTING: 76 general practices in the United Kingdom.\nPARTICIPANTS: 622 people with treated but poorly controlled hypertension (>140/90 mm Hg) and access to the internet.\nINTERVENTIONS: Participants were randomised by using a minimisation algorithm to self-monitoring of blood pressure with a digital intervention (305 participants) or usual care (routine hypertension care, with appointments and drug changes made at the discretion of the general practitioner; 317 participants). The digital intervention provided feedback of blood pressure results to patients and professionals with optional lifestyle advice and motivational support. Target blood pressure for hypertension, diabetes, and people aged 80 or older followed UK national guidelines.\nMAIN OUTCOME MEASURES: The primary outcome was the difference in systolic blood pressure (mean of second and third readings) after one year, adjusted for baseline blood pressure, blood pressure target, age, and practice, with multiple imputation for missing values.\nRESULTS: After one year, data were available from 552 participants (88.6%) with imputation for the remaining 70 participants (11.4%). Mean blood pressure dropped from 151.7/86.4 to 138.4/80.2 mm Hg in the intervention group and from 151.6/85.3 to 141.8/79.8 mm Hg in the usual care group, giving a mean difference in systolic blood pressure of -3.4 mm Hg (95% confidence interval -6.1 to -0.8 mm Hg) and a mean difference in diastolic blood pressure of -0.5 mm Hg (-1.9 to 0.9 mm Hg). Results were comparable in the complete case analysis and adverse effects were similar between groups. Within trial costs showed an incremental cost effectiveness ratio of £11 ($15, €12; 95% confidence interval £6 to £29) per mm Hg reduction.\nCONCLUSIONS: The HOME BP digital intervention for the management of hypertension by using self-monitored blood pressure led to better control of systolic blood pressure after one year than usual care, with low incremental costs. Implementation in primary care will require integration into clinical workflows and consideration of people who are digitally excluded.\nTRIAL REGISTRATION: ISRCTN13790648.",
+      "year": 2021,
+      "journal": "BMJ (Clinical research ed.)",
+      "authors": [
+        "McManus RJ",
+        "Little P",
+        "Stuart B",
+        "Morton K",
+        "Raftery J",
+        "Kelly J",
+        "Bradbury K",
+        "Zhang J",
+        "Zhu S",
+        "Murray E",
+        "May CR",
+        "Mair FS",
+        "Michie S",
+        "Smith P",
+        "Band R",
+        "Ogburn E",
+        "Allen J",
+        "Rice C",
+        "Nuttall J",
+        "Williams B",
+        "Yardley L",
+        "HOME BP investigators"
+      ]
+    },
+    "38842799": {
+      "pmid": "38842799",
+      "found": true,
+      "title": "Home Blood Pressure Telemonitoring and Nurse Case Management in Black and Hispanic Patients With Stroke: A Randomized Clinical Trial.",
+      "abstract": "IMPORTANCE: Black and Hispanic patients have high rates of recurrent stroke and uncontrolled hypertension in the US. The effectiveness of home blood pressure telemonitoring (HBPTM) and telephonic nurse case management (NCM) among low-income Black and Hispanic patients with stroke is unknown.\nOBJECTIVE: To determine whether NCM plus HBPTM results in greater systolic blood pressure (SBP) reduction at 12 months and lower rate of stroke recurrence at 24 months than HBPTM alone among Black and Hispanic stroke survivors with uncontrolled hypertension.\nDESIGN, SETTING, AND PARTICIPANTS: Practice-based, multicenter, randomized clinical trial in 8 stroke centers and ambulatory practices in New York City. Black and Hispanic study participants were enrolled between April 18, 2014, and December 19, 2017, with a final follow-up visit on December 31, 2019.\nINTERVENTIONS: Participants were randomly assigned to receive either HBPTM alone (12 home BP measurements/week for 12 months, with results transmitted to a clinician; n = 226) or NCM plus HBPTM (20 counseling calls over 12 months; n = 224).\nMAIN OUTCOMES AND MEASURES: Primary outcomes were change in SBP at 12 months and rate of recurrent stroke at 24 months. Final statistical analyses were completed March 14, 2024.\nRESULTS: Among 450 participants who were enrolled and randomized (mean [SD] age, 61.7 [11.0] years; 51% were Black [n = 231]; 44% were women [n = 200]; 31% had ≥3 comorbid conditions [n = 137]; 72% had household income <$25 000/y [n = 234/324]), 358 (80%) completed the trial. Those in the NCM plus HBPTM group had a significantly greater SBP reduction than those in the HBPTM alone group at 12 months (-15.1 mm Hg [95% CI, -17.2 to -13.0] vs -5.8 mm Hg [95% CI, -7.9 to -3.7], respectively; P < .001). The between-group difference in SBP reduction at 12 months, adjusted for primary care physician clustering, was -8.1 mm Hg (95% CI, -11.2 to -5.0; P < .001) at 12 months. The rate of recurrent stroke was similar between both groups at 24 months (4.0% in the NCM plus HBPTM group vs 4.0% in the HBPTM alone group, P > .99).\nCONCLUSIONS AND RELEVANCE: Among predominantly low-income Black and Hispanic stroke survivors with uncontrolled hypertension, addition of NCM to HBPTM led to greater SBP reduction than HBPTM alone. Additional studies are needed to understand the long-term clinical outcomes, cost-effectiveness, and generalizability of NCM-enhanced telehealth programs among low-income Black and Hispanic stroke survivors with significant comorbidity.\nTRIAL REGISTRATION: Clinical Trials.gov Identifier: NCT02011685.",
+      "year": 2024,
+      "journal": "JAMA",
+      "authors": [
+        "Ogedegbe G",
+        "Teresi JA",
+        "Williams SK",
+        "Ogunlade A",
+        "Izeogu C",
+        "Eimicke JP",
+        "Kong J",
+        "Silver SA",
+        "Williams O",
+        "Valsamis H",
+        "Law S",
+        "Levine SR",
+        "Waddy SP",
+        "Spruill TM"
+      ]
+    },
+    "40854231": {
+      "pmid": "40854231",
+      "found": true,
+      "title": "Digital Health Literacy in Patients With Common Chronic Diseases: Systematic Review and Meta-Analysis.",
+      "abstract": "BACKGROUND: Digital health technology (DHT) plays an increasingly vital role in managing chronic diseases by enabling patients to actively manage their health. These tools have been shown to improve self-management and adherence to medical advice. However, for DHT to be fully effective, patients with chronic conditions must be digitally literate. The eHealth Literacy Scale (eHEALS), an 8‑item tool with scores ranging from 8 to 40, was developed to assess individuals' perceived ability to find, evaluate, and apply digital health information. Assessing patients' digital health literacy (DHL) and understanding the factors influencing it are essential for improving the accessibility and usability of health resources.\nOBJECTIVE: This study aimed to assess DHL in patients with diabetes mellitus (DM), hypertension, and rheumatoid arthritis (RA) through a systematic review and meta‑analysis using eHEALS. We sought to determine average DHL scores, examine demographic and socioeconomic factors influencing DHL, and explore its impact on disease management to inform future strategies for enhancing DHL and improving chronic disease outcomes.\nMETHODS: Following PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses) guidelines, we conducted a systematic review across 7 databases (PubMed, SCOPUS, Embase, ERIC, CINAHL, Library Literature and Information Science Index, and Google Scholar) from inception to August 14, 2022, with an updated search in October 2024. Eligible studies included adults (≥18 years) with DM, hypertension, or RA who reported DHL data using eHEALS (8-40) and were original research published in English. Exclusion criteria included studies involving participants younger than 18 years, reviews, meta‑analyses, studies not addressing the target diseases, or non‑English publications. Study quality was evaluated using the Newcastle‑Ottawa Scale (NOS).\nRESULTS: Eight studies involving 2527 participants were included. The pooled mean eHEALS score was 27.03 (95% CI 25.08-28.98), indicating high overall DHL. Stratified by disease, scores were higher for DM (27.79) and hypertension (28.48) but lower for RA (24.74). Quality assessment indicated a high standard of included studies. Factors influencing DHL included age, education, employment, and perception of the internet as a health resource. Due to the limited number of studies, meta‑regression analysis could not be performed.\nCONCLUSIONS: DHL is critical for individuals with chronic conditions, empowering them to make informed decisions and manage their health effectively. However, the scarcity of studies limits comprehensive analysis of DHL determinants. While the internet offers abundant health information, unequal DHL and health skills remain barriers. More inclusive research is needed to fully understand DHL's impact on health outcomes and mitigate disparities, ensuring equitable access to digital health resources and improving disease management.",
+      "year": 2025,
+      "journal": "Journal of medical Internet research",
+      "authors": [
+        "Zaghloul H",
+        "Fanous K",
+        "Ahmed L",
+        "Arabi M",
+        "Varghese S",
+        "Omar S",
+        "Al-Najjar Y",
+        "El-Khoury R",
+        "Gray J",
+        "Rakab A",
+        "Arayssi T"
+      ]
+    },
+    "38829618": {
+      "pmid": "38829618",
+      "found": true,
+      "title": "Remote Blood Pressure Monitoring With Social Support for Patients With Hypertension: A Randomized Clinical Trial.",
+      "abstract": "IMPORTANCE: Hypertension management has traditionally been based on office visits. Integrating remote monitoring into routine clinical practices and leveraging social support might improve blood pressure (BP) control.\nOBJECTIVE: To evaluate the effectiveness of a bidirectional text monitoring program focused on BP control and medication adherence with and without social support in adults with hypertension.\nDESIGN, SETTING, AND PARTICIPANTS: This randomized clinical trial included adults aged 18 to 75 treated at an academic family medicine practice in Philadelphia in 2018 and 2019. Patients had been seen at least twice in the prior 24 months and had at least 2 elevated BP measurements (>150/90 mm Hg or >140/90 mm Hg for patients aged 18-59 years or with diabetes or chronic kidney disease) during visits. All participants had a cell phone with text messaging, offered at least 1 support partner, and were taking maintenance medications to treat hypertension. Patients were randomized 2:2:1 to remote monitoring of BP and medication adherence (RM), remote monitoring of BP and medication adherence with feedback provided to a social support partner (SS), or usual care (UC). Data were analyzed on an intention-to-treat basis between October 14, 2019, and May 30, 2020, and were revisited from May 23 through June 2, 2023.\nINTERVENTIONS: The RM and SS groups received an automatic home BP monitor, 3 weekly texts requesting BP measurements, 1 weekly text inquiring about medication adherence, and a weekly text with feedback. In the SS arm, support partners received a weekly progress report. The UC group received UC through their primary care practice. Clinicians caring for the patients in the intervention groups received nudges via electronic health records to adjust medications when 3 of 10 reported BP measurements were elevated. Patients were followed up for 4 months.\nMAIN OUTCOMES AND MEASURES: The primary outcome was systolic BP at 4 months measured during the final follow-up visit. Secondary outcomes included achievement of normotension and diastolic BP.\nRESULTS: In all, 246 patients (mean [SD] age, 50.9 [11.4] years; 175 females [71.1%]; 223 Black individuals [90.7%] and 13 White individuals [5.3%]) were included in the intention-to-treat analysis: 100 patients in the RM arm, 97 in the SS arm, and 49 in the UC arm. Compared with the UC arm, there was no significant difference in systolic or diastolic BP at the 4-month follow-up visit in the RM arm (systolic BP adjusted mean difference, -5.25 [95% CI, -10.65 to 0.15] mm Hg; diastolic BP adjusted mean difference, -1.94 [95% CI, -5.14 to 1.27] mm Hg) or the SS arm (systolic BP adjusted mean difference, -0.91 [95% CI, -6.37 to 4.55] mm Hg; diastolic BP adjusted mean difference, -0.63 [95% CI, -3.77 to 2.51] mm Hg). Of the 206 patients with a final BP measurement at 4 months, BP was controlled in 49% (41 of 84) of patients in the RM arm, 31% (27 of 87) of patients in the SS arm, and 40% (14 of 35) of patients in the UC arm; these rates did not differ significantly between the intervention arms and the UC group.\nCONCLUSIONS AND RELEVANCE: In this randomized clinical trial, neither remote BP monitoring nor remote BP monitoring with social support improved BP control compared with UC in adults with hypertension. Additional efforts are needed to examine whether interventions directed at helping patients remember to take their BP medications can lead to improved BP control.\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03416283.",
+      "year": 2024,
+      "journal": "JAMA network open",
+      "authors": [
+        "Mehta SJ",
+        "Volpp KG",
+        "Troxel AB",
+        "Teel J",
+        "Reitz CR",
+        "Purcell A",
+        "Shen H",
+        "McNelis K",
+        "Snider CK",
+        "Asch DA"
+      ]
+    },
+    "28926573": {
+      "pmid": "28926573",
+      "found": true,
+      "title": "Self-monitoring of blood pressure in hypertension: A systematic review and individual patient data meta-analysis.",
+      "abstract": "BACKGROUND: Self-monitoring of blood pressure (BP) appears to reduce BP in hypertension but important questions remain regarding effective implementation and which groups may benefit most. This individual patient data (IPD) meta-analysis was performed to better understand the effectiveness of BP self-monitoring to lower BP and control hypertension.\nMETHODS AND FINDINGS: Medline, Embase, and the Cochrane Library were searched for randomised trials comparing self-monitoring to no self-monitoring in hypertensive patients (June 2016). Two reviewers independently assessed articles for eligibility and the authors of eligible trials were approached requesting IPD. Of 2,846 articles in the initial search, 36 were eligible. IPD were provided from 25 trials, including 1 unpublished study. Data for the primary outcomes-change in mean clinic or ambulatory BP and proportion controlled below target at 12 months-were available from 15/19 possible studies (7,138/8,292 [86%] of randomised participants). Overall, self-monitoring was associated with reduced clinic systolic blood pressure (sBP) compared to usual care at 12 months (-3.2 mmHg, [95% CI -4.9, -1.6 mmHg]). However, this effect was strongly influenced by the intensity of co-intervention ranging from no effect with self-monitoring alone (-1.0 mmHg [-3.3, 1.2]), to a 6.1 mmHg (-9.0, -3.2) reduction when monitoring was combined with intensive support. Self-monitoring was most effective in those with fewer antihypertensive medications and higher baseline sBP up to 170 mmHg. No differences in efficacy were seen by sex or by most comorbidities. Ambulatory BP data at 12 months were available from 4 trials (1,478 patients), which assessed self-monitoring with little or no co-intervention. There was no association between self-monitoring and either lower clinic or ambulatory sBP in this group (clinic -0.2 mmHg [-2.2, 1.8]; ambulatory 1.1 mmHg [-0.3, 2.5]). Results for diastolic blood pressure (dBP) were similar. The main limitation of this work was that significant heterogeneity remained. This was at least in part due to different inclusion criteria, self-monitoring regimes, and target BPs in included studies.\nCONCLUSIONS: Self-monitoring alone is not associated with lower BP or better control, but in conjunction with co-interventions (including systematic medication titration by doctors, pharmacists, or patients; education; or lifestyle counselling) leads to clinically significant BP reduction which persists for at least 12 months. The implementation of self-monitoring in hypertension should be accompanied by such co-interventions.",
+      "year": 2017,
+      "journal": "PLoS medicine",
+      "authors": [
+        "Tucker KL",
+        "Sheppard JP",
+        "Stevens R",
+        "Bosworth HB",
+        "Bove A",
+        "Bray EP",
+        "Earle K",
+        "George J",
+        "Godwin M",
+        "Green BB",
+        "Hebert P",
+        "Hobbs FDR",
+        "Kantola I",
+        "Kerry SM",
+        "Leiva A",
+        "Magid DJ",
+        "Mant J",
+        "Margolis KL",
+        "McKinstry B",
+        "McLaughlin MA",
+        "Omboni S",
+        "Ogedegbe O",
+        "Parati G",
+        "Qamar N",
+        "Tabaei BP",
+        "Varis J",
+        "Verberk WJ",
+        "Wakefield BJ",
+        "McManus RJ"
+      ]
+    },
+    "38973553": {
+      "pmid": "38973553",
+      "found": true,
+      "title": "Effectiveness of digital health interventions on adherence and control of hypertension: a systematic review and meta-analysis.",
+      "abstract": "BACKGROUND: Hypertension, a risk factor for developing cardiovascular disease, is becoming increasingly prevalent worldwide. Digital health is now widely utilized for hypertension management, and numerous studies have assessed its effectiveness.\nOBJECTIVE: The review aims to analyse the effectiveness of digital health (i.e., mobile health (mHealth), telehealth, and the combination of mHealth & telehealth) on hypertensive patients, concerning three key areas: clinical outcomes, medication adherence, and adherence to lifestyle changes, as compared to standard care.\nMETHODS: The review followed the PRISMA framework. Eight electronic databases were scanned for randomized control trials focusing on the effects of mHealth or telehealth on hypertensive patients, published between 2010 and 2023. All processes were conducted by the first two authors independently. A meta-analysis was conducted for quantitative data, while a narrative synthesis was conducted for qualitative data.\nRESULTS: In total, 74 studies involving 92 686 participants were identified. The meta-analysis favoured the interventions, revealing a significant decrease in systolic blood pressure and diastolic blood pressure for mHealth, telehealth and mHealth & telehealth groups. Nevertheless, medication adherence showed improvement only in the mHealth group, while blood pressure control showed improvement in both mHealth and mHealth & telehealth groups, and BMI showed improvement only in the mHealth group. Evidence for adherence to physical activity and DASH diet/salt intake remained inconclusive.\nCONCLUSION: In general, mHealth and telehealth have demonstrated their merits in improving the clinical outcomes of hypertensive patients.",
+      "year": 2024,
+      "journal": "Journal of hypertension",
+      "authors": [
+        "Yap HJ",
+        "Lim JJJ",
+        "Tan SD",
+        "Ang CS"
+      ]
+    },
+    "30190007": {
+      "pmid": "30190007",
+      "found": true,
+      "title": "Prevention and Control of Hypertension: JACC Health Promotion Series.",
+      "abstract": "Hypertension, the leading risk factor for cardiovascular disease, originates from combined genetic, environmental, and social determinants. Environmental factors include overweight/obesity, unhealthy diet, excessive dietary sodium, inadequate dietary potassium, insufficient physical activity, and consumption of alcohol. Prevention and control of hypertension can be achieved through targeted and/or population-based strategies. For control of hypertension, the targeted strategy involves interventions to increase awareness, treatment, and control in individuals. Corresponding population-based strategies involve interventions designed to achieve a small reduction in blood pressure (BP) in the entire population. Having a usual source of care, optimizing adherence, and minimizing therapeutic inertia are associated with higher rates of BP control. The Chronic Care Model, a collaborative partnership among the patient, provider, and health system, incorporates a multilevel approach for control of hypertension. Optimizing the prevention, recognition, and care of hypertension requires a paradigm shift to team-based care and the use of strategies known to control BP.",
+      "year": 2018,
+      "journal": "Journal of the American College of Cardiology",
+      "authors": [
+        "Carey RM",
+        "Muntner P",
+        "Bosworth HB",
+        "Whelton PK"
+      ]
+    },
+    "35503345": {
+      "pmid": "35503345",
+      "found": true,
+      "title": "Effect of Self-monitoring of Blood Pressure on Blood Pressure Control in Pregnant Individuals With Chronic or Gestational Hypertension: The BUMP 2 Randomized Clinical Trial.",
+      "abstract": "IMPORTANCE: Inadequate management of elevated blood pressure is a significant contributing factor to maternal deaths. The role of blood pressure self-monitoring in pregnancy in improving clinical outcomes for the pregnant individual and infant is unclear.\nOBJECTIVE: To evaluate the effect of blood pressure self-monitoring, compared with usual care alone, on blood pressure control and other related maternal and infant outcomes, in individuals with pregnancy hypertension.\nDESIGN, SETTING, AND PARTICIPANTS: Unblinded, randomized clinical trial that recruited between November 2018 and September 2019 in 15 hospital maternity units in England. Individuals with chronic hypertension (enrolled up to 37 weeks' gestation) or with gestational hypertension (enrolled between 20 and 37 weeks' gestation). Final follow-up was in May 2020.\nINTERVENTIONS: Participants were randomized to either blood pressure self-monitoring using a validated monitor and a secure telemonitoring system in addition to usual care (n = 430) or to usual care alone (n = 420). Usual care comprised blood pressure measured by health care professionals at regular antenatal clinics.\nMAIN OUTCOMES AND MEASURES: The primary maternal outcome was the difference in mean systolic blood pressure recorded by health care professionals between randomization and birth.\nRESULTS: Among 454 participants with chronic hypertension (mean age, 36 years; mean gestation at entry, 20 weeks) and 396 with gestational hypertension (mean age, 34 years; mean gestation at entry, 33 weeks) who were randomized, primary outcome data were available from 444 (97.8%) and 377 (95.2%), respectively. In the chronic hypertension cohort, there was no statistically significant difference in mean systolic blood pressure for the self-monitoring groups vs the usual care group (133.8 mm Hg vs 133.6 mm Hg, respectively; adjusted mean difference, 0.03 mm Hg [95% CI, -1.73 to 1.79]). In the gestational hypertension cohort, there was also no significant difference in mean systolic blood pressure (137.6 mm Hg compared with 137.2 mm Hg; adjusted mean difference, -0.03 mm Hg [95% CI, -2.29 to 2.24]). There were 8 serious adverse events in the self-monitoring group (4 in each cohort) and 3 in the usual care group (2 in the chronic hypertension cohort and 1 in the gestational hypertension cohort).\nCONCLUSIONS AND RELEVANCE: Among pregnant individuals with chronic or gestational hypertension, blood pressure self-monitoring with telemonitoring, compared with usual care, did not lead to significantly improved clinic-based blood pressure control.\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03334149.",
+      "year": 2022,
+      "journal": "JAMA",
+      "authors": [
+        "Chappell LC",
+        "Tucker KL",
+        "Galal U",
+        "Yu LM",
+        "Campbell H",
+        "Rivero-Arias O",
+        "Allen J",
+        "Band R",
+        "Chisholm A",
+        "Crawford C",
+        "Dougall G",
+        "Engonidou L",
+        "Franssen M",
+        "Green M",
+        "Greenfield S",
+        "Hinton L",
+        "Hodgkinson J",
+        "Lavallee L",
+        "Leeson P",
+        "McCourt C",
+        "Mackillop L",
+        "Sandall J",
+        "Santos M",
+        "Tarassenko L",
+        "Velardo C",
+        "Wilson H",
+        "Yardley L",
+        "McManus RJ",
+        "BUMP 2 Investigators"
+      ]
+    }
+  },
+  "rag_candidates": [],
+  "rag_abstracts": {},
+  "rag_succeeded": false,
+  "rag_error": "RAG_DATABASE_URL is not configured",
+  "extraction": {
+    "evidence_sufficient": true,
+    "gap_note": "Evidence is mixed and depends on intervention type, co-interventions and population. The question is broad, so findings are limited to the strongest, most direct studies. PMID 40854231 and PMID 30190007 do not directly test telehealth and were not used.",
+    "claims": [
+      {
+        "quote": "In general, mHealth and telehealth have demonstrated their merits in improving the clinical outcomes of hypertensive patients.",
+        "reason": "A meta-analysis of 74 RCTs directly summarizes telehealth effectiveness in hypertension.",
+        "claim": "A systematic review and meta-analysis of 74 studies concluded that mHealth and telehealth improved clinical outcomes in hypertensive patients.",
+        "pmid": "38973553"
+      },
+      {
+        "quote": "The meta-analysis favoured the interventions, revealing a significant decrease in systolic blood pressure and diastolic blood pressure for mHealth, telehealth and mHealth & telehealth groups.",
+        "reason": "Shows pooled BP reductions specifically for telehealth groups.",
+        "claim": "In a meta-analysis of randomized trials, telehealth was associated with significant decreases in systolic and diastolic blood pressure in hypertensive patients compared with standard care.",
+        "pmid": "38973553"
+      },
+      {
+        "quote": "The HOME BP digital intervention for the management of hypertension by using self-monitored blood pressure led to better control of systolic blood pressure after one year than usual care, with low incremental costs.",
+        "reason": "An RCT shows a digital self-monitoring intervention improved BP control in primary care.",
+        "claim": "In UK adults with treated but poorly controlled hypertension, a digital intervention combining self-monitoring with guided self-management gave better systolic BP control at one year than usual care (mean difference -3.4 mm Hg).",
+        "pmid": "33468518"
+      },
+      {
+        "quote": "Those in the NCM plus HBPTM group had a significantly greater SBP reduction than those in the HBPTM alone group at 12 months (-15.1 mm Hg [95% CI, -17.2 to -13.0] vs -5.8 mm Hg [95% CI, -7.9 to -3.7], respectively; P < .001).",
+        "reason": "Shows telemonitoring reduced SBP and that adding nurse case management increased the reduction.",
+        "claim": "Among Black and Hispanic stroke survivors with uncontrolled hypertension, adding nurse case management to home BP telemonitoring produced a greater 12-month SBP reduction than telemonitoring alone (between-group difference -8.1 mm Hg after adjustment).",
+        "pmid": "38842799"
+      },
+      {
+        "quote": "Self-monitoring alone is not associated with lower BP or better control, but in conjunction with co-interventions (including systematic medication titration by doctors, pharmacists, or patients; education; or lifestyle counselling) leads to clinically significant BP reduction which persists for at least 12 months.",
+        "reason": "Qualifies when self-monitoring (a telehealth-type tool) works in hypertension.",
+        "claim": "An individual patient data meta-analysis found that BP self-monitoring lowered BP in hypertension only when combined with co-interventions, not when used alone.",
+        "pmid": "28926573"
+      },
+      {
+        "quote": "In this randomized clinical trial, neither remote BP monitoring nor remote BP monitoring with social support improved BP control compared with UC in adults with hypertension.",
+        "reason": "A null RCT result that counters a uniformly positive picture of telehealth.",
+        "claim": "In a trial of adults with hypertension at one Philadelphia family medicine practice, remote BP monitoring with or without social support did not significantly improve BP control versus usual care over 4 months.",
+        "pmid": "38829618"
+      },
+      {
+        "quote": "Among pregnant individuals with chronic or gestational hypertension, blood pressure self-monitoring with telemonitoring, compared with usual care, did not lead to significantly improved clinic-based blood pressure control.",
+        "reason": "Shows telemonitoring did not help BP control in pregnancy-related hypertension.",
+        "claim": "In pregnant individuals with chronic or gestational hypertension, self-monitoring with telemonitoring did not significantly improve clinic-based BP control compared with usual care.",
+        "pmid": "35503345"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "quote": "In general, mHealth and telehealth have demonstrated their merits in improving the clinical outcomes of hypertensive patients.",
+      "reason": "A meta-analysis of 74 RCTs directly summarizes telehealth effectiveness in hypertension.",
+      "claim": "A systematic review and meta-analysis of 74 studies concluded that mHealth and telehealth improved clinical outcomes in hypertensive patients.",
+      "pmid": "38973553",
+      "title": "Effectiveness of digital health interventions on adherence and control of hypertension: a systematic review and meta-analysis.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 74"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "The meta-analysis favoured the interventions, revealing a significant decrease in systolic blood pressure and diastolic blood pressure for mHealth, telehealth and mHealth & telehealth groups.",
+      "reason": "Shows pooled BP reductions specifically for telehealth groups.",
+      "claim": "In a meta-analysis of randomized trials, telehealth was associated with significant decreases in systolic and diastolic blood pressure in hypertensive patients compared with standard care.",
+      "pmid": "38973553",
+      "title": "Effectiveness of digital health interventions on adherence and control of hypertension: a systematic review and meta-analysis.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "The HOME BP digital intervention for the management of hypertension by using self-monitored blood pressure led to better control of systolic blood pressure after one year than usual care, with low incremental costs.",
+      "reason": "An RCT shows a digital self-monitoring intervention improved BP control in primary care.",
+      "claim": "In UK adults with treated but poorly controlled hypertension, a digital intervention combining self-monitoring with guided self-management gave better systolic BP control at one year than usual care (mean difference -3.4 mm Hg).",
+      "pmid": "33468518",
+      "title": "Home and Online Management and Evaluation of Blood Pressure (HOME BP) using a digital intervention in poorly controlled hypertension: randomised controlled trial.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 3.4"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "Those in the NCM plus HBPTM group had a significantly greater SBP reduction than those in the HBPTM alone group at 12 months (-15.1 mm Hg [95% CI, -17.2 to -13.0] vs -5.8 mm Hg [95% CI, -7.9 to -3.7], respectively; P < .001).",
+      "reason": "Shows telemonitoring reduced SBP and that adding nurse case management increased the reduction.",
+      "claim": "Among Black and Hispanic stroke survivors with uncontrolled hypertension, adding nurse case management to home BP telemonitoring produced a greater 12-month SBP reduction than telemonitoring alone (between-group difference -8.1 mm Hg after adjustment).",
+      "pmid": "38842799",
+      "title": "Home Blood Pressure Telemonitoring and Nurse Case Management in Black and Hispanic Patients With Stroke: A Randomized Clinical Trial.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 8.1"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "Self-monitoring alone is not associated with lower BP or better control, but in conjunction with co-interventions (including systematic medication titration by doctors, pharmacists, or patients; education; or lifestyle counselling) leads to clinically significant BP reduction which persists for at least 12 months.",
+      "reason": "Qualifies when self-monitoring (a telehealth-type tool) works in hypertension.",
+      "claim": "An individual patient data meta-analysis found that BP self-monitoring lowered BP in hypertension only when combined with co-interventions, not when used alone.",
+      "pmid": "28926573",
+      "title": "Self-monitoring of blood pressure in hypertension: A systematic review and individual patient data meta-analysis.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "In this randomized clinical trial, neither remote BP monitoring nor remote BP monitoring with social support improved BP control compared with UC in adults with hypertension.",
+      "reason": "A null RCT result that counters a uniformly positive picture of telehealth.",
+      "claim": "In a trial of adults with hypertension at one Philadelphia family medicine practice, remote BP monitoring with or without social support did not significantly improve BP control versus usual care over 4 months.",
+      "pmid": "38829618",
+      "title": "Remote Blood Pressure Monitoring With Social Support for Patients With Hypertension: A Randomized Clinical Trial.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 4"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "Among pregnant individuals with chronic or gestational hypertension, blood pressure self-monitoring with telemonitoring, compared with usual care, did not lead to significantly improved clinic-based blood pressure control.",
+      "reason": "Shows telemonitoring did not help BP control in pregnancy-related hypertension.",
+      "claim": "In pregnant individuals with chronic or gestational hypertension, self-monitoring with telemonitoring did not significantly improve clinic-based BP control compared with usual care.",
+      "pmid": "35503345",
+      "title": "Effect of Self-monitoring of Blood Pressure on Blood Pressure Control in Pregnant Individuals With Chronic or Gestational Hypertension: The BUMP 2 Randomized Clinical Trial.",
+      "flags": [],
+      "label": "supported"
+    }
+  ],
+  "rejected": [],
+  "answer": "**Short answer:** Evidence is mixed but leans positive in general hypertension populations. A meta-analysis and some trials found better BP outcomes with telehealth or digital interventions, while other trials (a Philadelphia primary care practice, pregnancy) found no significant improvement. An individual patient data meta-analysis suggests that self-monitoring helps mainly when paired with co-interventions.\n\n**Pooled evidence (hypertensive patients)**\n- A systematic review and meta-analysis concluded that mHealth and telehealth improved clinical outcomes (PMID 38973553): \"In general, mHealth and telehealth have demonstrated their merits in improving the clinical outcomes of hypertensive patients.\"\n  - Caution (partially supported): the claim's figure of 74 studies is not in the quote.\n- The same meta-analysis reported lower blood pressure (PMID 38973553): \"The meta-analysis favoured the interventions, revealing a significant decrease in systolic blood pressure and diastolic blood pressure for mHealth, telehealth and mHealth & telehealth groups.\"\n- An individual patient data meta-analysis of BP self-monitoring (PMID 28926573): \"Self-monitoring alone is not associated with lower BP or better control, but in conjunction with co-interventions (including systematic medication titration by doctors, pharmacists, or patients; education; or lifestyle counselling) leads to clinically significant BP reduction which persists for at least 12 months.\"\n\n**Individual trials with positive results**\n- UK adults with treated but poorly controlled hypertension (PMID 33468518): \"The HOME BP digital intervention for the management of hypertension by using self-monitored blood pressure led to better control of systolic blood pressure after one year than usual care, with low incremental costs.\"\n  - Caution (partially supported): the mean difference of -3.4 mm Hg is not in the quote.\n- Black and Hispanic stroke survivors with uncontrolled hypertension (PMID 38842799): \"Those in the NCM plus HBPTM group had a significantly greater SBP reduction than those in the HBPTM alone group at 12 months (-15.1 mm Hg [95% CI, -17.2 to -13.0] vs -5.8 mm Hg [95% CI, -7.9 to -3.7], respectively; P < .001).\"\n  - Caution (partially supported): the adjusted between-group difference of -8.1 mm Hg is not in the quote. This compares nurse case management plus telemonitoring with telemonitoring alone, not with usual care.\n\n**Trials with null results**\n- Adults with hypertension at one Philadelphia family medicine practice (PMID 38829618): \"In this randomized clinical trial, neither remote BP monitoring nor remote BP monitoring with social support improved BP control compared with UC in adults with hypertension.\"\n  - Caution (partially supported): the 4-month duration is not in the quote.\n- Pregnant individuals with chronic or gestational hypertension (PMID 35503345): \"Among pregnant individuals with chronic or gestational hypertension, blood pressure self-monitoring with telemonitoring, compared with usual care, did not lead to significantly improved clinic-based blood pressure control.\"\n\n**Overall:** The sources disagree. Benefit appears in pooled analyses and in some trials, particularly where monitoring is combined with active co-interventions, but not in all settings or populations. The pregnancy findings should be kept separate from those in non-pregnant adults.\n\n---\nBased on PubMed abstracts only, not full papers and not a systematic review. Not medical advice. Check each quote in the linked abstract before relying on it.",
+  "notes": [
+    "searcher: 3 queries, 12 PMIDs, 8 abstracts with text",
+    "rag: unavailable (RAG_DATABASE_URL is not configured); using full abstracts",
+    "extractor: 7 claims proposed",
+    "verifier: 7 kept, 0 dropped",
+    "writer: answer written from verified claims"
+  ]
+}

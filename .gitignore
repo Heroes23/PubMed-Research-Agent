@@ -1,4 +1,12 @@
+# Environment variables and secrets
 .env
 .dockerignore
-docker-compose.yml
-dockerfile
+__pycache__/
+*.py[cod]
+
+# Local virtual environments
+.venv/
+venv/
+
+# OS files
+.DS_Store

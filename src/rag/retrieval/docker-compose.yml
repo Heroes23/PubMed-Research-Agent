@@ -1,0 +1,21 @@
+name: rag  # keep the project name from before the move, so the existing container and volume are reused
+
+services:
+  pgvector:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_DB: pubmed_rag
+      POSTGRES_USER: pubmed
+      POSTGRES_PASSWORD: pubmed
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pgvector_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pubmed -d pubmed_rag"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  pgvector_data:

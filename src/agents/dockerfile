@@ -1,0 +1,18 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY src/agents/requirements.txt ./requirements.txt
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY src/agents ./src/agents
+COPY src/rag ./src/rag
+
+ENV PYTHONPATH=/app/src:/app/src/rag
+
+RUN useradd --create-home appuser
+USER appuser
+
+EXPOSE 8501
+
+CMD ["sh", "-c", "streamlit run src/agents/api.py --server.address=0.0.0.0 --server.port=${PORT:-8501} --server.headless=true"]

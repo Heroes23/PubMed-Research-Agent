@@ -23,7 +23,7 @@ Flow: Searcher (Haiku) → RAG → Extractor (Sonnet) → Verifier (Python) → 
 
 The pipeline makes 3 Claude calls per question on our API key. If we keep running it on our side, we still pay for every question, which is what the MCP plan is meant to avoid.
 
-Testing the MCP server in Claude Code without the pipeline's rules showed what happens without a harness. Claude ran only 1 search, overstated the evidence, and never said "abstracts only" (see `docs/mcp/test-results.md` on the `meredith` branch). So we need the rules and checks, just not on our API key.
+Testing the MCP server in Claude Code without the pipeline's rules showed what happens without a harness. Claude ran only 1 search, overstated the evidence, and never said "abstracts only" (see `src/mcp/testing/README.md`). So we need the rules and checks, just not on our API key.
 
 ## Options
 

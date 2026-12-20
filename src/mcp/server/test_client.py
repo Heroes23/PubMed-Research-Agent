@@ -1,5 +1,5 @@
 # Tests the MCP server: starts it, calls both tools, checks the fields
-# Run: python3 src/mcp_server/test_client.py
+# Run: python src/mcp/server/test_client.py
 
 import asyncio
 import sys

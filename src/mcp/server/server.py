@@ -1,20 +1,18 @@
-# MCP server for the PubMed tools in src/tools.py
-# Run: python3 src/mcp_server/server.py
+# MCP server for the PubMed tools in src/agents/tools.py
+# Run: python src/mcp/server/server.py
 
-import json
 import sys
 import threading
 import time
 from pathlib import Path
 from typing import TypedDict
-from urllib.parse import urlencode
-from urllib.request import urlopen
 
+# Import the mcp package before adding src/ to the path, so src/mcp/ can never shadow it
 from mcp.server import MCPServer
 
-# Let us import tools.py from src/ so we reuse it instead of copying it
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from tools import BASE_URL, get_abstract as tools_get_abstract, search_pubmed as tools_search_pubmed
+# Let us import the agents' tools from src/ so we reuse them instead of copying them
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+from agents.tools import get_abstract as tools_get_abstract, search_pubmed as tools_search_pubmed
 
 # NCBI allows about 3 requests per second, so wait 0.4s between requests.
 # Tool calls can run at the same time, so a lock makes them take turns.
@@ -32,7 +30,7 @@ def wait_for_ncbi():
         last_request = time.monotonic()
 
 
-# What get_abstract returns. The first four fields come from tools.py and must not change.
+# What get_abstract returns. The first four fields must not change.
 class Abstract(TypedDict):
     pmid: str
     found: bool
@@ -66,17 +64,6 @@ def get_abstract(pmid: str) -> Abstract:
     if not article["found"]:
         return {"pmid": pmid, "found": False, "title": None, "abstract": None,
                 "year": None, "journal": None, "authors": []}
-
-    # Get year, journal and authors from esummary (tools.py doesn't return them)
-    wait_for_ncbi()
-    params = {"db": "pubmed", "id": pmid, "retmode": "json"}
-    with urlopen(f"{BASE_URL}/esummary.fcgi?{urlencode(params)}", timeout=30) as response:
-        summary = json.load(response)["result"][pmid]
-
-    year = summary.get("pubdate", "")[:4]
-    article["year"] = int(year) if year.isdigit() else None
-    article["journal"] = summary.get("fulljournalname") or None
-    article["authors"] = [a["name"] for a in summary.get("authors", [])]
     return article
 
 

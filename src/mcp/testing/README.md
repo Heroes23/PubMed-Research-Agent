@@ -5,7 +5,7 @@ December 5, 2026. I connected the MCP server to Claude Code and asked it three r
 ## Setup
 
 ```bash
-claude mcp add pubmed -- /opt/anaconda3/bin/python "$(pwd)/src/mcp_server/server.py"
+claude mcp add pubmed -- /opt/anaconda3/bin/python "$(pwd)/src/mcp_server/server.py"  # path at the time; now src/mcp/server/server.py
 ```
 
 `/mcp` showed `pubmed · connected · 2 tools`.
@@ -14,7 +14,7 @@ claude mcp add pubmed -- /opt/anaconda3/bin/python "$(pwd)/src/mcp_server/server
 
 | Test | Result |
 |---|---|
-| `python src/mcp_server/test_client.py` | All checks passed |
+| `python src/mcp_server/test_client.py` (now `src/mcp/server/test_client.py`) | All checks passed |
 | `python src/agent.py` (agent still works, unchanged) | Ran, citation check `passed: True` |
 
 ## Question 1: normal question

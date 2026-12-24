@@ -1,0 +1,3 @@
+# MCP server packages (the server also imports src/agents/tools.py)
+mcp>=2.3,<3
+langchain-core

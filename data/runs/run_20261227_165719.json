@@ -1,0 +1,410 @@
+{
+  "question": "What are the most recent studies on SGLT2 inhibitors for heart failure?",
+  "rag_question": "What are the most recent studies on SGLT2 inhibitors for heart failure?",
+  "use_rag": true,
+  "queries": [
+    "SGLT2 inhibitors heart failure",
+    "SGLT2 inhibitors heart failure randomized trial 2024",
+    "SGLT2 inhibitor heart failure reduced ejection fraction outcomes"
+  ],
+  "search_log": [
+    {
+      "query": "SGLT2 inhibitors heart failure",
+      "pmids": [
+        "31584231",
+        "36216487",
+        "36581880",
+        "36607775",
+        "42218708"
+      ]
+    },
+    {
+      "query": "SGLT2 inhibitors heart failure randomized trial 2024",
+      "pmids": [
+        "38768620",
+        "38456601",
+        "38991584",
+        "38587237",
+        "37542422"
+      ]
+    },
+    {
+      "query": "SGLT2 inhibitor heart failure reduced ejection fraction outcomes",
+      "pmids": [
+        "31584231",
+        "31535829",
+        "36027570",
+        "36581880",
+        "42218708"
+      ]
+    }
+  ],
+  "abstracts": {
+    "31584231": {
+      "pmid": "31584231",
+      "found": true,
+      "title": "Evaluation of the effect of sodium-glucose co-transporter 2 inhibition with empagliflozin on morbidity and mortality of patients with chronic heart failure and a reduced ejection fraction: rationale for and design of the EMPEROR-Reduced trial.",
+      "abstract": "Drugs that inhibit the sodium-glucose co-transporter 2 (SGLT2) have been shown to reduce the risk of hospitalizations for heart failure in patients with type 2 diabetes. In populations that largely did not have heart failure at the time of enrolment, empagliflozin, canagliflozin and dapagliflozin decreased the risk of serious new-onset heart failure events by ≈30%. In addition, in the EMPA-REG OUTCOME trial, empagliflozin reduced the risk of both pump failure and sudden deaths, the two most common modes of death among patients with heart failure. In none of the three trials could the benefits of SGLT2 inhibitors on heart failure be explained by the actions of these drugs as diuretics or anti-hyperglycaemic agents. These observations raise the possibility that SGLT2 inhibitors could reduce morbidity and mortality in patients with established heart failure, including those without diabetes. The EMPEROR-Reduced trial is enrolling ≈3600 patients with heart failure and a reduced left ventricular ejection fraction (≤ 40%), half of whom are expected not to have diabetes. Patients are being randomized to placebo or empagliflozin 10 mg daily, which is added to all appropriate treatment with inhibitors of the renin-angiotensin system and neprilysin, beta-blockers and mineralocorticoid receptor antagonists. The primary endpoint is the time-to-first event analysis of the combined risk of cardiovascular death and hospitalization for heart failure, but the trial will also evaluate the effects of empagliflozin on renal function, cardiovascular death, all-cause mortality, and recurrent hospitalization events. By adjusting eligibility based on natriuretic peptide levels to the baseline ejection fraction, the trial will preferentially enrol high-risk patients. A large proportion of the participants is expected to have an ejection fraction < 30%, and the estimated annual event rate is expected to be at least 15%. The EMPEROR-Reduced trial is well-positioned to determine if the addition of empagliflozin can add meaningfully to current approaches that have established benefits in the treatment of chronic heart failure with left ventricular systolic dysfunction.",
+      "year": 2019,
+      "journal": "European journal of heart failure",
+      "authors": [
+        "Packer M",
+        "Butler J",
+        "Filippatos GS",
+        "Jamal W",
+        "Salsali A",
+        "Schnee J",
+        "Kimura K",
+        "Zeller C",
+        "George J",
+        "Brueckmann M",
+        "Anker SD",
+        "Zannad F",
+        "EMPEROR-Reduced Trial Committees and Investigators"
+      ]
+    },
+    "38768620": {
+      "pmid": "38768620",
+      "found": true,
+      "title": "Effect of SGLT2 inhibitors on heart failure outcomes and cardiovascular death across the cardiometabolic disease spectrum: a systematic review and meta-analysis.",
+      "abstract": "BACKGROUND: Sodium-glucose co-transporter-2 (SGLT2) inhibitors have been studied in patients with heart failure, type 2 diabetes, chronic kidney disease, atherosclerotic cardiovascular disease, and acute myocardial infarction. Individual trials were powered to study composite outcomes in one disease state. We aimed to evaluate the treatment effect of SGLT2 inhibitors on specific clinical endpoints across multiple demographic and disease subgroups.\nMETHODS: In this systematic review and meta-analysis, we queried online databases (PubMed, Cochrane CENTRAL, and SCOPUS) up to Feb 10, 2024, for primary and secondary analyses of large trials (n>1000) of SGLT2 inhibitors in patients with heart failure, type 2 diabetes, chronic kidney disease, and atherosclerotic cardiovascular disease (including acute myocardial infarction). Outcomes studied included composite of first hospitalisation for heart failure or cardiovascular death, first hospitalisation for heart failure, cardiovascular death, total (first and recurrent) hospitalisation for heart failure, and all-cause mortality. Effect sizes were pooled using random-effects models. This study is registered with PROSPERO, CRD42024513836.\nFINDINGS: We included 15 trials (N=100 952). Compared with placebo, SGLT2 inhibitors reduced the risk of first hospitalisation for heart failure by 29% in patients with heart failure (hazard ratio [HR] 0·71 [95% CI 0·67-0·77]), 28% in patients with type 2 diabetes (0·72 [0·67-0·77]), 32% in patients with chronic kidney disease (0·68 [0·61-0·77]), and 28% in patients with atherosclerotic cardiovascular disease (0·72 [0·66-0·79]). SGLT2 inhibitors reduced cardiovascular death by 14% in patients with heart failure (HR 0·86 [95% CI 0·79-0·93]), 15% in patients with type 2 diabetes (0·85 [0·79-0·91]), 11% in patients with chronic kidney disease (0·89 [0·82-0·96]), and 13% in patients with atherosclerotic cardiovascular disease (0·87 [0·78-0·97]). The benefit of SGLT2 inhibitors on both first hospitalisation for heart failure and cardiovascular death was consistent across the majority of the 51 subgroups studied. Notable exceptions included acute myocardial infarction (22% reduction in first hospitalisation for heart failure; no effect on cardiovascular death) and heart failure with preserved ejection fraction (26% reduction in first hospitalisation for heart failure; no effect on cardiovascular death).\nINTERPRETATION: SGLT2 inhibitors reduced heart failure events and cardiovascular death in patients with heart failure, type 2 diabetes, chronic kidney disease, and atherosclerotic cardiovascular disease. These effects were consistent across a wide range of subgroups within these populations. This supports the eligibility of a large population with cardiorenal-metabolic diseases for treatment with SGLT2 inhibitors.\nFUNDING: None.",
+      "year": 2024,
+      "journal": "The lancet. Diabetes & endocrinology",
+      "authors": [
+        "Usman MS",
+        "Bhatt DL",
+        "Hameed I",
+        "Anker SD",
+        "Cheng AYY",
+        "Hernandez AF",
+        "Jones WS",
+        "Khan MS",
+        "Petrie MC",
+        "Udell JA",
+        "Friede T",
+        "Butler J"
+      ]
+    },
+    "36216487": {
+      "pmid": "36216487",
+      "found": true,
+      "title": "SGLT2 Inhibitors and Heart Failure with Preserved Ejection Fraction.",
+      "abstract": "The trials of SLGT2 inhibitors in type 2 diabetes suggested a potential benefit of these drugs in patients with heart failure. When randomized trials confirmed their benefit in heart failure with reduced ejection fraction, attention turned to heart failure with preserved ejection fraction (HFPEF). In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001). This was driven by a reduction in worsening HF events. SGLT2 inhibitors are likely to become the new standard of care in patients with HFPEF.",
+      "year": 2022,
+      "journal": "Heart failure clinics",
+      "authors": [
+        "Jhund PS"
+      ]
+    },
+    "38456601": {
+      "pmid": "38456601",
+      "found": true,
+      "title": "SGLT2 inhibitors: from glucose-lowering to cardiovascular benefits.",
+      "abstract": "An increasing number of individuals are at high risk of type 2 diabetes (T2D) and its cardiovascular complications, including heart failure (HF), chronic kidney disease (CKD), and eventually premature death. The sodium-glucose co-transporter-2 (SGLT2) protein sits in the proximal tubule of human nephrons to regulate glucose reabsorption and its inhibition by gliflozins represents the cornerstone of contemporary T2D and HF management. Herein, we aim to provide an updated overview of the pleiotropy of gliflozins, provide mechanistic insights and delineate related cardiovascular (CV) benefits. By discussing contemporary evidence obtained in preclinical models and landmark randomized controlled trials, we move from bench to bedside across the broad spectrum of cardio- and cerebrovascular diseases. With landmark randomized controlled trials confirming a reduction in major adverse CV events (MACE; composite endpoint of CV death, non-fatal myocardial infarction, and non-fatal stroke), SGLT2 inhibitors strongly mitigate the risk for heart failure hospitalization in diabetics and non-diabetics alike while conferring renoprotection in specific patient populations. Along four major pathophysiological axes (i.e. at systemic, vascular, cardiac, and renal levels), we provide insights into the key mechanisms that may underlie their beneficial effects, including gliflozins' role in the modulation of inflammation, oxidative stress, cellular energy metabolism, and housekeeping mechanisms. We also discuss how this drug class controls hyperglycaemia, ketogenesis, natriuresis, and hyperuricaemia, collectively contributing to their pleiotropic effects. Finally, evolving data in the setting of cerebrovascular diseases and arrhythmias are presented and potential implications for future research and clinical practice are comprehensively reviewed.",
+      "year": 2024,
+      "journal": "Cardiovascular research",
+      "authors": [
+        "Preda A",
+        "Montecucco F",
+        "Carbone F",
+        "Camici GG",
+        "Lüscher TF",
+        "Kraler S",
+        "Liberale L"
+      ]
+    },
+    "31535829": {
+      "pmid": "31535829",
+      "found": true,
+      "title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction.",
+      "abstract": "BACKGROUND: In patients with type 2 diabetes, inhibitors of sodium-glucose cotransporter 2 (SGLT2) reduce the risk of a first hospitalization for heart failure, possibly through glucose-independent mechanisms. More data are needed regarding the effects of SGLT2 inhibitors in patients with established heart failure and a reduced ejection fraction, regardless of the presence or absence of type 2 diabetes.\nMETHODS: In this phase 3, placebo-controlled trial, we randomly assigned 4744 patients with New York Heart Association class II, III, or IV heart failure and an ejection fraction of 40% or less to receive either dapagliflozin (at a dose of 10 mg once daily) or placebo, in addition to recommended therapy. The primary outcome was a composite of worsening heart failure (hospitalization or an urgent visit resulting in intravenous therapy for heart failure) or cardiovascular death.\nRESULTS: Over a median of 18.2 months, the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001). A first worsening heart failure event occurred in 237 patients (10.0%) in the dapagliflozin group and in 326 patients (13.7%) in the placebo group (hazard ratio, 0.70; 95% CI, 0.59 to 0.83). Death from cardiovascular causes occurred in 227 patients (9.6%) in the dapagliflozin group and in 273 patients (11.5%) in the placebo group (hazard ratio, 0.82; 95% CI, 0.69 to 0.98); 276 patients (11.6%) and 329 patients (13.9%), respectively, died from any cause (hazard ratio, 0.83; 95% CI, 0.71 to 0.97). Findings in patients with diabetes were similar to those in patients without diabetes. The frequency of adverse events related to volume depletion, renal dysfunction, and hypoglycemia did not differ between treatment groups.\nCONCLUSIONS: Among patients with heart failure and a reduced ejection fraction, the risk of worsening heart failure or death from cardiovascular causes was lower among those who received dapagliflozin than among those who received placebo, regardless of the presence or absence of diabetes. (Funded by AstraZeneca; DAPA-HF ClinicalTrials.gov number, NCT03036124.).",
+      "year": 2019,
+      "journal": "The New England journal of medicine",
+      "authors": [
+        "McMurray JJV",
+        "Solomon SD",
+        "Inzucchi SE",
+        "Køber L",
+        "Kosiborod MN",
+        "Martinez FA",
+        "Ponikowski P",
+        "Sabatine MS",
+        "Anand IS",
+        "Bělohlávek J",
+        "Böhm M",
+        "Chiang CE",
+        "Chopra VK",
+        "de Boer RA",
+        "Desai AS",
+        "Diez M",
+        "Drozdz J",
+        "Dukát A",
+        "Ge J",
+        "Howlett JG",
+        "Katova T",
+        "Kitakaze M",
+        "Ljungman CEA",
+        "Merkely B",
+        "Nicolau JC",
+        "O'Meara E",
+        "Petrie MC",
+        "Vinh PN",
+        "Schou M",
+        "Tereshchenko S",
+        "Verma S",
+        "Held C",
+        "DeMets DL",
+        "Docherty KF",
+        "Jhund PS",
+        "Bengtsson O",
+        "Sjöstrand M",
+        "Langkilde AM",
+        "DAPA-HF Trial Committees and Investigators"
+      ]
+    },
+    "36581880": {
+      "pmid": "36581880",
+      "found": true,
+      "title": "Sodium-glucose co-transporter 2 inhibitors in heart failure with mildly reduced or preserved ejection fraction: an updated systematic review and meta-analysis.",
+      "abstract": "OBJECTIVES: Heart failure with mildly reduced ejection fraction (HFmrEF)  or  heart failure with preserved ejection fraction (HFpEF)  are associated with significant morbidity and mortality, as well as growing health and economic burden. Sodium-glucose co-transporter 2 (SGLT2) inhibitors are very promising for the outcome improvement of patients with HFpEF or HFmrEF. The meta-analysis was performed to investigate the effects of SGLT2 inhibitors in HFpEF or  HFmrEF, by pooling data from all clinically randomized controlled trials (RCTs) available to increase power to testify.\nMETHODS: Studies were searched in electronic databases from inception to November, 2022. We performed a meta-analysis to estimate the effect of SGLT2 inhibitors on clinical endpoints in patients with HFpEF or HFmrEF, using trial-level data with consistent endpoint definitions. The primary outcome was the composite of heart failure (HF) hospitalization or cardiovascular death. Hazard ratio (HR) was pooled with 95% confidence interval (CI) for dichotomous data. This study was registered with INPLASY 2022110095.\nRESULTS: Six studies involving 15,989 participants were included into the final analysis. Pooled analyses revealed that SGLT2 inhibitors significantly reduced the composite of HF hospitalization or cardiovascular death [HR: 0.79 (0.72-0.85); I2 = 0%; P < 0.00001] and HF hospitalizations [HR: 0.74 (0.67-0.82); I2 = 0%; P < 0.00001]. This finding was seen in both HFmrEF trials [HR: 0.76 (0.67-0.87); I2 = 49%; P < 0.0001] and HFpEF subgroup studies [HR: 0.70 (0.53-0.93); I2 = 0%; P = 0.01]. The incidence of any serious adverse events [OR: 0.89 (0.83-0.96); I2 = 0%; P = 0.002] was significantly lower in the SGLT2 inhibitor arm. No significant differences were observed between the two groups with regard to cardiovascular death and all-cause death.\nCONCLUSIONS: This meta-analysis of patients with heart failure of left ventricular ejection fraction (LVEF) > 40% showed that SGLT2 inhibitors significantly reduce the risk of  the composite of cardiovascular death and hospitalization for heart failure, but not cardiovascular death and all-cause death. Nevertheless, given that SGLT2 inhibitors may reduce the risk of hospitalization for heart failure, they should be considered the fundamental treatment for all patients with HFpEF or  HFmrEF.",
+      "year": 2022,
+      "journal": "European journal of medical research",
+      "authors": [
+        "Wang Y",
+        "Gao T",
+        "Meng C",
+        "Li S",
+        "Bi L",
+        "Geng Y",
+        "Zhang P"
+      ]
+    },
+    "38991584": {
+      "pmid": "38991584",
+      "found": true,
+      "title": "Efficacy and safety of SGLT2 inhibitors with and without glucagon-like peptide 1 receptor agonists: a SMART-C collaborative meta-analysis of randomised controlled trials.",
+      "abstract": "BACKGROUND: SGLT2 inhibitors and GLP-1 receptor agonists both improve cardiovascular and kidney outcomes in patients with type 2 diabetes. We sought to evaluate whether the benefits of SGLT2 inhibitors are consistent in patients receiving and not receiving GLP-1 receptor agonists.\nMETHODS: We conducted a collaborative meta-analysis of trials included in the SGLT2 Inhibitor Meta-Analysis Cardio-Renal Trialists' Consortium, restricted to participants with diabetes. Treatment effects from individual trials were obtained from Cox regression models and pooled using inverse variance weighted meta-analysis. The two main cardiovascular outcomes assessed included major adverse cardiovascular events (nonfatal myocardial infarction, nonfatal stroke, or cardiovascular death), and hospitalisation for heart failure or cardiovascular death. The main kidney outcomes assessed were chronic kidney disease progression (≥40% decline in estimated glomerular filtration rate [eGFR], kidney failure [eGFR <15 mL/min/1·73 m2, chronic dialysis, or kidney transplantation], or death due to kidney failure), and the rate of change in eGFR over time. Safety outcomes were also assessed.\nFINDINGS: Across 12 randomised, double-blind, placebo-controlled trials, 3065 (4·2%) of 73 238 participants with diabetes were using GLP-1 receptor agonists at baseline. SGLT2 inhibitors reduced the risk of major adverse cardiovascular events in participants both receiving and not receiving GLP-1 receptor agonists (hazard ratio [HR] 0·81, 95% CI 0·63-1·03 vs 0·90, 0·86-0·94; p-heterogeneity=0·31). Effects on hospitalisation for heart failure or cardiovascular death (0·76, 0·57-1·01 vs 0·78, 0·74-0·82; p-heterogeneity=0·90) and chronic kidney disease progression (0·65, 0·46-0·94 vs 0·67, 0·62-0·72; p-heterogeneity=0·81) were also consistent regardless of GLP-1 receptor agonist use, as was the effect on the chronic rate of change in eGFR over time (heterogeneity=0·92). Fewer serious adverse events occurred with SGLT2 inhibitors compared with placebo, irrespective of GLP-1 receptor agonist use (relative risk 0·87, 95% CI 0·79-0·96 vs 0·91, 0·89-0·93; p-heterogeneity=0·41).\nINTERPRETATION: The effects of SGLT2 inhibitors on cardiovascular and kidney outcomes are consistent regardless of the background use of GLP-1 receptor agonists. These findings suggest independent effects of these evidence-based therapies and support clinical practice guidelines recommending the use of these agents in combination to improve cardiovascular and kidney metabolic outcomes.\nFUNDING: National Health and Medical Research Council of Australia and the Ramaciotti Foundation.",
+      "year": 2024,
+      "journal": "The lancet. Diabetes & endocrinology",
+      "authors": [
+        "Apperloo EM",
+        "Neuen BL",
+        "Fletcher RA",
+        "Jongs N",
+        "Anker SD",
+        "Bhatt DL",
+        "Butler J",
+        "Cherney DZI",
+        "Herrington WG",
+        "Inzucchi SE",
+        "Jardine MJ",
+        "Liu CC",
+        "Mahaffey KW",
+        "McGuire DK",
+        "McMurray JJV",
+        "Neal B",
+        "Packer M",
+        "Perkovic V",
+        "Sabatine MS",
+        "Solomon SD",
+        "Staplin N",
+        "Szarek M",
+        "Vaduganathan M",
+        "Wanner C",
+        "Wheeler DC",
+        "Wiviott SD",
+        "Zannad F",
+        "Heerspink HJL"
+      ]
+    },
+    "36027570": {
+      "pmid": "36027570",
+      "found": true,
+      "title": "Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction.",
+      "abstract": "BACKGROUND: Sodium-glucose cotransporter 2 (SGLT2) inhibitors reduce the risk of hospitalization for heart failure and cardiovascular death among patients with chronic heart failure and a left ventricular ejection fraction of 40% or less. Whether SGLT2 inhibitors are effective in patients with a higher left ventricular ejection fraction remains less certain.\nMETHODS: We randomly assigned 6263 patients with heart failure and a left ventricular ejection fraction of more than 40% to receive dapagliflozin (at a dose of 10 mg once daily) or matching placebo, in addition to usual therapy. The primary outcome was a composite of worsening heart failure (which was defined as either an unplanned hospitalization for heart failure or an urgent visit for heart failure) or cardiovascular death, as assessed in a time-to-event analysis.\nRESULTS: Over a median of 2.3 years, the primary outcome occurred in 512 of 3131 patients (16.4%) in the dapagliflozin group and in 610 of 3132 patients (19.5%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.92; P<0.001). Worsening heart failure occurred in 368 patients (11.8%) in the dapagliflozin group and in 455 patients (14.5%) in the placebo group (hazard ratio, 0.79; 95% CI, 0.69 to 0.91); cardiovascular death occurred in 231 patients (7.4%) and 261 patients (8.3%), respectively (hazard ratio, 0.88; 95% CI, 0.74 to 1.05). Total events and symptom burden were lower in the dapagliflozin group than in the placebo group. Results were similar among patients with a left ventricular ejection fraction of 60% or more and those with a left ventricular ejection fraction of less than 60%, and results were similar in prespecified subgroups, including patients with or without diabetes. The incidence of adverse events was similar in the two groups.\nCONCLUSIONS: Dapagliflozin reduced the combined risk of worsening heart failure or cardiovascular death among patients with heart failure and a mildly reduced or preserved ejection fraction. (Funded by AstraZeneca; DELIVER ClinicalTrials.gov number, NCT03619213.).",
+      "year": 2022,
+      "journal": "The New England journal of medicine",
+      "authors": [
+        "Solomon SD",
+        "McMurray JJV",
+        "Claggett B",
+        "de Boer RA",
+        "DeMets D",
+        "Hernandez AF",
+        "Inzucchi SE",
+        "Kosiborod MN",
+        "Lam CSP",
+        "Martinez F",
+        "Shah SJ",
+        "Desai AS",
+        "Jhund PS",
+        "Belohlavek J",
+        "Chiang CE",
+        "Borleffs CJW",
+        "Comin-Colet J",
+        "Dobreanu D",
+        "Drozdz J",
+        "Fang JC",
+        "Alcocer-Gamba MA",
+        "Al Habeeb W",
+        "Han Y",
+        "Cabrera Honorio JW",
+        "Janssens SP",
+        "Katova T",
+        "Kitakaze M",
+        "Merkely B",
+        "O'Meara E",
+        "Saraiva JFK",
+        "Tereshchenko SN",
+        "Thierer J",
+        "Vaduganathan M",
+        "Vardeny O",
+        "Verma S",
+        "Pham VN",
+        "Wilderäng U",
+        "Zaozerska N",
+        "Bachus E",
+        "Lindholm D",
+        "Petersson M",
+        "Langkilde AM",
+        "DELIVER Trial Committees and Investigators"
+      ]
+    }
+  },
+  "rag_candidates": [],
+  "rag_abstracts": {},
+  "rag_succeeded": false,
+  "rag_error": "RAG_DATABASE_URL is not configured",
+  "extraction": {
+    "evidence_sufficient": true,
+    "gap_note": "The question asks about 'most recent' studies; abstracts lack publication dates, so recency cannot be verified directly. Claims are drawn from the abstracts that best address SGLT2 inhibitors in heart failure, including a 2024 meta-analysis (PMID 38768620) and a 2022 meta-analysis (PMID 36581880).",
+    "claims": [
+      {
+        "quote": "We included 15 trials (N=100 952). Compared with placebo, SGLT2 inhibitors reduced the risk of first hospitalisation for heart failure by 29% in patients with heart failure (hazard ratio [HR] 0·71 [95% CI 0·67-0·77]), 28% in patients with type 2 diabetes (0·72 [0·67-0·77]), 32% in patients with chronic kidney disease (0·68 [0·61-0·77]), and 28% in patients with atherosclerotic cardiovascular disease (0·72 [0·66-0·79]).",
+        "reason": "A recent meta-analysis quantifies the effect of SGLT2 inhibitors on heart failure hospitalisation across populations including heart failure.",
+        "claim": "In a meta-analysis of 15 trials (N=100 952), SGLT2 inhibitors reduced first hospitalisation for heart failure by 29% in patients with heart failure (HR 0.71) compared with placebo.",
+        "pmid": "38768620"
+      },
+      {
+        "quote": "Notable exceptions included acute myocardial infarction (22% reduction in first hospitalisation for heart failure; no effect on cardiovascular death) and heart failure with preserved ejection fraction (26% reduction in first hospitalisation for heart failure; no effect on cardiovascular death).",
+        "reason": "Shows where the benefit of SGLT2 inhibitors differed, including in HFpEF.",
+        "claim": "In the meta-analysis, patients with heart failure with preserved ejection fraction had a 26% reduction in first heart failure hospitalisation with SGLT2 inhibitors but no effect on cardiovascular death.",
+        "pmid": "38768620"
+      },
+      {
+        "quote": "Pooled analyses revealed that SGLT2 inhibitors significantly reduced the composite of HF hospitalization or cardiovascular death [HR: 0.79 (0.72-0.85); I2 = 0%; P < 0.00001] and HF hospitalizations [HR: 0.74 (0.67-0.82); I2 = 0%; P < 0.00001].",
+        "reason": "Meta-analysis of SGLT2 inhibitors in HFmrEF/HFpEF with pooled outcomes.",
+        "claim": "In a meta-analysis of six studies (15,989 participants) with heart failure with mildly reduced or preserved ejection fraction, SGLT2 inhibitors reduced the composite of HF hospitalization or cardiovascular death (HR 0.79) and HF hospitalizations (HR 0.74).",
+        "pmid": "36581880"
+      },
+      {
+        "quote": "Over a median of 2.3 years, the primary outcome occurred in 512 of 3131 patients (16.4%) in the dapagliflozin group and in 610 of 3132 patients (19.5%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.92; P<0.001).",
+        "reason": "Primary result of the DELIVER randomized trial of dapagliflozin in heart failure with EF above 40%.",
+        "claim": "In DELIVER, dapagliflozin reduced the composite of worsening heart failure or cardiovascular death versus placebo (HR 0.82) in patients with heart failure and a left ventricular ejection fraction above 40%.",
+        "pmid": "36027570"
+      },
+      {
+        "quote": "In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001). This was driven by a reduction in worsening HF events.",
+        "reason": "Reports EMPEROR-Preserved result for empagliflozin in HFpEF.",
+        "claim": "In the EMPEROR-Preserved trial, empagliflozin reduced cardiovascular death or heart failure hospitalization (HR 0.79) in patients with heart failure with preserved ejection fraction, driven by fewer worsening HF events.",
+        "pmid": "36216487"
+      },
+      {
+        "quote": "Over a median of 18.2 months, the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001).",
+        "reason": "Primary result of the DAPA-HF trial in heart failure with reduced ejection fraction.",
+        "claim": "In DAPA-HF, dapagliflozin reduced worsening heart failure or cardiovascular death versus placebo (HR 0.74) in patients with heart failure and an ejection fraction of 40% or less.",
+        "pmid": "31535829"
+      },
+      {
+        "quote": "The EMPEROR-Reduced trial is enrolling ≈3600 patients with heart failure and a reduced left ventricular ejection fraction (≤ 40%), half of whom are expected not to have diabetes.",
+        "reason": "Describes the design of an empagliflozin trial in HFrEF; only the rationale and design are reported, not results.",
+        "claim": "The EMPEROR-Reduced trial design enrolls about 3600 patients with heart failure and reduced ejection fraction (≤40%) to test empagliflozin, and this abstract reports no results.",
+        "pmid": "31584231"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "quote": "We included 15 trials (N=100 952). Compared with placebo, SGLT2 inhibitors reduced the risk of first hospitalisation for heart failure by 29% in patients with heart failure (hazard ratio [HR] 0·71 [95% CI 0·67-0·77]), 28% in patients with type 2 diabetes (0·72 [0·67-0·77]), 32% in patients with chronic kidney disease (0·68 [0·61-0·77]), and 28% in patients with atherosclerotic cardiovascular disease (0·72 [0·66-0·79]).",
+      "reason": "A recent meta-analysis quantifies the effect of SGLT2 inhibitors on heart failure hospitalisation across populations including heart failure.",
+      "claim": "In a meta-analysis of 15 trials (N=100 952), SGLT2 inhibitors reduced first hospitalisation for heart failure by 29% in patients with heart failure (HR 0.71) compared with placebo.",
+      "pmid": "38768620",
+      "title": "Effect of SGLT2 inhibitors on heart failure outcomes and cardiovascular death across the cardiometabolic disease spectrum: a systematic review and meta-analysis.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 0.71"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "Notable exceptions included acute myocardial infarction (22% reduction in first hospitalisation for heart failure; no effect on cardiovascular death) and heart failure with preserved ejection fraction (26% reduction in first hospitalisation for heart failure; no effect on cardiovascular death).",
+      "reason": "Shows where the benefit of SGLT2 inhibitors differed, including in HFpEF.",
+      "claim": "In the meta-analysis, patients with heart failure with preserved ejection fraction had a 26% reduction in first heart failure hospitalisation with SGLT2 inhibitors but no effect on cardiovascular death.",
+      "pmid": "38768620",
+      "title": "Effect of SGLT2 inhibitors on heart failure outcomes and cardiovascular death across the cardiometabolic disease spectrum: a systematic review and meta-analysis.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 2"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "Pooled analyses revealed that SGLT2 inhibitors significantly reduced the composite of HF hospitalization or cardiovascular death [HR: 0.79 (0.72-0.85); I2 = 0%; P < 0.00001] and HF hospitalizations [HR: 0.74 (0.67-0.82); I2 = 0%; P < 0.00001].",
+      "reason": "Meta-analysis of SGLT2 inhibitors in HFmrEF/HFpEF with pooled outcomes.",
+      "claim": "In a meta-analysis of six studies (15,989 participants) with heart failure with mildly reduced or preserved ejection fraction, SGLT2 inhibitors reduced the composite of HF hospitalization or cardiovascular death (HR 0.79) and HF hospitalizations (HR 0.74).",
+      "pmid": "36581880",
+      "title": "Sodium-glucose co-transporter 2 inhibitors in heart failure with mildly reduced or preserved ejection fraction: an updated systematic review and meta-analysis.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 15, 989"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "Over a median of 2.3 years, the primary outcome occurred in 512 of 3131 patients (16.4%) in the dapagliflozin group and in 610 of 3132 patients (19.5%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.92; P<0.001).",
+      "reason": "Primary result of the DELIVER randomized trial of dapagliflozin in heart failure with EF above 40%.",
+      "claim": "In DELIVER, dapagliflozin reduced the composite of worsening heart failure or cardiovascular death versus placebo (HR 0.82) in patients with heart failure and a left ventricular ejection fraction above 40%.",
+      "pmid": "36027570",
+      "title": "Dapagliflozin in Heart Failure with Mildly Reduced or Preserved Ejection Fraction.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 40"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001). This was driven by a reduction in worsening HF events.",
+      "reason": "Reports EMPEROR-Preserved result for empagliflozin in HFpEF.",
+      "claim": "In the EMPEROR-Preserved trial, empagliflozin reduced cardiovascular death or heart failure hospitalization (HR 0.79) in patients with heart failure with preserved ejection fraction, driven by fewer worsening HF events.",
+      "pmid": "36216487",
+      "title": "SGLT2 Inhibitors and Heart Failure with Preserved Ejection Fraction.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Over a median of 18.2 months, the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001).",
+      "reason": "Primary result of the DAPA-HF trial in heart failure with reduced ejection fraction.",
+      "claim": "In DAPA-HF, dapagliflozin reduced worsening heart failure or cardiovascular death versus placebo (HR 0.74) in patients with heart failure and an ejection fraction of 40% or less.",
+      "pmid": "31535829",
+      "title": "Dapagliflozin in Patients with Heart Failure and Reduced Ejection Fraction.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 40"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "The EMPEROR-Reduced trial is enrolling ≈3600 patients with heart failure and a reduced left ventricular ejection fraction (≤ 40%), half of whom are expected not to have diabetes.",
+      "reason": "Describes the design of an empagliflozin trial in HFrEF; only the rationale and design are reported, not results.",
+      "claim": "The EMPEROR-Reduced trial design enrolls about 3600 patients with heart failure and reduced ejection fraction (≤40%) to test empagliflozin, and this abstract reports no results.",
+      "pmid": "31584231",
+      "title": "Evaluation of the effect of sodium-glucose co-transporter 2 inhibition with empagliflozin on morbidity and mortality of patients with chronic heart failure and a reduced ejection fraction: rationale for and design of the EMPEROR-Reduced trial.",
+      "flags": [],
+      "label": "supported"
+    }
+  ],
+  "rejected": [],
+  "answer": "**Short answer:** The claims here include a large pooled meta-analysis (PMID 38768620), a meta-analysis restricted to HF with mildly reduced or preserved EF (PMID 36581880), and individual trials (DELIVER, EMPEROR-Preserved, DAPA-HF). They consistently report fewer heart failure hospitalizations or cardiovascular death with SGLT2 inhibitors than with placebo. I cannot say which study is most recent, because no publication dates were provided. Several claims are only partially supported, as noted below.\n\n**Meta-analyses**\n\n- A meta-analysis of 15 trials (N=100 952) found SGLT2 inhibitors reduced first hospitalisation for heart failure by 29% in patients with heart failure versus placebo (PMID 38768620). Quote: \"We included 15 trials (N=100 952). Compared with placebo, SGLT2 inhibitors reduced the risk of first hospitalisation for heart failure by 29% in patients with heart failure (hazard ratio [HR] 0·71 [95% CI 0·67-0·77]), 28% in patients with type 2 diabetes (0·72 [0·67-0·77]), 32% in patients with chronic kidney disease (0·68 [0·61-0·77]), and 28% in patients with atherosclerotic cardiovascular disease (0·72 [0·66-0·79]).\"\n  - Caution (partially supported): the flag notes that the number 0.71 in the claim is not in the quote in that exact form (the quote uses 0·71).\n- In the same meta-analysis, patients with heart failure with preserved ejection fraction had a 26% reduction in first heart failure hospitalisation but no effect on cardiovascular death (PMID 38768620). Quote: \"Notable exceptions included acute myocardial infarction (22% reduction in first hospitalisation for heart failure; no effect on cardiovascular death) and heart failure with preserved ejection fraction (26% reduction in first hospitalisation for heart failure; no effect on cardiovascular death).\"\n  - Caution (partially supported): the flag notes that the number 2 in the claim is not in the quote.\n- A meta-analysis of six studies (15,989 participants) in HF with mildly reduced or preserved EF found reductions in the composite of HF hospitalization or cardiovascular death (HR 0.79) and in HF hospitalizations (HR 0.74) (PMID 36581880). Quote: \"Pooled analyses revealed that SGLT2 inhibitors significantly reduced the composite of HF hospitalization or cardiovascular death [HR: 0.79 (0.72-0.85); I2 = 0%; P < 0.00001] and HF hospitalizations [HR: 0.74 (0.67-0.82); I2 = 0%; P < 0.00001].\"\n  - Caution (partially supported): the flag notes that the numbers 15 and 989 (the participant count) are not in the quote.\n\n**Trials in HF with preserved or mildly reduced EF (above 40%)**\n\n- In DELIVER, dapagliflozin reduced the composite of worsening heart failure or cardiovascular death versus placebo (HR 0.82) in patients with an LVEF above 40% (PMID 36027570). Quote: \"Over a median of 2.3 years, the primary outcome occurred in 512 of 3131 patients (16.4%) in the dapagliflozin group and in 610 of 3132 patients (19.5%) in the placebo group (hazard ratio, 0.82; 95% confidence interval [CI], 0.73 to 0.92; P<0.001).\"\n  - Caution (partially supported): the flag notes that the number 40 (the EF threshold) is not in the quote.\n- In EMPEROR-Preserved, empagliflozin reduced cardiovascular death or heart failure hospitalization (HR 0.79) in HFpEF, driven by fewer worsening HF events (PMID 36216487). Quote: \"In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001). This was driven by a reduction in worsening HF events.\"\n\n**Trials in HF with reduced EF (40% or less)**\n\n- In DAPA-HF, dapagliflozin reduced worsening heart failure or cardiovascular death versus placebo (HR 0.74) in patients with an EF of 40% or less (PMID 31535829). Quote: \"Over a median of 18.2 months, the primary outcome occurred in 386 of 2373 patients (16.3%) in the dapagliflozin group and in 502 of 2371 patients (21.2%) in the placebo group (hazard ratio, 0.74; 95% confidence interval [CI], 0.65 to 0.85; P<0.001).\"\n  - Caution (partially supported): the flag notes that the number 40 (the EF threshold) is not in the quote.\n- The EMPEROR-Reduced design paper describes enrolment of about 3600 patients to test empagliflozin. It reports no results (PMID 31584231). Quote: \"The EMPEROR-Reduced trial is enrolling ≈3600 patients with heart failure and a reduced left ventricular ejection fraction (≤ 40%), half of whom are expected not to have diabetes.\"\n\n**Notes on the evidence**\n\n- The sources do not disagree on the direction of the effect on HF hospitalization. The one nuance is that the large meta-analysis reports no effect on cardiovascular death in the HFpEF subgroup (PMID 38768620).\n- The populations differ (EF above 40% versus 40% or less, and pooled populations including diabetes, CKD and ASCVD), so the hazard ratios are not directly comparable.\n\n---\nBased on PubMed abstracts only, not full papers and not a systematic review. Not medical advice. Check each quote in the linked abstract before relying on it.",
+  "notes": [
+    "searcher: 3 queries, 12 PMIDs, 8 abstracts with text",
+    "rag: unavailable (RAG_DATABASE_URL is not configured); using full abstracts",
+    "extractor: 7 claims proposed",
+    "verifier: 7 kept, 0 dropped",
+    "writer: answer written from verified claims"
+  ]
+}

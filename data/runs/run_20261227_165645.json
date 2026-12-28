@@ -1,0 +1,313 @@
+{
+  "question": "Does telehealth reduce stroke deaths in rural adults over 80 with high blood pressure?",
+  "rag_question": "Does telehealth reduce stroke deaths in rural adults over 80 with high blood pressure?",
+  "use_rag": true,
+  "queries": [
+    "telehealth hypertension stroke mortality rural adults",
+    "telemedicine blood pressure control elderly stroke death",
+    "remote blood pressure monitoring rural older adults stroke outcomes"
+  ],
+  "search_log": [
+    {
+      "query": "telehealth hypertension stroke mortality rural adults",
+      "pmids": [
+        "40990886",
+        "38870358",
+        "25536117"
+      ]
+    },
+    {
+      "query": "telemedicine blood pressure control elderly stroke death",
+      "pmids": [
+        "39357612",
+        "33909607",
+        "41115159",
+        "31708447",
+        "24309587"
+      ]
+    },
+    {
+      "query": "remote blood pressure monitoring rural older adults stroke outcomes",
+      "pmids": [
+        "40990886",
+        "24991923"
+      ]
+    }
+  ],
+  "abstracts": {
+    "40990886": {
+      "pmid": "40990886",
+      "found": true,
+      "title": "Global, Regional, and National Burden of Cardiovascular Diseases and Risk Factors in 204 Countries and Territories, 1990-2023.",
+      "abstract": "BACKGROUND: Cardiovascular diseases (CVDs) are the leading cause of mortality and are among the foremost causes of disability globally. CVD burden has continued to increase in most countries since 1990, with trends driven by changing exposures to harmful risk factors, population growth, and population aging.\nOBJECTIVES: We report estimates of global, national, and subnational CVD burden, including 18 subdiseases and 12 associated modifiable risk factors. We analyzed change in CVD burden from 1990 to 2023 and identified drivers of change including population growth, population aging, and risk factor exposure.\nMETHODS: The Global Burden of Disease (GBD) 2023 study, a multinational collaborative research study, quantified burden due to 375 diseases including CVD burden and identified drivers of change from 1990 to 2023 using all available data and statistical models. GBD 2023 estimated the population-level burden of diseases in 204 countries and territories from 1990 to 2023.\nRESULTS: CVDs were the leading cause of disability-adjusted life years (DALYs) and deaths estimated in the GBD. As of 2023, there were 437 million (95% UI: 401 to 465 million) CVD DALYs globally, a 1.4-fold increase from the number in 1990 of 320 million (292 to 344 million). Ischemic heart disease, intracerebral hemorrhage, ischemic stroke, and hypertensive heart disease were the leading cardiovascular causes of DALYs in 2023 globally. As of 2023, age-standardized CVD DALY rates were highest in low and low-middle Socio-demographic Index (SDI) settings and lowest in high SDI settings. The number of CVD deaths increased globally from 13.1 million (95% UI: 12.2 to 14.0 million) in 1990 to 19.2 million (95% UI: 17.4 to 20.4 million) in 2023. The number of prevalent cases of CVD more than doubled since 1990, with 311 million (95% UI: 294 to 333 million) prevalent cases of CVD in 1990 and 626 million (95% UI: 591 to 672 million) prevalent cases in 2023 globally. A total of 79.6% (95% UI: 75.7% to 82.5%) of CVD burden is attributable to modifiable risk factors 347 million [95% UI: 318 to 373 million] DALYs in 2023). Globally, high systolic blood pressure, dietary risks, high low-density lipoprotein cholesterol, and air pollution were the modifiable risks responsible for most attributable CVD burden in 2023. Since 1990, changes in exposure to modifiable risk factors have had mixed effects on CVD burden, with increases in high body mass index, high fasting plasma glucose, and low physical activity leading to higher burden, while reductions in tobacco usage have mitigated some of these increases. Population growth and population aging were the main drivers of the increasing burden since 1990, adding 128 million (95% UI: 115 to 139 million) and 139 million (95% UI: 126 to 151 million) CVD DALYs to the increase in CVD burden since 1990.\nCONCLUSIONS: CVD remains the leading cause of disease burden and death worldwide with the greatest burden in low, low-middle, and middle SDI regions. Large variation exists in CVD burden even for countries at similar levels of development, a gap explained substantially by known, modifiable risk factors that are inadequately controlled. The decades-long increase in CVD burden was the result of population growth, population aging, and increased exposure to a subset of risk factors led by metabolic risks. Countries will need to adopt effective health system and public health strategies if they are to progress in achieving global goals to reduce the burden of CVD.",
+      "year": 2025,
+      "journal": "Journal of the American College of Cardiology",
+      "authors": [
+        "Global Burden of Cardiovascular Diseases and Risks 2023 Collaborators"
+      ]
+    },
+    "39357612": {
+      "pmid": "39357612",
+      "found": true,
+      "title": "Telemedical strategies for improving systolic blood pressure control in secondary prevention of cerebrovascular events-a systematic review and meta-analysis.",
+      "abstract": "BACKGROUND: Stroke remains the second leading cause of death worldwide, with a 20 % risk of recurrence within 5 years. Preventing secondary stroke events is crucial for patient management. Kraft et al. highlighted the potential of telemedicine in secondary prevention, but noted the need for further research. Our study incorporates recent trials to provide an updated analysis of telemedical strategies in stroke prevention.\nMETHODS: We reviewed and analyzed RCTs and observational studies from PubMed, Cochrane, Google Scholar, and Clinicaltrials.gov (May 19, 2016 - March 20, 2024) comparing telephone-based follow-up to standard care in stroke patients. The meta-analysis focused on SBP changes within 12 months. We conducted a systematic review and meta-analysis of randomized controlled trials (RCTs) and observational studies, sourced from PubMed, Cochrane, Google Scholar, and ClinicalTrials.gov (May 19, 2016 - March 20, 2024). We compared telephone-based follow-up to standard care in stroke patients, and the primary outcome was systolic blood pressure (SBP) changes within 12 months.\nRESULTS: Our systematic review included data from 21,904 patients. The meta-analysis focused on studies with comparable systolic blood pressure (SBP) data. It involved 3,501 individuals in the control group and 3,485 in the experimental group. The analysis revealed a significant reduction in SBP with telemedicine strategies for secondary stroke prevention, with a p-value of 0.003. Additionally, a systemic review of the included studies demonstrated that these strategies improved medication adherence, lifestyle habits, and physical performance, positively correlating with better health outcomes and reduced mortality risk.\nCONCLUSION: With the inclusion of recent clinical trials, our updated systematic review and meta-analysis concludes that telemedicine supports secondary prevention in cerebrovascular diseases, particularly blood pressure control. While telemedicine may have a role in reducing recurrent stroke risk, we believe further studies with longer follow-up periods are needed to validate the role of telemedical strategies in reducing recurrence rates.",
+      "year": 2024,
+      "journal": "Journal of stroke and cerebrovascular diseases : the official journal of National Stroke Association",
+      "authors": [
+        "Munir A",
+        "Farooqi HA",
+        "Nabi R",
+        "Hasnain U",
+        "Khan M"
+      ]
+    },
+    "38870358": {
+      "pmid": "38870358",
+      "found": true,
+      "title": "Stroke Prevention and Management in Rural Georgia: Evaluating the Effectiveness of a Community Paramedicine Program.",
+      "abstract": "CONTEXT: Stroke remains a major public health concern in the state of Georgia with high mortality, disproportionately affecting rural and socioeconomically disadvantaged communities. Georgia's age-standardized stroke death rate is 10.8% higher than the national average, and related comorbidities remain elevated in adult Georgians, contributing to higher stroke prevalence.\nPROGRAM: The Georgia Department of Public Health piloted a Community Paramedicine (CP) program in 2 rural counties to improve stroke management, readmissions, and mortality. Various supportive interventions to address barriers to chronic disease management were provided by a local emergency medical service agency for 90 days. This study aims to evaluate the effectiveness of the CP care delivery model in improving stroke outcomes among high-risk individuals.\nIMPLEMENTATION: CP leverages emergency medical service infrastructure to provide community health services such as home visits, telemedicine, care coordination, education, and access to social support services. The Georgia Hospital Discharge data and Georgia death records were used to measure stroke rehospitalization and deaths at 30, 60, and 90 days post-discharge for stroke. We compared the health outcomes of high-risk individuals who participated in the CP program to those who did not.\nEVALUATION: Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties.\nDISCUSSION: The CP program demonstrated effectiveness in assisting patients with managing risk factors through medication adherence for conditions such as hypertension, hypercholesterolemia, and diabetes.",
+      "year": 2024,
+      "journal": "Journal of public health management and practice : JPHMP",
+      "authors": [
+        "Calvert B",
+        "Bayakly R",
+        "Newsome T"
+      ]
+    },
+    "33909607": {
+      "pmid": "33909607",
+      "found": true,
+      "title": "Effectiveness of a primary care-based integrated mobile health intervention for stroke management in rural China (SINEMA): A cluster-randomized controlled trial.",
+      "abstract": "BACKGROUND: Managing noncommunicable diseases through primary healthcare has been identified as the key strategy to achieve universal health coverage but is challenging in most low- and middle-income countries. Stroke is the leading cause of death and disability in rural China. This study aims to determine whether a primary care-based integrated mobile health intervention (SINEMA intervention) could improve stroke management in rural China.\nMETHODS AND FINDINGS: Based on extensive barrier analyses, contextual research, and feasibility studies, we conducted a community-based, two-arm cluster-randomized controlled trial with blinded outcome assessment in Hebei Province, rural Northern China including 1,299 stroke patients (mean age: 65.7 [SD:8.2], 42.6% females, 71.2% received education below primary school) recruited from 50 villages between June 23 and July 21, 2017. Villages were randomly assigned (1:1) to either the intervention or control arm (usual care). In the intervention arm, village doctors who were government-sponsored primary healthcare providers received training, conducted monthly follow-up visits supported by an Android-based mobile application, and received performance-based payments. Participants received monthly doctor visits and automatically dispatched daily voice messages. The primary outcome was the 12-month change in systolic blood pressure (BP). Secondary outcomes were predefined, including diastolic BP, health-related quality of life, physical activity level, self-reported medication adherence (antiplatelet, statin, and antihypertensive), and performance in \"timed up and go\" test. Analyses were conducted in the intention-to-treat framework at the individual level with clusters and stratified design accounted for by following the prepublished statistical analysis plan. All villages completed the 12-month follow-up, and 611 (intervention) and 615 (control) patients were successfully followed (3.4% lost to follow-up among survivors). The program was implemented with high fidelity, and the annual program delivery cost per capita was US$24.3. There was a significant reduction in systolic BP in the intervention as compared with the control group with an adjusted mean difference: -2.8 mm Hg (95% CI -4.8, -0.9; p = 0.005). The intervention was significantly associated with improvements in 6 out of 7 secondary outcomes in diastolic BP reduction (p < 0.001), health-related quality of life (p = 0.008), physical activity level (p < 0.001), adherence in statin (p = 0.003) and antihypertensive medicines (p = 0.039), and performance in \"timed up and go\" test (p = 0.022). We observed reductions in all exploratory outcomes, including stroke recurrence (4.4% versus 9.3%; risk ratio [RR] = 0.46, 95% CI 0.32, 0.66; risk difference [RD] = 4.9 percentage points [pp]), hospitalization (4.4% versus 9.3%; RR = 0.45, 95% CI 0.32, 0.62; RD = 4.9 pp), disability (20.9% versus 30.2%; RR = 0.65, 95% CI 0.53, 0.79; RD = 9.3 pp), and death (1.8% versus 3.1%; RR = 0.52, 95% CI 0.28, 0.96; RD = 1.3 pp). Limitations include the relatively short study duration of only 1 year and the generalizability of our findings beyond the study setting.\nCONCLUSIONS: In this study, a primary care-based mobile health intervention integrating provider-centered and patient-facing technology was effective in reducing BP and improving stroke secondary prevention in a resource-limited rural setting in China.\nTRIAL REGISTRATION: ClinicalTrials.gov NCT03185858.",
+      "year": 2021,
+      "journal": "PLoS medicine",
+      "authors": [
+        "Yan LL",
+        "Gong E",
+        "Gu W",
+        "Turner EL",
+        "Gallis JA",
+        "Zhou Y",
+        "Li Z",
+        "McCormack KE",
+        "Xu LQ",
+        "Bettger JP",
+        "Tang S",
+        "Wang Y",
+        "Oldenburg B"
+      ]
+    },
+    "24991923": {
+      "pmid": "24991923",
+      "found": true,
+      "title": "The Utah Remote Monitoring Project: improving health care one patient at a time.",
+      "abstract": "BACKGROUND: The expanding role of technology to augment diabetes care and management highlights the need for clinicians to learn about these new tools. As these tools continue to evolve and enhance improved outcomes, it is imperative that clinicians consider the role of telemonitoring, or remote monitoring, in patient care. This article describes a successful telemonitoring project in Utah.\nSUBJECTS AND METHODS: This was a nonrandomized prospective observational preintervention-postintervention study, using a convenience sample. Patients with uncontrolled diabetes and/or hypertension from four rural and two urban primary care clinics and one urban stroke center participated in a telemonitoring program. The primary clinical outcome measures were changes in hemoglobin A1C (A1C) and blood pressure. Other outcomes included fasting lipids, weight, patient engagement, diabetes knowledge, hypertension knowledge, medication adherence, and patient perceptions of the usefulness of the telemonitoring program.\nRESULTS: Mean A1C decreased from 9.73% at baseline to 7.81% at the end of the program (P<0.0001). Systolic blood pressure also declined significantly, from 130.7 mm Hg at baseline to 122.9 mm Hg at the end (P=0.0001). Low-density lipoprotein content decreased significantly, from 103.9 mg/dL at baseline to 93.7 mg/dL at the end (P=0.0263). Other clinical parameters improved nonsignificantly. Knowledge of diabetes and hypertension increased significantly (P<0.001 for both). Patient engagement and medication adherence also improved, but not significantly. Per questionnaires at study end, patients felt the telemonitoring program was useful.\nCONCLUSIONS: Telemonitoring improved clinical outcomes and may be a useful tool to help enhance disease management and care of patients with diabetes and/or hypertension.",
+      "year": 2014,
+      "journal": "Diabetes technology & therapeutics",
+      "authors": [
+        "Shane-McWhorter L",
+        "Lenert L",
+        "Petersen M",
+        "Woolsey S",
+        "McAdam-Marx C",
+        "Coursey JM",
+        "Whittaker TC",
+        "Hyer C",
+        "LaMarche D",
+        "Carroll P",
+        "Chuy L"
+      ]
+    },
+    "25536117": {
+      "pmid": "25536117",
+      "found": true,
+      "title": "Intracranial hemorrhage: frequency, location, and risk factors identified in a TeleStroke network.",
+      "abstract": "Intracranial hemorrhages are associated with high rates of disability and mortality. Telemedicine in general provides clinical healthcare at a distance by using videotelephony and teleradiology and is used particularly in acute stroke care medicine (TeleStroke). TeleStroke considerably improves quality of stroke care (for instance, by increasing thrombolysis) and may be valuable for the management of intracranial hemorrhages in rural hospitals and hospitals lacking neurosurgical departments, given that surgical/interventional therapy is only recommended for a subgroup of patients. The aim of this study was to analyze the frequency, anatomical locations of intracranial hemorrhage, risk factors, and the proportion of patients transferred to specialized hospitals. We evaluated teleconsultations conducted between 2008 and 2010 in a large cohort of patients consecutively enrolled in the Telemedical Project for Integrated Stroke Care (TEMPiS) network. In cases in which intracranial hemorrhage was detected, all images were re-examined and analyzed with a focus on frequency, location, risk factors, and further management. Overall, 6187 patients presented with stroke-like symptoms. Intracranial hemorrhages were identified in 631 patients (10.2%). Of these, intracerebral hemorrhages were found in 423 cases (67.0%), including 174 (41.1%) in atypical locations and 227 (53.7%) in typical sites among other locations. After 14 days of hospitalization in community facilities, the mortality rate in patients with intracranial hemorrhages was 15.1% (95/631). Two hundred and twenty-three patients (35.3%) were transferred to neurological/neurosurgical hospitals for diagnostic workup or additional treatment. Community hospitals are confronted with patients with intracranial hemorrhage, whose management requires specific neurosurgical and hematological expertise with respect to hemorrhage subtype and clinical presentation. TeleStroke networks help select patients who need advanced neurological and/or neurosurgical care. The relatively low proportion of interhospital transfers shown in this study reflects a differentiated decision process on the basis of both guidelines and standard operating procedures.",
+      "year": 2015,
+      "journal": "Neuroreport",
+      "authors": [
+        "Backhaus R",
+        "Schlachetzki F",
+        "Rackl W",
+        "Baldaranov D",
+        "Leitzmann M",
+        "Hubert GJ",
+        "Müller-Barna P",
+        "Schuierer G",
+        "Bogdahn U",
+        "Boy S"
+      ]
+    },
+    "41115159": {
+      "pmid": "41115159",
+      "found": true,
+      "title": "Efficacy of Telemedical Interventional Management in Patients with Coronary Heart Disease Undergoing Percutaneous Coronary Intervention: Randomized Controlled Trial.",
+      "abstract": "BACKGROUND: Coronary heart disease (CHD) continues to be a leading cause of global morbidity and mortality, with patients undergoing percutaneous coronary intervention (PCI) facing a significant risk of recurrent cardiovascular events. While secondary prevention strategies, such as medication adherence and lifestyle modifications, are essential, implementation gaps remain due to limited health care access and inadequate patient engagement. Telemedical interventions offer a promising solution to these challenges by facilitating remote monitoring and providing individualized patient management strategies.\nOBJECTIVE: This randomized controlled trial aimed to evaluate the efficacy of a comprehensive web-based telemedical interventional management system in reducing major adverse cardiac and cerebrovascular events (MACCE) and enhancing secondary prevention outcomes among patients with CHD following PCI, compared to usual care alone.\nMETHODS: We conducted a single-center, open-label, randomized controlled trial at a tertiary hospital in China. A total of 2086 patients with post-PCI CHD were randomly assigned in a 1:1 ratio to receive either telemedical management combined with usual care (intervention group; n=1040) or usual care alone (control group; n=1046). The control group received follow-up phone calls from health care providers at 1, 3, 6, and 12 months after discharge. In contrast, the remote patient management group benefited from multicomponent interventions delivered through a telemedicine platform, alongside usual care. This platform provided personalized health education, medication reminders, vital sign monitoring, and artificial intelligence-assisted consultations. The primary outcome was the composite incidence of MACCE, including cardiac death, myocardial infarction, stroke, or target vessel revascularization, at one year. Secondary outcomes included bleeding events, lifestyle changes, blood pressure control, and medication adherence.\nRESULTS: At the one-year follow-up, the intervention group demonstrated a significant reduction in MACCE compared to the control group (36/1040, 3.5% vs 55/1046, 5.3%, P=.04). This was primarily attributed to lower rates of cardiac death (10/1040, 1.0% vs 24/1046, 2.3%, P=.02) and myocardial infarction (8/1040, 0.8% vs 19/1046, 1.8%, P=.03). Additionally, bleeding events classified as BARC 3-5 were less frequent in the intervention group (6/1040, 0.6% vs 16/1046, 1.6%, P=.03). The intervention group also exhibited improved control over systolic blood pressure (mean 117.74, SD 13.80 mmHg vs mean 121.46, SD 16.85 mmHg, P=.002) and diastolic blood pressure (mean 73.60, SD 10.18 mmHg vs mean 75.72, SD 10.45 mmHg, P=.02), along with higher medication adherence to aspirin (896/1021, 87.8% vs 858/1017, 84.4%, P=.03) and angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, or angiotensin receptor-neprilysin inhibitors (489/1021, 47.9% vs 442/1017, 43.5%, P=.045). Furthermore, there was a notable reduction in alcohol consumption among participants in the intervention group (119/1021, 11.7% vs 168/1017, 16.5%, P=.002), alongside a trend towards decreased smoking rates (114/1021, 11.2% vs 142/1017, 14.0%, P=.06).\nCONCLUSIONS: Telemedical interventional management significantly enhanced clinical outcomes by reducing MACCE and improving risk factor control among patients with CHD who underwent PCI. These findings underscore the potential of telemedicine to bolster secondary prevention efforts and long-term care strategies. Further multicenter studies are necessary to validate these results and optimize telemedicine frameworks for broader implementation.",
+      "year": 2025,
+      "journal": "Journal of medical Internet research",
+      "authors": [
+        "Yu X",
+        "Cao J",
+        "Xu J",
+        "Xu Q",
+        "Chen H",
+        "Yu D",
+        "Ou A",
+        "Hu Y",
+        "Ma L"
+      ]
+    },
+    "31708447": {
+      "pmid": "31708447",
+      "found": true,
+      "title": "A support programme for secondary prevention in patients with transient ischaemic attack and minor stroke (INSPiRE-TMS): an open-label, randomised controlled trial.",
+      "abstract": "BACKGROUND: Patients with recent stroke or transient ischaemic attack are at high risk for a further vascular event, possibly leading to permanent disability or death. Although evidence-based treatments for secondary prevention are available, many patients do not achieve recommended behavioural modifications and pharmaceutical prevention targets in the long-term. We aimed to investigate whether a support programme for enhanced secondary prevention can reduce the frequency of recurrent vascular events.\nMETHODS: INSPiRE-TMS was an open-label, multicentre, international randomised controlled trial done at seven German hospitals with acute stroke units and a Danish stroke centre. Patients with non-disabling stroke or transient ischaemic attack within 2 weeks from study enrolment and at least one modifiable risk factor (ie, arterial hypertension, diabetes, atrial fibrillation, or smoking) were included. Computerised randomisation was used to allocate patients (1:1) either to the support programme in addition to conventional care or to conventional care alone. The support programme used feedback and motivational interviewing strategies with eight outpatient visits over 2 years aiming to improve adherence to secondary prevention targets. The primary outcome was the composite of major vascular events consisting of stroke, acute coronary syndrome, and vascular death, assessed in the intention-to-treat population (all patients who underwent randomisation, did not withdraw study participation, and had at least one follow-up). Outcomes were assessed at annual follow-ups using time-to-first-event analysis. All-cause death was monitored as a safety outcome. This trial is registered with ClinicalTrials.gov, NCT01586702.\nFINDINGS: From Aug 22, 2011, to Oct 30, 2017, we enrolled 2098 patients. Of those, 1048 (50·0%) were randomly assigned to the support programme group and 1050 (50·0%) patients were assigned to the conventional care group. 1030 (98·3%) patients in the support group and 1042 (99·2%) patients in the conventional care group were included in the intention-to-treat analysis. The mean age of analysed participants was 67·4 years and 700 (34%) were women. After a mean follow-up of 3·6 years, the primary outcome of major vascular events had occurred in 163 (15·8%) of 1030 patients of the support programme group and in 175 (16·8%) of 1042 patients of the conventional care group (hazard ratio [HR] 0·92, 95% CI 0·75-1·14). Total major vascular event numbers were 209 for the support programme group and 225 for the conventional care group (incidence rate ratio 0·93, 95% CI 0·77-1·12; p=0·46) and all-cause death occurred in 73 (7·1%) patients in the support programme group and 85 (8·2%) patients in the conventional care group (HR 0·85, 0·62-1·17). More patients in the support programme group achieved secondary prevention targets (eg, in 1-year-follow-up 52% vs 42% [p<0·0001] for blood pressure, 62% vs 54% [p=0·0010] for LDL, 33% vs 19% [p<0·0001] for physical activity, and 51% vs 34% [p=0·0010] for smoking cessation).\nINTERPRETATION: Provision of an intensified secondary prevention programme in patients with non-disabling stroke or transient ischaemic attack was associated with improved achievement of secondary prevention targets but did not lead to a significantly lower rate of major vascular events. Further research is needed to investigate the effects of support programmes in selected patients who do not achieve secondary prevention targets soon after discharge.\nFUNDING: German Federal Ministry of Education and Research, Pfizer, and German Stroke Foundation.",
+      "year": 2020,
+      "journal": "The Lancet. Neurology",
+      "authors": [
+        "Ahmadi M",
+        "Laumeier I",
+        "Ihl T",
+        "Steinicke M",
+        "Ferse C",
+        "Endres M",
+        "Grau A",
+        "Hastrup S",
+        "Poppert H",
+        "Palm F",
+        "Schoene M",
+        "Seifert CL",
+        "Kandil FI",
+        "Weber JE",
+        "von Weitzel-Mudersbach P",
+        "Wimmer MLJ",
+        "Algra A",
+        "Amarenco P",
+        "Greving JP",
+        "Busse O",
+        "Köhler F",
+        "Marx P",
+        "Audebert HJ"
+      ]
+    }
+  },
+  "rag_candidates": [],
+  "rag_abstracts": {},
+  "rag_succeeded": false,
+  "rag_error": "RAG_DATABASE_URL is not configured",
+  "extraction": {
+    "evidence_sufficient": false,
+    "gap_note": "No abstract studies telehealth for stroke death specifically in rural adults over 80 with hypertension. The closest evidence is from rural stroke patients (mean age 65.7 in China; rural Georgia, age not stated) and from general stroke populations. These show telehealth-type interventions lowering blood pressure, with mortality signals only in non-oldest-old groups, and they are not specific to hypertension or age over 80. The rural Georgia program was a community paramedicine program that included telemedicine among other components, so its effect cannot be attributed to telehealth alone.",
+    "claims": [
+      {
+        "quote": "We observed reductions in all exploratory outcomes, including stroke recurrence (4.4% versus 9.3%; risk ratio [RR] = 0.46, 95% CI 0.32, 0.66; risk difference [RD] = 4.9 percentage points [pp]), hospitalization (4.4% versus 9.3%; RR = 0.45, 95% CI 0.32, 0.62; RD = 4.9 pp), disability (20.9% versus 30.2%; RR = 0.65, 95% CI 0.53, 0.79; RD = 9.3 pp), and death (1.8% versus 3.1%; RR = 0.52, 95% CI 0.28, 0.96; RD = 1.3 pp).",
+        "reason": "This is a rural stroke trial of a mobile health intervention that reports a lower exploratory death rate, but in a younger population (mean age 65.7).",
+        "claim": "In rural Chinese stroke patients (mean age 65.7), a primary care-based mobile health intervention was associated with lower exploratory death (1.8% vs 3.1%; RR 0.52, 95% CI 0.28-0.96) than usual care; this was not tested in adults over 80.",
+        "pmid": "33909607"
+      },
+      {
+        "quote": "There was a significant reduction in systolic BP in the intervention as compared with the control group with an adjusted mean difference: -2.8 mm Hg (95% CI -4.8, -0.9; p = 0.005).",
+        "reason": "It shows that a mobile health intervention improved blood pressure in rural stroke patients.",
+        "claim": "In rural Chinese stroke patients, the mobile health intervention reduced systolic blood pressure by 2.8 mm Hg compared with usual care.",
+        "pmid": "33909607"
+      },
+      {
+        "quote": "Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties.",
+        "reason": "It reports reduced stroke mortality in a rural program that included telemedicine.",
+        "claim": "A community paramedicine program in two rural Georgia counties, whose components included telemedicine, was associated with reduced stroke mortality in high-risk individuals; the effect of telemedicine alone and the effect in those over 80 were not reported.",
+        "pmid": "38870358"
+      },
+      {
+        "quote": "The analysis revealed a significant reduction in SBP with telemedicine strategies for secondary stroke prevention, with a p-value of 0.003.",
+        "reason": "It gives meta-analytic evidence on telemedicine and blood pressure in stroke patients.",
+        "claim": "In a meta-analysis of stroke patients, telemedicine strategies for secondary prevention significantly reduced systolic blood pressure; this was not specific to rural adults over 80.",
+        "pmid": "39357612"
+      },
+      {
+        "quote": "While telemedicine may have a role in reducing recurrent stroke risk, we believe further studies with longer follow-up periods are needed to validate the role of telemedical strategies in reducing recurrence rates.",
+        "reason": "It shows that the effect of telemedicine on stroke outcomes beyond blood pressure remains unvalidated.",
+        "claim": "In stroke patients, the effect of telemedical strategies on recurrent stroke is not yet validated and requires longer follow-up studies.",
+        "pmid": "39357612"
+      },
+      {
+        "quote": "Provision of an intensified secondary prevention programme in patients with non-disabling stroke or transient ischaemic attack was associated with improved achievement of secondary prevention targets but did not lead to a significantly lower rate of major vascular events.",
+        "reason": "It is a counterpoint showing that better risk-factor control did not translate into significantly fewer major vascular events, although the programme was in-person rather than telehealth.",
+        "claim": "In patients with non-disabling stroke or TIA (mean age 67.4), an in-person support programme improved blood pressure target achievement but did not significantly reduce major vascular events.",
+        "pmid": "31708447"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "quote": "We observed reductions in all exploratory outcomes, including stroke recurrence (4.4% versus 9.3%; risk ratio [RR] = 0.46, 95% CI 0.32, 0.66; risk difference [RD] = 4.9 percentage points [pp]), hospitalization (4.4% versus 9.3%; RR = 0.45, 95% CI 0.32, 0.62; RD = 4.9 pp), disability (20.9% versus 30.2%; RR = 0.65, 95% CI 0.53, 0.79; RD = 9.3 pp), and death (1.8% versus 3.1%; RR = 0.52, 95% CI 0.28, 0.96; RD = 1.3 pp).",
+      "reason": "This is a rural stroke trial of a mobile health intervention that reports a lower exploratory death rate, but in a younger population (mean age 65.7).",
+      "claim": "In rural Chinese stroke patients (mean age 65.7), a primary care-based mobile health intervention was associated with lower exploratory death (1.8% vs 3.1%; RR 0.52, 95% CI 0.28-0.96) than usual care; this was not tested in adults over 80.",
+      "pmid": "33909607",
+      "title": "Effectiveness of a primary care-based integrated mobile health intervention for stroke management in rural China (SINEMA): A cluster-randomized controlled trial.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 65.7, 80"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "There was a significant reduction in systolic BP in the intervention as compared with the control group with an adjusted mean difference: -2.8 mm Hg (95% CI -4.8, -0.9; p = 0.005).",
+      "reason": "It shows that a mobile health intervention improved blood pressure in rural stroke patients.",
+      "claim": "In rural Chinese stroke patients, the mobile health intervention reduced systolic blood pressure by 2.8 mm Hg compared with usual care.",
+      "pmid": "33909607",
+      "title": "Effectiveness of a primary care-based integrated mobile health intervention for stroke management in rural China (SINEMA): A cluster-randomized controlled trial.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties.",
+      "reason": "It reports reduced stroke mortality in a rural program that included telemedicine.",
+      "claim": "A community paramedicine program in two rural Georgia counties, whose components included telemedicine, was associated with reduced stroke mortality in high-risk individuals; the effect of telemedicine alone and the effect in those over 80 were not reported.",
+      "pmid": "38870358",
+      "title": "Stroke Prevention and Management in Rural Georgia: Evaluating the Effectiveness of a Community Paramedicine Program.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 80"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "The analysis revealed a significant reduction in SBP with telemedicine strategies for secondary stroke prevention, with a p-value of 0.003.",
+      "reason": "It gives meta-analytic evidence on telemedicine and blood pressure in stroke patients.",
+      "claim": "In a meta-analysis of stroke patients, telemedicine strategies for secondary prevention significantly reduced systolic blood pressure; this was not specific to rural adults over 80.",
+      "pmid": "39357612",
+      "title": "Telemedical strategies for improving systolic blood pressure control in secondary prevention of cerebrovascular events-a systematic review and meta-analysis.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 80"
+      ],
+      "label": "partially_supported"
+    },
+    {
+      "quote": "While telemedicine may have a role in reducing recurrent stroke risk, we believe further studies with longer follow-up periods are needed to validate the role of telemedical strategies in reducing recurrence rates.",
+      "reason": "It shows that the effect of telemedicine on stroke outcomes beyond blood pressure remains unvalidated.",
+      "claim": "In stroke patients, the effect of telemedical strategies on recurrent stroke is not yet validated and requires longer follow-up studies.",
+      "pmid": "39357612",
+      "title": "Telemedical strategies for improving systolic blood pressure control in secondary prevention of cerebrovascular events-a systematic review and meta-analysis.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Provision of an intensified secondary prevention programme in patients with non-disabling stroke or transient ischaemic attack was associated with improved achievement of secondary prevention targets but did not lead to a significantly lower rate of major vascular events.",
+      "reason": "It is a counterpoint showing that better risk-factor control did not translate into significantly fewer major vascular events, although the programme was in-person rather than telehealth.",
+      "claim": "In patients with non-disabling stroke or TIA (mean age 67.4), an in-person support programme improved blood pressure target achievement but did not significantly reduce major vascular events.",
+      "pmid": "31708447",
+      "title": "A support programme for secondary prevention in patients with transient ischaemic attack and minor stroke (INSPiRE-TMS): an open-label, randomised controlled trial.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 67.4"
+      ],
+      "label": "partially_supported"
+    }
+  ],
+  "rejected": [],
+  "answer": "**Short answer:** None of the provided claims address adults over 80, so the question cannot be answered directly. In rural Chinese stroke patients (mean age 65.7), a mobile health intervention was associated with lower death rates and lower systolic blood pressure. A rural Georgia program that included telemedicine was associated with lower stroke mortality. No study here isolates telehealth's effect on stroke death in rural adults over 80 with high blood pressure.\n\n**Rural populations**\n\n- **Rural China, stroke patients (mean age 65.7):** A primary care-based mobile health intervention was associated with lower exploratory death than usual care. PMID 33909607: \"We observed reductions in all exploratory outcomes, including stroke recurrence (4.4% versus 9.3%; risk ratio [RR] = 0.46, 95% CI 0.32, 0.66; risk difference [RD] = 4.9 percentage points [pp]), hospitalization (4.4% versus 9.3%; RR = 0.45, 95% CI 0.32, 0.62; RD = 4.9 pp), disability (20.9% versus 30.2%; RR = 0.65, 95% CI 0.53, 0.79; RD = 9.3 pp), and death (1.8% versus 3.1%; RR = 0.52, 95% CI 0.28, 0.96; RD = 1.3 pp).\"\n  - *Caution (partially supported):* The numbers 65.7 and 80 are not in the quote. The claim states this was not tested in adults over 80. Death was an exploratory outcome.\n- **Rural China, blood pressure:** The same intervention reduced systolic BP versus usual care. PMID 33909607: \"There was a significant reduction in systolic BP in the intervention as compared with the control group with an adjusted mean difference: -2.8 mm Hg (95% CI -4.8, -0.9; p = 0.005).\"\n- **Rural Georgia, high-risk individuals:** A community paramedicine program that included telemedicine was associated with reduced stroke mortality. PMID 38870358: \"Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties.\"\n  - *Caution (partially supported):* The number 80 is not in the quote. The effect of telemedicine alone and the effect in those over 80 were not reported.\n\n**Stroke patients, not specific to rural settings**\n\n- **Meta-analysis, blood pressure:** Telemedicine strategies for secondary prevention reduced systolic BP. PMID 39357612: \"The analysis revealed a significant reduction in SBP with telemedicine strategies for secondary stroke prevention, with a p-value of 0.003.\"\n  - *Caution (partially supported):* The number 80 is not in the quote. The finding was not specific to rural adults over 80.\n- **Recurrent stroke is unvalidated:** PMID 39357612: \"While telemedicine may have a role in reducing recurrent stroke risk, we believe further studies with longer follow-up periods are needed to validate the role of telemedical strategies in reducing recurrence rates.\"\n\n**Non-telehealth comparison (in-person)**\n\n- In patients with non-disabling stroke or TIA (mean age 67.4), an in-person support programme improved target achievement but did not significantly reduce major vascular events. PMID 31708447: \"Provision of an intensified secondary prevention programme in patients with non-disabling stroke or transient ischaemic attack was associated with improved achievement of secondary prevention targets but did not lead to a significantly lower rate of major vascular events.\"\n  - *Caution (partially supported):* The number 67.4 is not in the quote. This was not a telehealth intervention.\n\n**Overall:** The evidence is limited and indirect, and it comes from different populations and settings. Findings on death are associated with the interventions, not proof of benefit, and none address rural adults over 80.\n\n---\nBased on PubMed abstracts only, not full papers and not a systematic review. Not medical advice. Check each quote in the linked abstract before relying on it.",
+  "notes": [
+    "searcher: 3 queries, 9 PMIDs, 8 abstracts with text",
+    "rag: unavailable (RAG_DATABASE_URL is not configured); using full abstracts",
+    "extractor: 6 claims proposed",
+    "verifier: 6 kept, 0 dropped",
+    "writer: answer written from verified claims"
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "question": "Does telehealth reduce stroke deaths in rural adults over 80 with high blood pressure?",
+  "rag_question": "Does telehealth reduce stroke deaths in rural adults over 80 with high blood pressure?",
+  "use_rag": true,
+  "queries": [
+    "telehealth hypertension stroke mortality rural",
+    "telemedicine blood pressure control older adults stroke",
+    "rural elderly hypertension telemonitoring stroke death"
+  ],
+  "search_log": [
+    {
+      "query": "telehealth hypertension stroke mortality rural",
+      "pmids": [
+        "40990886",
+        "42345114",
+        "38870358",
+        "41164866",
+        "25536117"
+      ]
+    },
+    {
+      "query": "telemedicine blood pressure control older adults stroke",
+      "pmids": [
+        "39671199",
+        "16117435",
+        "30659702",
+        "29763657",
+        "34855154"
+      ]
+    },
+    {
+      "query": "rural elderly hypertension telemonitoring stroke death",
+      "pmids": []
+    }
+  ],
+  "abstracts": {
+    "40990886": {
+      "pmid": "40990886",
+      "found": true,
+      "title": "Global, Regional, and National Burden of Cardiovascular Diseases and Risk Factors in 204 Countries and Territories, 1990-2023.",
+      "abstract": "BACKGROUND: Cardiovascular diseases (CVDs) are the leading cause of mortality and are among the foremost causes of disability globally. CVD burden has continued to increase in most countries since 1990, with trends driven by changing exposures to harmful risk factors, population growth, and population aging.\nOBJECTIVES: We report estimates of global, national, and subnational CVD burden, including 18 subdiseases and 12 associated modifiable risk factors. We analyzed change in CVD burden from 1990 to 2023 and identified drivers of change including population growth, population aging, and risk factor exposure.\nMETHODS: The Global Burden of Disease (GBD) 2023 study, a multinational collaborative research study, quantified burden due to 375 diseases including CVD burden and identified drivers of change from 1990 to 2023 using all available data and statistical models. GBD 2023 estimated the population-level burden of diseases in 204 countries and territories from 1990 to 2023.\nRESULTS: CVDs were the leading cause of disability-adjusted life years (DALYs) and deaths estimated in the GBD. As of 2023, there were 437 million (95% UI: 401 to 465 million) CVD DALYs globally, a 1.4-fold increase from the number in 1990 of 320 million (292 to 344 million). Ischemic heart disease, intracerebral hemorrhage, ischemic stroke, and hypertensive heart disease were the leading cardiovascular causes of DALYs in 2023 globally. As of 2023, age-standardized CVD DALY rates were highest in low and low-middle Socio-demographic Index (SDI) settings and lowest in high SDI settings. The number of CVD deaths increased globally from 13.1 million (95% UI: 12.2 to 14.0 million) in 1990 to 19.2 million (95% UI: 17.4 to 20.4 million) in 2023. The number of prevalent cases of CVD more than doubled since 1990, with 311 million (95% UI: 294 to 333 million) prevalent cases of CVD in 1990 and 626 million (95% UI: 591 to 672 million) prevalent cases in 2023 globally. A total of 79.6% (95% UI: 75.7% to 82.5%) of CVD burden is attributable to modifiable risk factors 347 million [95% UI: 318 to 373 million] DALYs in 2023). Globally, high systolic blood pressure, dietary risks, high low-density lipoprotein cholesterol, and air pollution were the modifiable risks responsible for most attributable CVD burden in 2023. Since 1990, changes in exposure to modifiable risk factors have had mixed effects on CVD burden, with increases in high body mass index, high fasting plasma glucose, and low physical activity leading to higher burden, while reductions in tobacco usage have mitigated some of these increases. Population growth and population aging were the main drivers of the increasing burden since 1990, adding 128 million (95% UI: 115 to 139 million) and 139 million (95% UI: 126 to 151 million) CVD DALYs to the increase in CVD burden since 1990.\nCONCLUSIONS: CVD remains the leading cause of disease burden and death worldwide with the greatest burden in low, low-middle, and middle SDI regions. Large variation exists in CVD burden even for countries at similar levels of development, a gap explained substantially by known, modifiable risk factors that are inadequately controlled. The decades-long increase in CVD burden was the result of population growth, population aging, and increased exposure to a subset of risk factors led by metabolic risks. Countries will need to adopt effective health system and public health strategies if they are to progress in achieving global goals to reduce the burden of CVD.",
+      "year": 2025,
+      "journal": "Journal of the American College of Cardiology",
+      "authors": [
+        "Global Burden of Cardiovascular Diseases and Risks 2023 Collaborators"
+      ]
+    },
+    "39671199": {
+      "pmid": "39671199",
+      "found": true,
+      "title": "Primary Care-Based Digital Health-Enabled Stroke Management Intervention: Long-Term Follow-Up of a Cluster Randomized Clinical Trial.",
+      "abstract": "IMPORTANCE: Despite evidence of the short-term benefits of multicomponent primary care-based interventions, their long-term effects are unproven.\nOBJECTIVE: To evaluate the long-term outcomes of a system-integrated technology-enabled model of care (SINEMA intervention) for stroke management for systolic blood pressure (BP) and other outcomes among patients with stroke in China.\nDESIGN, SETTING, AND PARTICIPANTS: This long-term follow-up included community-dwelling clinically stable surviving participants with stroke in an open-label cluster randomized clinical trial. Of 218 villages from Nanhe County in Hebei, China, an area with suboptimal health care resources and stroke prevalence doubling the national average, 50 villages (clusters) were recruited between June 23 and July 29, 2017, and randomized in a 1:1 ratio to an intervention or a control arm (usual care). The intervention lasted 1 year (to July 31, 2018), with a posttrial observational follow-up conducted from October 1, 2022, to August 27, 2023.\nINTERVENTIONS: Village doctors were provided with training, performance-based incentives, technical support, and customized mobile health tools to deliver monthly follow-up to patients. Patients also received daily voice messages emphasizing medication adherence and physical activity. No intervention was requested or supported during the posttrial period.\nMAIN OUTCOMES AND MEASURES: Between-arm differences in intention-to-treat analyses of individual-level changes from baseline to long-term posttrial in systolic BP (primary outcome) and stroke recurrence, diastolic BP, BP control, antihypertensive medication use and regimen adherence, and disability (secondary outcomes).\nRESULTS: Among a total of 1042 stroke survivors, 44 (4.2%) were lost to follow-up and 998 (mean [SD] age at baseline: 65.0 [8.2] years; 544 [54.4%] men) completed posttrial assessment at a mean (SD) period of 66.6 (3.7) months (5.5 years) after baseline. The multicomponent intervention was associated with an estimated between-arm net reduction in systolic BP of -2.8 (95% CI, -5.3 to -0.3) mm Hg (P = .03). Most secondary outcomes showed a tendency toward lasting effects, with a notable absolute net reduction of 6.0 (95% CI, -11.3 to -0.7) percentage points and risk ratio of 0.77 (95% CI, 0.61-0.99) for stroke recurrence. In subgroup analyses, significant between-arm differences were observed among women and people with lower educational attainment, lower income, and higher use of and adherence to medications.\nCONCLUSIONS AND RELEVANCE: In this long-term follow-up of a cluster randomized clinical trial, the 1-year intervention was associated with significantly reduced systolic BP and stroke recurrence at 5.5 years, providing evidence of long-term health and inequity-reducing benefits and holding promise for scaling up of the intervention in resource-limited settings.\nTRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT05792618.",
+      "year": 2024,
+      "journal": "JAMA network open",
+      "authors": [
+        "Tan J",
+        "Gong E",
+        "Gallis JA",
+        "Sun S",
+        "Chen X",
+        "Turner EL",
+        "Luo S",
+        "Duan J",
+        "Li Z",
+        "Wang Y",
+        "Yang B",
+        "Lu S",
+        "Tang S",
+        "Bettger JP",
+        "Oldenburg B",
+        "Miranda JJ",
+        "Karmacharya B",
+        "Kinra S",
+        "Shao R",
+        "Ebrahim S",
+        "Yan LL"
+      ]
+    },
+    "42345114": {
+      "pmid": "42345114",
+      "found": true,
+      "title": "Rural Health and Health Disparities in Hypertension Management: A Scientific Statement From the American Heart Association.",
+      "abstract": "Hypertension is a leading cause of cardiovascular morbidity and mortality. Individuals living in rural areas have a higher prevalence of hypertension and a lower prevalence of blood pressure control. Factors contributing to the increased hypertension prevalence in rural populations include shortages of health care professionals, limited access to transportation and longer travel distances to care, lower health literacy, socioeconomic factors, and reduced access to pharmacies. Approaches to addressing barriers to effective hypertension management include expanding rural telehealth services, deploying mobile units, leveraging pharmacists, implementing remote blood pressure monitoring, and engaging community health workers. Health services need to be culturally tailored and address the unique challenges faced by rural communities. Further research is needed to identify effective methods for addressing health disparities experienced by rural populations related to hypertension management.",
+      "year": 2026,
+      "journal": "Hypertension (Dallas, Tex. : 1979)",
+      "authors": [
+        "Ford CD",
+        "Cameron NA",
+        "Clark D",
+        "Derington CG",
+        "Hardy ST",
+        "Mattei J",
+        "Yarrington CD",
+        "Zoghby ZM",
+        "Garovic VD",
+        "American Heart Association Council on Hypertension",
+        "Council on the Kidney in Cardiovascular Disease",
+        "Council on Cardiovascular and Stroke Nursing",
+        "Council on Clinical Cardiology"
+      ]
+    },
+    "16117435": {
+      "pmid": "16117435",
+      "found": true,
+      "title": "[TalkingEyes-and-more].",
+      "abstract": "To avoid the clinical manifestation of a vascular disease like stroke it is necessary to detect early vascular signs, to begin a therapy before the outbreak of the vascular disease happens. \"TalkingEyes-and-more\" is an interdisciplinary and quality-assessed program for prevention of vascular diseases. In several \"screening-centers\" in Germany interested citized were examined by non-invasive and fast methods to estimate the vascular risk. The examinations were performed on site, the medical evaluation of the data and images were performed centrally in the reading center of the Private Center of Preventive Medicine and Eye Diagnostics\" in Erlangen by medical doctors. Alterations of the microvessels become often at first visible in retinal vessels. \"TalkingEyes-and-more\" examined telemedically the retinal vessels by a patented approach regarding microangiopathic abnormalities. In addition other risk factors like arterial blood pressure, intima media thickness of the carotid artery, cholesterol, fasting glucose, extended bodymass index, and others were documented. By these data a risk index is calculated and a proposal for improving the risk factors is generated.",
+      "year": 2005,
+      "journal": "Biomedizinische Technik. Biomedical engineering",
+      "authors": [
+        "Michelson G"
+      ]
+    },
+    "38870358": {
+      "pmid": "38870358",
+      "found": true,
+      "title": "Stroke Prevention and Management in Rural Georgia: Evaluating the Effectiveness of a Community Paramedicine Program.",
+      "abstract": "CONTEXT: Stroke remains a major public health concern in the state of Georgia with high mortality, disproportionately affecting rural and socioeconomically disadvantaged communities. Georgia's age-standardized stroke death rate is 10.8% higher than the national average, and related comorbidities remain elevated in adult Georgians, contributing to higher stroke prevalence.\nPROGRAM: The Georgia Department of Public Health piloted a Community Paramedicine (CP) program in 2 rural counties to improve stroke management, readmissions, and mortality. Various supportive interventions to address barriers to chronic disease management were provided by a local emergency medical service agency for 90 days. This study aims to evaluate the effectiveness of the CP care delivery model in improving stroke outcomes among high-risk individuals.\nIMPLEMENTATION: CP leverages emergency medical service infrastructure to provide community health services such as home visits, telemedicine, care coordination, education, and access to social support services. The Georgia Hospital Discharge data and Georgia death records were used to measure stroke rehospitalization and deaths at 30, 60, and 90 days post-discharge for stroke. We compared the health outcomes of high-risk individuals who participated in the CP program to those who did not.\nEVALUATION: Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties.\nDISCUSSION: The CP program demonstrated effectiveness in assisting patients with managing risk factors through medication adherence for conditions such as hypertension, hypercholesterolemia, and diabetes.",
+      "year": 2024,
+      "journal": "Journal of public health management and practice : JPHMP",
+      "authors": [
+        "Calvert B",
+        "Bayakly R",
+        "Newsome T"
+      ]
+    },
+    "30659702": {
+      "pmid": "30659702",
+      "found": true,
+      "title": "Feasibility of Emergency Department-initiated, Mobile Health Blood Pressure Intervention: An Exploratory, Randomized Clinical Trial.",
+      "abstract": "OBJECTIVES: We aimed to assess the feasibility of a text messaging intervention by determining the proportion of emergency department (ED) patients who responded to prompted home blood pressure (BP) self-monitoring and had persistent hypertension. We also explored the effect of the intervention on systolic blood pressure (sBP) over time.\nMETHODS: We conducted a randomized, controlled trial of ED patients with expected discharge to home with elevated BP. Participants were identified by automated alerts from the electronic health record. Those who consented received a BP cuff to take home and enrolled in the 3-week screening phase. Text responders with persistent hypertension were randomized to control or weekly prompted BP self-monitoring and healthy behavior text messages.\nRESULTS: Among the 104 patients enrolled in the ED, 73 reported at least one home BP over the 3-week run-in (screening) period. A total of 55 of 73 reported a home BP of ≥140/90 and were randomized to SMS intervention (n = 28) or control (n = 27). The intervention group had significant sBP reduction over time with a mean drop of 9.1 mm Hg (95% confidence interval = 1.1 to 17.6).\nCONCLUSIONS: The identification of ED patients with persistent hypertension using home BP self-monitoring and text messaging was feasible. The intervention was associated with a decrease in sBP likely to be clinically meaningful. Future studies are needed to further refine this approach and determine its efficacy.",
+      "year": 2019,
+      "journal": "Academic emergency medicine : official journal of the Society for Academic Emergency Medicine",
+      "authors": [
+        "Meurer WJ",
+        "Dome M",
+        "Brown D",
+        "Delemos D",
+        "Oska S",
+        "Gorom V",
+        "Skolarus L"
+      ]
+    },
+    "41164866": {
+      "pmid": "41164866",
+      "found": true,
+      "title": "Targeted Nursing Interventions for Improving Stroke Care and Outcomes in the Rural Setting: A Scientific Statement From the American Heart Association.",
+      "abstract": "Stroke remains a leading cause of morbidity and mortality in the United States, with rural-dwelling populations facing significant disparities in stroke prevalence, access to care, and outcomes. Rural-dwelling communities are particularly burdened by limited infrastructure and a higher prevalence of uncontrolled risk factors such as hypertension, diabetes, and obesity. Geographic isolation and long distances to medical facilities hinder timely access to acute stroke care. Nurses in rural settings are vital across the stroke care continuum, including prevention, acute management, and poststroke rehabilitation. They provide community-based education, conduct assessments, stabilize patients, and facilitate rehabilitation. However, rural-dwelling nurses face challenges, including limited access to specialized education, staffing shortages, and geographic barriers, that hinder the delivery of expert stroke care. Telemedicine and artificial intelligence-driven clinical support tools transform rural stroke care by enabling real-time specialist consultations and predictive analytics and enhancing decision-making capabilities. Despite its potential, telemedicine adoption in rural areas remains limited because of infrastructure constraints, resulting primarily from the high cost that low-volume facilities often cannot afford. This scientific statement explores the essential role of rural-dwelling nurses in stroke care and the barriers they face. Key initiatives are identified to enhance stroke care in rural areas, including telemedicine, artificial intelligence, innovative education models, and data-driven quality improvement efforts. Last, implications and resources for targeted nursing interventions to improve rural stroke outcomes, including promoting access to care through telehealth, ensuring ongoing education for rural-dwelling nurses, and advocating for the creation of stroke coordinator and champion roles in rural hospitals, are highlighted.",
+      "year": 2026,
+      "journal": "Stroke",
+      "authors": [
+        "Colsch R",
+        "Dusenbury W",
+        "Camicia M",
+        "Leonhardt-Caprio A",
+        "King A",
+        "Mogos M",
+        "Moser R",
+        "Patterson J",
+        "Vaughn S",
+        "Zachrison KS",
+        "American Heart Association Stroke Nursing Committee of the Council on Cardiovascular and Stroke Nursing; and the Stroke Council"
+      ]
+    },
+    "29763657": {
+      "pmid": "29763657",
+      "found": true,
+      "title": "A mHealth-based care model for improving hypertension control in stroke survivors: Pilot RCT.",
+      "abstract": "PURPOSE: Hypertension (HTN) is significantly under-treated in stroke survivors. We examined usability and efficacy of a mHealth -based care model for improving post-stroke HTN control (Funding: AHRQ R21HS021794).\nMETHODS: We used a RCT design. Planned study duration was 90 days. Intervention arm (IA) participants measured their BP daily using a smart phone and wireless BP monitor. This was transmitted automatically to the study database. Investigators (Physician + PharmD) made bi-weekly medication adjustments to achieve the BP goal. Control arm (CA) participants received a digital BP monitor and usual care. We examined Usability (measured with Marshfield System Usability Survey) and HTN control efficacy using an ITT (intent-to-treat) and as-treated (AT) analyses.\nRESULTS: Fifty participants (IA = 28; CA = 22) completed the study. The Marshfield survey question, \"I thought the system was easy to use\" mean score was 4.6, (5 = strongly agree). Mean SBP declined significantly between enrollment and study completion in the IA. In ITT, IA SBP declined 9.88 mm, p = 0.005. In AT, IA SBP declined 10.81 mm, p = 0.0036. CA SBP decline was 5-6 mm Hg (not significant). In the ITT, baseline HTN control (SBP < 140 mm Hg) was 50% in IA and CA. At study completion, HTN was controlled in 82% (23/28) of IA and 64% (14/22) of CA (p = 0.14). In the AT, HTN was controlled in 89% (23/26) of IA and 58% (14/24) of CA, (p = 0.015).\nCONCLUSION: A mHealth-based HTN care model had excellent usability and provided better HTN control than usual care in stroke survivors.\nCLINICAL TRIAL: gov: NCT01875094.",
+      "year": 2018,
+      "journal": "Contemporary clinical trials",
+      "authors": [
+        "Lakshminarayan K",
+        "Westberg S",
+        "Northuis C",
+        "Fuller CC",
+        "Ikramuddin F",
+        "Ezzeddine M",
+        "Scherber J",
+        "Speedie S"
+      ]
+    }
+  },
+  "rag_candidates": [
+    {
+      "pmid": "41164866",
+      "text": "Last, implications and resources for targeted nursing interventions to improve rural stroke outcomes, including promoting access to care through telehealth, ensuring ongoing education for rural-dwelling nurses, and advocating for the creation of stroke coordinator and champion roles in rural hospitals, are highlighted."
+    },
+    {
+      "pmid": "41164866",
+      "text": "Stroke remains a leading cause of morbidity and mortality in the United States, with rural-dwelling populations facing significant disparities in stroke prevalence, access to care, and outcomes."
+    },
+    {
+      "pmid": "41164866",
+      "text": "Key initiatives are identified to enhance stroke care in rural areas, including telemedicine, artificial intelligence, innovative education models, and data-driven quality improvement efforts."
+    },
+    {
+      "pmid": "42345114",
+      "text": "Approaches to addressing barriers to effective hypertension management include expanding rural telehealth services, deploying mobile units, leveraging pharmacists, implementing remote blood pressure monitoring, and engaging community health workers."
+    },
+    {
+      "pmid": "41164866",
+      "text": "Telemedicine and artificial intelligence-driven clinical support tools transform rural stroke care by enabling real-time specialist consultations and predictive analytics and enhancing decision-making capabilities."
+    },
+    {
+      "pmid": "42345114",
+      "text": "Individuals living in rural areas have a higher prevalence of hypertension and a lower prevalence of blood pressure control."
+    },
+    {
+      "pmid": "38870358",
+      "text": "CONTEXT: Stroke remains a major public health concern in the state of Georgia with high mortality, disproportionately affecting rural and socioeconomically disadvantaged communities."
+    },
+    {
+      "pmid": "39671199",
+      "text": "OBJECTIVE: To evaluate the long-term outcomes of a system-integrated technology-enabled model of care (SINEMA intervention) for stroke management for systolic blood pressure (BP) and other outcomes among patients with stroke in China."
+    },
+    {
+      "pmid": "38870358",
+      "text": "EVALUATION: Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties."
+    },
+    {
+      "pmid": "41164866",
+      "text": "This scientific statement explores the essential role of rural-dwelling nurses in stroke care and the barriers they face."
+    },
+    {
+      "pmid": "29763657",
+      "text": "PURPOSE: Hypertension (HTN) is significantly under-treated in stroke survivors."
+    },
+    {
+      "pmid": "41164866",
+      "text": "Nurses in rural settings are vital across the stroke care continuum, including prevention, acute management, and poststroke rehabilitation."
+    },
+    {
+      "pmid": "30659702",
+      "text": "CONCLUSIONS: The identification of ED patients with persistent hypertension using home BP self-monitoring and text messaging was feasible."
+    },
+    {
+      "pmid": "30659702",
+      "text": "OBJECTIVES: We aimed to assess the feasibility of a text messaging intervention by determining the proportion of emergency department (ED) patients who responded to prompted home blood pressure (BP) self-monitoring and had persistent hypertension."
+    },
+    {
+      "pmid": "42345114",
+      "text": "Further research is needed to identify effective methods for addressing health disparities experienced by rural populations related to hypertension management."
+    },
+    {
+      "pmid": "41164866",
+      "text": "Despite its potential, telemedicine adoption in rural areas remains limited because of infrastructure constraints, resulting primarily from the high cost that low-volume facilities often cannot afford."
+    },
+    {
+      "pmid": "38870358",
+      "text": "This study aims to evaluate the effectiveness of the CP care delivery model in improving stroke outcomes among high-risk individuals."
+    },
+    {
+      "pmid": "42345114",
+      "text": "Hypertension is a leading cause of cardiovascular morbidity and mortality."
+    },
+    {
+      "pmid": "42345114",
+      "text": "Factors contributing to the increased hypertension prevalence in rural populations include shortages of health care professionals, limited access to transportation and longer travel distances to care, lower health literacy, socioeconomic factors, and reduced access to pharmacies."
+    },
+    {
+      "pmid": "39671199",
+      "text": "CONCLUSIONS AND RELEVANCE: In this long-term follow-up of a cluster randomized clinical trial, the 1-year intervention was associated with significantly reduced systolic BP and stroke recurrence at 5.5 years, providing evidence of long-term health and inequity-reducing benefits and holding promise for scaling up of the intervention in resource-limited settings."
+    }
+  ],
+  "rag_abstracts": {
+    "41164866": {
+      "pmid": "41164866",
+      "title": "Targeted Nursing Interventions for Improving Stroke Care and Outcomes in the Rural Setting: A Scientific Statement From the American Heart Association.",
+      "abstract": "Last, implications and resources for targeted nursing interventions to improve rural stroke outcomes, including promoting access to care through telehealth, ensuring ongoing education for rural-dwelling nurses, and advocating for the creation of stroke coordinator and champion roles in rural hospitals, are highlighted. Stroke remains a leading cause of morbidity and mortality in the United States, with rural-dwelling populations facing significant disparities in stroke prevalence, access to care, and outcomes. Key initiatives are identified to enhance stroke care in rural areas, including telemedicine, artificial intelligence, innovative education models, and data-driven quality improvement efforts. Telemedicine and artificial intelligence-driven clinical support tools transform rural stroke care by enabling real-time specialist consultations and predictive analytics and enhancing decision-making capabilities. This scientific statement explores the essential role of rural-dwelling nurses in stroke care and the barriers they face. Nurses in rural settings are vital across the stroke care continuum, including prevention, acute management, and poststroke rehabilitation. Despite its potential, telemedicine adoption in rural areas remains limited because of infrastructure constraints, resulting primarily from the high cost that low-volume facilities often cannot afford."
+    },
+    "42345114": {
+      "pmid": "42345114",
+      "title": "Rural Health and Health Disparities in Hypertension Management: A Scientific Statement From the American Heart Association.",
+      "abstract": "Approaches to addressing barriers to effective hypertension management include expanding rural telehealth services, deploying mobile units, leveraging pharmacists, implementing remote blood pressure monitoring, and engaging community health workers. Individuals living in rural areas have a higher prevalence of hypertension and a lower prevalence of blood pressure control. Further research is needed to identify effective methods for addressing health disparities experienced by rural populations related to hypertension management. Hypertension is a leading cause of cardiovascular morbidity and mortality. Factors contributing to the increased hypertension prevalence in rural populations include shortages of health care professionals, limited access to transportation and longer travel distances to care, lower health literacy, socioeconomic factors, and reduced access to pharmacies."
+    },
+    "38870358": {
+      "pmid": "38870358",
+      "title": "Stroke Prevention and Management in Rural Georgia: Evaluating the Effectiveness of a Community Paramedicine Program.",
+      "abstract": "CONTEXT: Stroke remains a major public health concern in the state of Georgia with high mortality, disproportionately affecting rural and socioeconomically disadvantaged communities. EVALUATION: Multivariable analysis suggested a reduction in stroke mortality rates among the intervention groups in both counties. This study aims to evaluate the effectiveness of the CP care delivery model in improving stroke outcomes among high-risk individuals."
+    },
+    "39671199": {
+      "pmid": "39671199",
+      "title": "Primary Care-Based Digital Health-Enabled Stroke Management Intervention: Long-Term Follow-Up of a Cluster Randomized Clinical Trial.",
+      "abstract": "OBJECTIVE: To evaluate the long-term outcomes of a system-integrated technology-enabled model of care (SINEMA intervention) for stroke management for systolic blood pressure (BP) and other outcomes among patients with stroke in China. CONCLUSIONS AND RELEVANCE: In this long-term follow-up of a cluster randomized clinical trial, the 1-year intervention was associated with significantly reduced systolic BP and stroke recurrence at 5.5 years, providing evidence of long-term health and inequity-reducing benefits and holding promise for scaling up of the intervention in resource-limited settings."
+    },
+    "29763657": {
+      "pmid": "29763657",
+      "title": "A mHealth-based care model for improving hypertension control in stroke survivors: Pilot RCT.",
+      "abstract": "PURPOSE: Hypertension (HTN) is significantly under-treated in stroke survivors."
+    },
+    "30659702": {
+      "pmid": "30659702",
+      "title": "Feasibility of Emergency Department-initiated, Mobile Health Blood Pressure Intervention: An Exploratory, Randomized Clinical Trial.",
+      "abstract": "CONCLUSIONS: The identification of ED patients with persistent hypertension using home BP self-monitoring and text messaging was feasible. OBJECTIVES: We aimed to assess the feasibility of a text messaging intervention by determining the proportion of emergency department (ED) patients who responded to prompted home blood pressure (BP) self-monitoring and had persistent hypertension."
+    }
+  },
+  "rag_succeeded": true,
+  "extraction": {
+    "evidence_sufficient": false,
+    "gap_note": "No abstract tests telehealth for stroke death in rural adults over 80 with hypertension. The rural stroke and hypertension statements only describe telehealth as a promising approach and report no mortality outcomes. The Georgia paramedicine program reported lower stroke mortality, but it was not a telehealth intervention and no age subgroup was given. The Chinese trial reported reduced stroke recurrence and blood pressure, not deaths, and was not limited to rural adults over 80. The remaining abstracts report no mortality data.",
+    "claims": [
+      {
+        "quote": "Despite its potential, telemedicine adoption in rural areas remains limited because of infrastructure constraints, resulting primarily from the high cost that low-volume facilities often cannot afford.",
+        "reason": "It shows that telemedicine's use in rural stroke care is limited, with no mortality effect shown.",
+        "claim": "Telemedicine adoption for rural stroke care in the US is limited by infrastructure and cost constraints, and this abstract reports no evidence on stroke deaths.",
+        "pmid": "41164866"
+      },
+      {
+        "quote": "Approaches to addressing barriers to effective hypertension management include expanding rural telehealth services, deploying mobile units, leveraging pharmacists, implementing remote blood pressure monitoring, and engaging community health workers.",
+        "reason": "It names telehealth as a proposed approach to rural hypertension management, not as a proven way to reduce deaths.",
+        "claim": "An AHA scientific statement lists expanding rural telehealth as one approach to hypertension management barriers in rural populations, without reporting stroke mortality outcomes.",
+        "pmid": "42345114"
+      },
+      {
+        "quote": "In this long-term follow-up of a cluster randomized clinical trial, the 1-year intervention was associated with significantly reduced systolic BP and stroke recurrence at 5.5 years, providing evidence of long-term health and inequity-reducing benefits and holding promise for scaling up of the intervention in resource-limited settings.",
+        "reason": "It is the only trial-level digital health evidence, but it reports recurrence and blood pressure rather than death, and the setting was China.",
+        "claim": "In patients with stroke in China, a technology-enabled care model was associated with lower systolic BP and stroke recurrence at 5.5 years, but the abstract does not show an effect on stroke deaths or in adults over 80.",
+        "pmid": "39671199"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "quote": "Despite its potential, telemedicine adoption in rural areas remains limited because of infrastructure constraints, resulting primarily from the high cost that low-volume facilities often cannot afford.",
+      "reason": "It shows that telemedicine's use in rural stroke care is limited, with no mortality effect shown.",
+      "claim": "Telemedicine adoption for rural stroke care in the US is limited by infrastructure and cost constraints, and this abstract reports no evidence on stroke deaths.",
+      "pmid": "41164866",
+      "title": "Targeted Nursing Interventions for Improving Stroke Care and Outcomes in the Rural Setting: A Scientific Statement From the American Heart Association.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Approaches to addressing barriers to effective hypertension management include expanding rural telehealth services, deploying mobile units, leveraging pharmacists, implementing remote blood pressure monitoring, and engaging community health workers.",
+      "reason": "It names telehealth as a proposed approach to rural hypertension management, not as a proven way to reduce deaths.",
+      "claim": "An AHA scientific statement lists expanding rural telehealth as one approach to hypertension management barriers in rural populations, without reporting stroke mortality outcomes.",
+      "pmid": "42345114",
+      "title": "Rural Health and Health Disparities in Hypertension Management: A Scientific Statement From the American Heart Association.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "In this long-term follow-up of a cluster randomized clinical trial, the 1-year intervention was associated with significantly reduced systolic BP and stroke recurrence at 5.5 years, providing evidence of long-term health and inequity-reducing benefits and holding promise for scaling up of the intervention in resource-limited settings.",
+      "reason": "It is the only trial-level digital health evidence, but it reports recurrence and blood pressure rather than death, and the setting was China.",
+      "claim": "In patients with stroke in China, a technology-enabled care model was associated with lower systolic BP and stroke recurrence at 5.5 years, but the abstract does not show an effect on stroke deaths or in adults over 80.",
+      "pmid": "39671199",
+      "title": "Primary Care-Based Digital Health-Enabled Stroke Management Intervention: Long-Term Follow-Up of a Cluster Randomized Clinical Trial.",
+      "flags": [
+        "Numbers in the claim are not in the quote: 80"
+      ],
+      "label": "partially_supported"
+    }
+  ],
+  "rejected": [],
+  "answer": "**Short answer:** The verified claims do not show that telehealth reduces stroke deaths in rural adults over 80 with high blood pressure. None of the three sources reports stroke mortality for that group. The evidence covers only barriers to rural telemedicine, telehealth as a proposed approach, and a trial in China with other outcomes.\n\n**Findings**\n\n- **Rural telemedicine adoption is limited by cost and infrastructure (US stroke care, PMID 41164866).** The claim is that adoption is constrained, and the abstract reports no evidence on stroke deaths. Quote: \"Despite its potential, telemedicine adoption in rural areas remains limited because of infrastructure constraints, resulting primarily from the high cost that low-volume facilities often cannot afford.\"\n\n- **Rural telehealth is listed as one approach to hypertension management barriers (AHA scientific statement, PMID 42345114).** The statement does not report stroke mortality outcomes. Quote: \"Approaches to addressing barriers to effective hypertension management include expanding rural telehealth services, deploying mobile units, leveraging pharmacists, implementing remote blood pressure monitoring, and engaging community health workers.\"\n\n- **A technology-enabled care model in patients with stroke in China was associated with lower systolic BP and fewer recurrent strokes at 5.5 years (PMID 39671199).** This is a different population from the one in the question, and the abstract does not show an effect on stroke deaths or in adults over 80. Quote: \"In this long-term follow-up of a cluster randomized clinical trial, the 1-year intervention was associated with significantly reduced systolic BP and stroke recurrence at 5.5 years, providing evidence of long-term health and inequity-reducing benefits and holding promise for scaling up of the intervention in resource-limited settings.\"\n  - *Caution (partially supported):* The flag notes that the number 80 appears in the claim but not in the quote. The quote itself does not address age over 80 or stroke deaths.\n\n**Overall:** The sources do not disagree, but none answers the question directly. The claims come from different settings (US rural stroke care, a general rural hypertension statement, and a Chinese stroke trial), and none reports stroke deaths among rural adults over 80 with hypertension.\n\n---\nBased on PubMed abstracts only, not full papers and not a systematic review. Not medical advice. Check each quote in the linked abstract before relying on it.",
+  "notes": [
+    "searcher: 3 queries, 10 PMIDs, 8 abstracts with text",
+    "rag: indexed 102 sentences, retrieved 20 candidates",
+    "extractor: 3 claims proposed",
+    "verifier: 3 kept, 0 dropped",
+    "writer: answer written from verified claims"
+  ]
+}

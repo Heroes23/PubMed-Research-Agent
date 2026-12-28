@@ -1,0 +1,376 @@
+{
+  "question": "What are the most recent studies on SGLT2 inhibitors for heart failure?",
+  "rag_question": "What are the most recent studies on SGLT2 inhibitors for heart failure?",
+  "use_rag": true,
+  "queries": [
+    "SGLT2 inhibitors heart failure trial",
+    "SGLT2 inhibitor heart failure outcomes 2024",
+    "dapagliflozin empagliflozin heart failure randomized"
+  ],
+  "search_log": [
+    {
+      "query": "SGLT2 inhibitors heart failure trial",
+      "pmids": [
+        "31996025",
+        "36216487",
+        "32877652",
+        "38768620",
+        "36607775"
+      ]
+    },
+    {
+      "query": "SGLT2 inhibitor heart failure outcomes 2024",
+      "pmids": [
+        "42214559",
+        "38558280",
+        "39916475",
+        "38768620",
+        "38806171"
+      ]
+    },
+    {
+      "query": "dapagliflozin empagliflozin heart failure randomized",
+      "pmids": [
+        "36917048",
+        "38635113",
+        "39400108",
+        "32598218",
+        "41475615"
+      ]
+    }
+  ],
+  "abstracts": {
+    "31996025": {
+      "pmid": "31996025",
+      "found": true,
+      "title": "How Do SGLT2 (Sodium-Glucose Cotransporter 2) Inhibitors and GLP-1 (Glucagon-Like Peptide-1) Receptor Agonists Reduce Cardiovascular Outcomes?: Completed and Ongoing Mechanistic Trials.",
+      "abstract": "OBJECTIVE: There is substantial interest in how GLP-1RA (glucagon-like peptide-1 receptor agonists) and SGLT2 (sodium-glucose cotransporter 2) inhibitors reduce cardiovascular and renal events; yet, robust mechanistic data in humans remain sparse. We conducted a narrative review of published and ongoing mechanistic clinical trials investigating the actions of SGLT2 inhibitors and GLP-1RAs to help the community appreciate the extent of ongoing work and the variety and design of such trials. Approach and Results: To date, trials investigating the mechanisms of action of SGLT2 inhibitors have focused on pathways linked to glucose metabolism and toxicity, hemodynamic/volume, vascular and renal actions, and cardiac effects, including those on myocardial energetics. The participants studied have included those with established cardiovascular disease (including coronary artery disease and heart failure), liver disease, renal impairment, obesity, and hypertension; some of these trials have enrolled patients both with and without type 2 diabetes mellitus. GLP-1RA mechanistic trials have focused on glucose-lowering, insulin-sparing, weight reduction, and blood pressure-lowering effects, as well as possible direct vascular, cardiac, and renal effects of these agents. Very few mechanisms of action of SGLT2 inhibitors or GLP-1RAs have so far been convincingly demonstrated. One small trial (n=97) of SGLT2 inhibitors has investigated the cardiac effects of these drugs, where a small reduction in left ventricular mass was found. Data on vascular effects are limited to one trial in type 1 diabetes mellitus, which suggests some beneficial actions. SGLT2 inhibitors have been shown to reduce liver fat. We highlight the near absence of mechanistic data to explain the beneficial effects of SGLT2 inhibitors in patients without diabetes mellitus. GLP-1RAs have not been found to have major cardiovascular mechanisms of action in the limited, completed trials. Conflicting data around the impact on infarct size have been reported. No effect on left ventricular ejection fraction has been demonstrated.\nCONCLUSIONS: We have tabulated the extensive ongoing mechanistic trials that will report over the coming years. We report 2 exemplar ongoing mechanistic trials in detail to give examples of the designs and techniques employed. The results of these many ongoing trials should help us understand how SGLT2 inhibitors and GLP-1RAs improve cardiovascular and renal outcomes and may also identify unexpected mechanisms suggesting novel therapeutic applications.",
+      "year": 2020,
+      "journal": "Arteriosclerosis, thrombosis, and vascular biology",
+      "authors": [
+        "Lee MMY",
+        "Petrie MC",
+        "McMurray JJV",
+        "Sattar N"
+      ]
+    },
+    "42214559": {
+      "pmid": "42214559",
+      "found": true,
+      "title": "Glucagon-like peptide-1 receptor agonists versus sodium-glucose cotransporter-2 inhibitors in adults with type 2 diabetes and atrial fibrillation: a multicenter comparative effectiveness cohort study of cardiovascular and arrhythmic outcomes.",
+      "abstract": "AIMS: To compare glucagon-like peptide-1 receptor agonists (GLP-1RA) with sodium-glucose cotransporter-2 inhibitors (SGLT-2i) for cardiovascular, atrial fibrillation (AF) disease course, and safety outcomes in adults with concurrent AF and type 2 diabetes.\nMETHODS: Retrospective propensity-score-matched cohort study using the TriNetX Research Network (2016 - 2024). A new-user, active-comparator design identified adults with concurrent AF and type 2 diabetes initiating GLP-1RA or SGLT-2i. Patients were 1:1 matched on demographic, clinical, laboratory, and medication covariates. Hazard ratios (HRs) were estimated using Cox proportional hazards regression. The Benjamini-Hochberg procedure controlled the false discovery rate, and E-values quantified robustness to unmeasured confounding.\nRESULTS: After matching, 18,035 GLP-1RA users were compared with 18,035 SGLT-2i users (mean age 67.4 years; 52.2% male, 47.8% female). At 365 days, GLP-1RA was associated with lower all-cause mortality (HR 0.64, 95% CI 0.57 - 0.71), hospitalization (0.88, 0.84 - 0.92), 3-point MACE (0.78, 0.71 - 0.86), AF progression (0.94, 0.90 - 0.98), AF ablation (0.81, 0.70 - 0.94), and cardioversion (0.79, 0.70 - 0.90). Effects were consistent across age and body mass index subgroups. E-values ranged 1.5 - 2.5.\nCONCLUSION: Over 1 year, GLP-1RA initiation was associated with lower risks of mortality, hospitalization, atherosclerotic events, and adverse AF disease-course outcomes than SGLT-2i in adults with concurrent AF and T2D, with the established SGLT-2i benefits for heart failure and CKD remaining the basis for class choice in those subpopulations.",
+      "year": 2026,
+      "journal": "Diabetes research and clinical practice",
+      "authors": [
+        "Islam MM",
+        "Okere AN"
+      ]
+    },
+    "36917048": {
+      "pmid": "36917048",
+      "found": true,
+      "title": "Heart Failure With Preserved Ejection Fraction: A Review.",
+      "abstract": "IMPORTANCE: Heart failure with preserved ejection fraction (HFpEF), defined as HF with an EF of 50% or higher at diagnosis, affects approximately 3 million people in the US and up to 32 million people worldwide. Patients with HFpEF are hospitalized approximately 1.4 times per year and have an annual mortality rate of approximately 15%.\nOBSERVATIONS: Risk factors for HFpEF include older age, hypertension, diabetes, dyslipidemia, and obesity. Approximately 65% of patients with HFpEF present with dyspnea and physical examination, chest radiographic, echocardiographic, or invasive hemodynamic evidence of HF with overt congestion (volume overload) at rest. Approximately 35% of patients with HFpEF present with \"unexplained\" dyspnea on exertion, meaning they do not have clear physical, radiographic, or echocardiographic signs of HF. These patients have elevated atrial pressures with exercise as measured with invasive hemodynamic stress testing or estimated with Doppler echocardiography stress testing. In unselected patients presenting with unexplained dyspnea, the H2FPEF score incorporating clinical (age, hypertension, obesity, atrial fibrillation status) and resting Doppler echocardiographic (estimated pulmonary artery systolic pressure or left atrial pressure) variables can assist with diagnosis (H2FPEF score range, 0-9; score >5 indicates more than 95% probability of HFpEF). Specific causes of the clinical syndrome of HF with normal EF other than HFpEF should be identified and treated, such as valvular, infiltrative, or pericardial disease. First-line pharmacologic therapy consists of sodium-glucose cotransporter type 2 inhibitors, such as dapagliflozin or empagliflozin, which reduced HF hospitalization or cardiovascular death by approximately 20% compared with placebo in randomized clinical trials. Compared with usual care, exercise training and diet-induced weight loss produced clinically meaningful increases in functional capacity and quality of life in randomized clinical trials. Diuretics (typically loop diuretics, such as furosemide or torsemide) should be prescribed to patients with overt congestion to improve symptoms. Education in HF self-care (eg, adherence to medications and dietary restrictions, monitoring of symptoms and vital signs) can help avoid HF decompensation.\nCONCLUSIONS AND RELEVANCE: Approximately 3 million people in the US have HFpEF. First-line therapy consists of sodium-glucose cotransporter type 2 inhibitors, exercise, HF self-care, loop diuretics as needed to maintain euvolemia, and weight loss for patients with obesity and HFpEF.",
+      "year": 2023,
+      "journal": "JAMA",
+      "authors": [
+        "Redfield MM",
+        "Borlaug BA"
+      ]
+    },
+    "36216487": {
+      "pmid": "36216487",
+      "found": true,
+      "title": "SGLT2 Inhibitors and Heart Failure with Preserved Ejection Fraction.",
+      "abstract": "The trials of SLGT2 inhibitors in type 2 diabetes suggested a potential benefit of these drugs in patients with heart failure. When randomized trials confirmed their benefit in heart failure with reduced ejection fraction, attention turned to heart failure with preserved ejection fraction (HFPEF). In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001). This was driven by a reduction in worsening HF events. SGLT2 inhibitors are likely to become the new standard of care in patients with HFPEF.",
+      "year": 2022,
+      "journal": "Heart failure clinics",
+      "authors": [
+        "Jhund PS"
+      ]
+    },
+    "38558280": {
+      "pmid": "38558280",
+      "found": true,
+      "title": "Effect of combination pioglitazone with sodium-glucose cotransporter-2 inhibitors or glucagon-like peptide-1 receptor agonists on outcomes in type 2 diabetes: A systematic review, meta-analysis, and real-world study from an international federated database.",
+      "abstract": "AIMS: To evaluate the efficacy and cardiovascular outcomes of combination pioglitazone with either a glucagon-like peptide-1 receptor agonist (GLP-1RA) or a sodium-glucose cotransporter-2 (SGLT2) inhibitor in individuals with type 2 diabetes (T2D) by conducting a systematic review, meta-analysis, and analysis of a large international real-world database.\nMETHODS: We searched MEDLINE, SCOPUS and Web of Science to identify relevant articles for inclusion (PROSPERO [CRD: 42023483126]). Nineteen studies assessing pioglitazone + SGLT2 inhibitors or GLP-1RAs versus controls were identified, 16 of which were randomized controlled trials. Risk of bias was assessed using Cochrane-endorsed tools and quality of evidence was assessed using GRADE. We additionally performed a retrospective cohort study of all individuals aged 18 years or over with T2D, using the TriNetX platform. We included propensity-score-matched individuals who were treated for at least 1 year with pioglitazone and a GLP-1RA or pioglitazone and an SGLT2 inhibitor, compared against GLP-1RA and SGLT2 inhibitor monotherapy. Outcomes were all-cause mortality, heart failure, chronic kidney disease and composite stroke and transient ischaemic attack.\nRESULTS: The average follow-up in the included studies ranged from 24 to 52 weeks. Combination of pioglitazone with a GLP-1RA reduced glycated haemoglobin (HbA1c) and weight greater than in controls: mean differences -1% (95% confidence interval [CI] -1.27, -0.74) and -1.19 kg (95% CI -1.80, -0.58), respectively. There was no statistically significant difference in systolic blood pressure (SBP) or mortality between groups: mean difference - 1.56 mmHg (95% CI -4.48, 1.35; p = 0.30) and relative risk (RR) 0.29 (95% CI 0.07-1.15; p = 0.08), respectively. Combination of pioglitazone with SGLT2 inhibitors reduced HbA1c, weight and SBP to a greater extent than control treatment: mean differences -0.48% (95% CI -0.67, -0.28), -2.3 kg (95% CI -2.72, -1.88) and -2.4 mmHg (95% CI -4.1, -0.7; p = 0.01), respectively. There was no statistically significant difference in mortality between groups (RR 1.81, 95% CI 0.30-10.97; p = 0.52). The included trials demonstrated a reduction in risk of heart failure with combination treatment. Similarly, from the real-world database (n = 25 230 identified), pioglitazone and SGLT2 inhibitor combination therapy was associated with reduced risk of heart failure compared to monotherapy alone (hazard ratio 0.50, 95% CI 0.38-0.65; p < 0.001).\nCONCLUSION: Both our systematic review/meta-analysis and the real-world dataset show that combination of pioglitazone with either GLP-1RAs or SGLT2 inhibitors is associated with increased weight loss and reduced risk of heart failure compared with monotherapy.",
+      "year": 2024,
+      "journal": "Diabetes, obesity & metabolism",
+      "authors": [
+        "Anson M",
+        "Henney AE",
+        "Zhao SS",
+        "Ibarburu GH",
+        "Lip GYH",
+        "Cuthbertson DJ",
+        "Nabrdalik K",
+        "Alam U"
+      ]
+    },
+    "38635113": {
+      "pmid": "38635113",
+      "found": true,
+      "title": "Dapagliflozin and Empagliflozin in Paediatric Indications: A Systematic Review.",
+      "abstract": "INTRODUCTION: In adults, sodium-glucose cotransporter type 2 inhibitors have revolutionised the treatment of type 2 diabetes mellitus, heart failure, and chronic kidney disease.\nOBJECTIVE: We aimed to review information on compassionate use, clinical pharmacology, efficacy, and safety of dapagliflozin and empagliflozin in children.\nMETHODS: We conducted a systematic review of published clinical trials, case reports, and observational studies in Medline, Excerpta Medica, and Web of Science databases from inception to September 2023. For the two randomised controlled trials on type 2 diabetes mellitus (T2DM), we implemented a meta-analysis on the primary outcome (mean difference in glycosylated haemoglobin [HbA1c] between intervention and placebo groups). Review Manager (RevMan), version 5.4.1, was used for this purpose.\nRESULTS: Thirty-five articles (nine case reports, ten case series, one prospective non-controlled trial, four controlled randomised trials, two surveys, six pharmacokinetic studies, and three pharmacovigilance studies) were selected, in which 415 children were exposed to either dapagliflozin or empagliflozin: 189 diabetic patients (mean age 14.7 ± 2.9 years), 32 children with glycogen storage disease type Ib (GSD Ib), glucose-6-phosphatase catalytic subunit 3 (G6PC3) deficiency, or severe congenital neutropenia type 4 (8.5 ± 5.1 years), 47 children with kidney disease or heart failure (11.2 ± 6.1 years), 84 patients in pharmacokinetic studies (15.1 ± 2.3 years), and 63 patients in toxicological series. The effect of dapagliflozin and empagliflozin in T2DM was demonstrated by HbA1c reduction in two randomised trials among a total of 177 adolescents, with a mean HbA1c difference of -0.82% (95% confidence interval -1.34 to -0.29) as compared to placebo (no heterogeneity, I2 = 0%). Dosage ranged between 5 and 20 mg (mean 11.4 ± 3.7) once daily for dapagliflozin and between 5 and 25 mg (mean 15.4 ± 7.4) once daily for empagliflozin. Among the paediatric cases of GSD Ib, empagliflozin 0.1-1.3 mg/kg/day improved neutropenia, infections, and gastrointestinal health. Dapagliflozin (mean dosage 6.9 ± 5.2 mg once daily) was well-tolerated in children with chronic kidney disease and heart failure. Side effects were generally mild, the most frequent being hypoglycaemia in children with GSD Ib (33% of patients) or T2DM (14% of patients) on concomitant hypoglycaemic drugs. Diabetic ketoacidosis is rare in children.\nCONCLUSION: Early evidence suggests that dapagliflozin and empagliflozin are well tolerated in children. A clinical pharmacology rationale currently exists only for adolescents with diabetes mellitus.\nPROSPERO REGISTRATION NUMBER: CRD42023438162.",
+      "year": 2024,
+      "journal": "Paediatric drugs",
+      "authors": [
+        "Lava SAG",
+        "Laurence C",
+        "Di Deo A",
+        "Sekarski N",
+        "Burch M",
+        "Della Pasqua O"
+      ]
+    },
+    "32877652": {
+      "pmid": "32877652",
+      "found": true,
+      "title": "SGLT2 inhibitors in patients with heart failure with reduced ejection fraction: a meta-analysis of the EMPEROR-Reduced and DAPA-HF trials.",
+      "abstract": "BACKGROUND: Both DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin) trials showed that sodium-glucose co-transporter-2 (SGLT2) inhibition reduced the combined risk of cardiovascular death or hospitalisation for heart failure in patients with heart failure with reduced ejection fraction (HFrEF) with or without diabetes. However, neither trial was powered to assess effects on cardiovascular death or all-cause death or to characterise effects in clinically important subgroups. Using study-level published data from DAPA-HF and patient-level data from EMPEROR-Reduced, we aimed to estimate the effect of SGLT2 inhibition on fatal and non-fatal heart failure events and renal outcomes in all randomly assigned patients with HFrEF and in relevant subgroups from DAPA-HF and EMPEROR-Reduced trials.\nMETHODS: We did a prespecified meta-analysis of the two single large-scale trials assessing the effects of SGLT2 inhibitors on cardiovascular outcomes in patients with HFrEF with or without diabetes: DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin). The primary endpoint was time to all-cause death. Additionally, we assessed the effects of treatment in prespecified subgroups on the combined risk of cardiovascular death or hospitalisation for heart failure. These subgroups were based on type 2 diabetes status, age, sex, angiotensin receptor neprilysin inhibitor (ARNI) treatment, New York Heart Association (NYHA) functional class, race, history of hospitalisation for heart failure, estimated glomerular filtration rate (eGFR), body-mass index, and region (post-hoc). We used hazard ratios (HRs) derived from Cox proportional hazard models for time-to-first event endpoints and Cochran's Q test for treatment interactions; the analysis of recurrent events was based on rate ratios derived from the Lin-Wei-Yang-Ying model.\nFINDINGS: Among 8474 patients combined from both trials, the estimated treatment effect was a 13% reduction in all-cause death (pooled HR 0·87, 95% CI 0·77-0·98; p=0·018) and 14% reduction in cardiovascular death (0·86, 0·76-0·98; p=0·027). SGLT2 inhibition was accompanied by a 26% relative reduction in the combined risk of cardiovascular death or first hospitalisation for heart failure (0·74, 0·68-0·82; p<0·0001), and by a 25% decrease in the composite of recurrent hospitalisations for heart failure or cardiovascular death (0·75, 0·68-0·84; p<0·0001). The risk of the composite renal endpoint was also reduced (0·62, 0·43-0·90; p=0·013). All tests for heterogeneity of effect size between trials were not significant. The pooled treatment effects showed consistent benefits for subgroups based on age, sex, diabetes, treatment with an ARNI and baseline eGFR, but suggested treatment-by-subgroup interactions for subgroups based on NYHA functional class and race.\nINTERPRETATION: The effects of empagliflozin and dapagliflozin on hospitalisations for heart failure were consistent in the two independent trials and suggest that these agents also improve renal outcomes and reduce all-cause and cardiovascular death in patients with HFrEF.\nFUNDING: Boehringer Ingelheim.",
+      "year": 2020,
+      "journal": "Lancet (London, England)",
+      "authors": [
+        "Zannad F",
+        "Ferreira JP",
+        "Pocock SJ",
+        "Anker SD",
+        "Butler J",
+        "Filippatos G",
+        "Brueckmann M",
+        "Ofstad AP",
+        "Pfarr E",
+        "Jamal W",
+        "Packer M"
+      ]
+    },
+    "39916475": {
+      "pmid": "39916475",
+      "found": true,
+      "title": "COmbinatioN effect of FInerenone anD EmpaglifloziN in participants with chronic kidney disease and type 2 diabetes using a UACR Endpoint (CONFIDENCE) trial: baseline clinical characteristics.",
+      "abstract": "BACKGROUND: Finerenone, a selective nonsteroidal mineralocorticoid receptor antagonist, and sodium-glucose cotransporter 2 inhibitors (SGLT2is) both reduce chronic kidney disease (CKD) progression and improve kidney/cardiovascular (CV) outcomes. The CONFIDENCE (COmbinatioN effect of FInerenone anD EmpaglifloziN in participants with chronic kidney disease and type 2 diabetes using a UACR Endpoint) study (NCT05254002; EudraCT 2021-003037-11) hypothesis is that early combination of finerenone and empagliflozin, an SGLT2i, is superior to either drug alone in reducing urine albumin-to-creatinine ratio (UACR) over 6 months.\nMETHODS: CONFIDENCE is an ongoing, fully enrolled, randomized, controlled, double-blind, multicentre phase 2 clinical trial in adults (≥18 years of age) with CKD and type 2 diabetes (T2D), estimated glomerular filtration rate (eGFR) of 30-90 mL/min/1.73 m2 and UACR of ≥100 to <5000 mg/g. Participants taking the clinically maximum tolerated dose of a renin-angiotensin system inhibitor for >1 month at screening were eligible. Participants were randomized 1:1:1 to once-daily finerenone plus empagliflozin, finerenone plus placebo, or empagliflozin plus placebo; doses were 10 mg once daily for empagliflozin and 10 or 20 mg once daily for finerenone, depending on eGFR at baseline. Randomization was stratified by eGFR (<60 or ≥60 mL/min/1.73 m2) and UACR (≤850 or >850 mg/g). The primary efficacy outcome is the relative change in UACR from baseline at Day 180.\nRESULTS: There were 818 participants randomized across 143 sites from 14 countries between July 2022 and August 2024. Mean (standard deviation) eGFR was 54.2 (17.1) mL/min/1.73 m2. Median (interquartile range) UACR was 583 (292, 1140) mg/g. Mean (standard deviation) HbA1c was 7.3 (1.2)%. Mean systolic/diastolic blood pressure was 135.2/77.3 mmHg. Glucagon-like peptide-1 receptor agonists and insulin were used by 182 (23%) and 313 (39%) participants, respectively. Atherosclerotic CV disease, diabetic retinopathy and a history of heart failure were present in 223 (28%), 126 (16%) and 30 (4%) participants, respectively.\nCONCLUSIONS: The CONFIDENCE trial enrolled a diverse population with CKD and T2D, and will determine the impact of simultaneous initiation of combination finerenone and an SGLT2i versus individual therapy on potentially mitigating the progression of CKD in people with T2D.\nTRIAL REGISTRATION NUMBER: ClinicalTrials.gov NCT05254002; EudraCT 2021-003037-11.",
+      "year": 2025,
+      "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "authors": [
+        "Agarwal R",
+        "Green JB",
+        "Heerspink HJL",
+        "Mann JFE",
+        "McGill JB",
+        "Mottl AK",
+        "Rosenstock J",
+        "Rossing P",
+        "Vaduganathan M",
+        "Brinker M",
+        "Edfors R",
+        "Li N",
+        "Scheerer MF",
+        "Scott C",
+        "Nangaku M",
+        "CONFIDENCE investigators\n"
+      ]
+    }
+  },
+  "rag_candidates": [
+    {
+      "pmid": "31996025",
+      "text": "One small trial (n=97) of SGLT2 inhibitors has investigated the cardiac effects of these drugs, where a small reduction in left ventricular mass was found."
+    },
+    {
+      "pmid": "32877652",
+      "text": "SGLT2 inhibition was accompanied by a 26% relative reduction in the combined risk of cardiovascular death or first hospitalisation for heart failure (0·74, 0·68-0·82; p<0·0001), and by a 25% decrease in the composite of recurrent hospitalisations for heart failure or cardiovascular death (0·75, 0·68-0·84; p<0·0001)."
+    },
+    {
+      "pmid": "31996025",
+      "text": "Approach and Results: To date, trials investigating the mechanisms of action of SGLT2 inhibitors have focused on pathways linked to glucose metabolism and toxicity, hemodynamic/volume, vascular and renal actions, and cardiac effects, including those on myocardial energetics."
+    },
+    {
+      "pmid": "38558280",
+      "text": "Similarly, from the real-world database (n = 25 230 identified), pioglitazone and SGLT2 inhibitor combination therapy was associated with reduced risk of heart failure compared to monotherapy alone (hazard ratio 0.50, 95% CI 0.38-0.65; p < 0.001)."
+    },
+    {
+      "pmid": "36216487",
+      "text": "The trials of SLGT2 inhibitors in type 2 diabetes suggested a potential benefit of these drugs in patients with heart failure."
+    },
+    {
+      "pmid": "36216487",
+      "text": "In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001)."
+    },
+    {
+      "pmid": "31996025",
+      "text": "The results of these many ongoing trials should help us understand how SGLT2 inhibitors and GLP-1RAs improve cardiovascular and renal outcomes and may also identify unexpected mechanisms suggesting novel therapeutic applications."
+    },
+    {
+      "pmid": "31996025",
+      "text": "We conducted a narrative review of published and ongoing mechanistic clinical trials investigating the actions of SGLT2 inhibitors and GLP-1RAs to help the community appreciate the extent of ongoing work and the variety and design of such trials."
+    },
+    {
+      "pmid": "32877652",
+      "text": "Using study-level published data from DAPA-HF and patient-level data from EMPEROR-Reduced, we aimed to estimate the effect of SGLT2 inhibition on fatal and non-fatal heart failure events and renal outcomes in all randomly assigned patients with HFrEF and in relevant subgroups from DAPA-HF and EMPEROR-Reduced trials."
+    },
+    {
+      "pmid": "31996025",
+      "text": "Very few mechanisms of action of SGLT2 inhibitors or GLP-1RAs have so far been convincingly demonstrated."
+    },
+    {
+      "pmid": "38558280",
+      "text": "CONCLUSION: Both our systematic review/meta-analysis and the real-world dataset show that combination of pioglitazone with either GLP-1RAs or SGLT2 inhibitors is associated with increased weight loss and reduced risk of heart failure compared with monotherapy."
+    },
+    {
+      "pmid": "31996025",
+      "text": "We highlight the near absence of mechanistic data to explain the beneficial effects of SGLT2 inhibitors in patients without diabetes mellitus."
+    },
+    {
+      "pmid": "32877652",
+      "text": "METHODS: We did a prespecified meta-analysis of the two single large-scale trials assessing the effects of SGLT2 inhibitors on cardiovascular outcomes in patients with HFrEF with or without diabetes: DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin)."
+    },
+    {
+      "pmid": "36216487",
+      "text": "SGLT2 inhibitors are likely to become the new standard of care in patients with HFPEF."
+    },
+    {
+      "pmid": "32877652",
+      "text": "BACKGROUND: Both DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin) trials showed that sodium-glucose co-transporter-2 (SGLT2) inhibition reduced the combined risk of cardiovascular death or hospitalisation for heart failure in patients with heart failure with reduced ejection fraction (HFrEF) with or without diabetes."
+    },
+    {
+      "pmid": "31996025",
+      "text": "OBJECTIVE: There is substantial interest in how GLP-1RA (glucagon-like peptide-1 receptor agonists) and SGLT2 (sodium-glucose cotransporter 2) inhibitors reduce cardiovascular and renal events; yet, robust mechanistic data in humans remain sparse."
+    },
+    {
+      "pmid": "38635113",
+      "text": "INTRODUCTION: In adults, sodium-glucose cotransporter type 2 inhibitors have revolutionised the treatment of type 2 diabetes mellitus, heart failure, and chronic kidney disease."
+    },
+    {
+      "pmid": "31996025",
+      "text": "SGLT2 inhibitors have been shown to reduce liver fat."
+    },
+    {
+      "pmid": "38558280",
+      "text": "Nineteen studies assessing pioglitazone + SGLT2 inhibitors or GLP-1RAs versus controls were identified, 16 of which were randomized controlled trials."
+    },
+    {
+      "pmid": "38558280",
+      "text": "AIMS: To evaluate the efficacy and cardiovascular outcomes of combination pioglitazone with either a glucagon-like peptide-1 receptor agonist (GLP-1RA) or a sodium-glucose cotransporter-2 (SGLT2) inhibitor in individuals with type 2 diabetes (T2D) by conducting a systematic review, meta-analysis, and analysis of a large international real-world database."
+    }
+  ],
+  "rag_abstracts": {
+    "31996025": {
+      "pmid": "31996025",
+      "title": "How Do SGLT2 (Sodium-Glucose Cotransporter 2) Inhibitors and GLP-1 (Glucagon-Like Peptide-1) Receptor Agonists Reduce Cardiovascular Outcomes?: Completed and Ongoing Mechanistic Trials.",
+      "abstract": "One small trial (n=97) of SGLT2 inhibitors has investigated the cardiac effects of these drugs, where a small reduction in left ventricular mass was found. Approach and Results: To date, trials investigating the mechanisms of action of SGLT2 inhibitors have focused on pathways linked to glucose metabolism and toxicity, hemodynamic/volume, vascular and renal actions, and cardiac effects, including those on myocardial energetics. The results of these many ongoing trials should help us understand how SGLT2 inhibitors and GLP-1RAs improve cardiovascular and renal outcomes and may also identify unexpected mechanisms suggesting novel therapeutic applications. We conducted a narrative review of published and ongoing mechanistic clinical trials investigating the actions of SGLT2 inhibitors and GLP-1RAs to help the community appreciate the extent of ongoing work and the variety and design of such trials. Very few mechanisms of action of SGLT2 inhibitors or GLP-1RAs have so far been convincingly demonstrated. We highlight the near absence of mechanistic data to explain the beneficial effects of SGLT2 inhibitors in patients without diabetes mellitus. OBJECTIVE: There is substantial interest in how GLP-1RA (glucagon-like peptide-1 receptor agonists) and SGLT2 (sodium-glucose cotransporter 2) inhibitors reduce cardiovascular and renal events; yet, robust mechanistic data in humans remain sparse. SGLT2 inhibitors have been shown to reduce liver fat."
+    },
+    "32877652": {
+      "pmid": "32877652",
+      "title": "SGLT2 inhibitors in patients with heart failure with reduced ejection fraction: a meta-analysis of the EMPEROR-Reduced and DAPA-HF trials.",
+      "abstract": "SGLT2 inhibition was accompanied by a 26% relative reduction in the combined risk of cardiovascular death or first hospitalisation for heart failure (0·74, 0·68-0·82; p<0·0001), and by a 25% decrease in the composite of recurrent hospitalisations for heart failure or cardiovascular death (0·75, 0·68-0·84; p<0·0001). Using study-level published data from DAPA-HF and patient-level data from EMPEROR-Reduced, we aimed to estimate the effect of SGLT2 inhibition on fatal and non-fatal heart failure events and renal outcomes in all randomly assigned patients with HFrEF and in relevant subgroups from DAPA-HF and EMPEROR-Reduced trials. METHODS: We did a prespecified meta-analysis of the two single large-scale trials assessing the effects of SGLT2 inhibitors on cardiovascular outcomes in patients with HFrEF with or without diabetes: DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin). BACKGROUND: Both DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin) trials showed that sodium-glucose co-transporter-2 (SGLT2) inhibition reduced the combined risk of cardiovascular death or hospitalisation for heart failure in patients with heart failure with reduced ejection fraction (HFrEF) with or without diabetes."
+    },
+    "38558280": {
+      "pmid": "38558280",
+      "title": "Effect of combination pioglitazone with sodium-glucose cotransporter-2 inhibitors or glucagon-like peptide-1 receptor agonists on outcomes in type 2 diabetes: A systematic review, meta-analysis, and real-world study from an international federated database.",
+      "abstract": "Similarly, from the real-world database (n = 25 230 identified), pioglitazone and SGLT2 inhibitor combination therapy was associated with reduced risk of heart failure compared to monotherapy alone (hazard ratio 0.50, 95% CI 0.38-0.65; p < 0.001). CONCLUSION: Both our systematic review/meta-analysis and the real-world dataset show that combination of pioglitazone with either GLP-1RAs or SGLT2 inhibitors is associated with increased weight loss and reduced risk of heart failure compared with monotherapy. Nineteen studies assessing pioglitazone + SGLT2 inhibitors or GLP-1RAs versus controls were identified, 16 of which were randomized controlled trials. AIMS: To evaluate the efficacy and cardiovascular outcomes of combination pioglitazone with either a glucagon-like peptide-1 receptor agonist (GLP-1RA) or a sodium-glucose cotransporter-2 (SGLT2) inhibitor in individuals with type 2 diabetes (T2D) by conducting a systematic review, meta-analysis, and analysis of a large international real-world database."
+    },
+    "36216487": {
+      "pmid": "36216487",
+      "title": "SGLT2 Inhibitors and Heart Failure with Preserved Ejection Fraction.",
+      "abstract": "The trials of SLGT2 inhibitors in type 2 diabetes suggested a potential benefit of these drugs in patients with heart failure. In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001). SGLT2 inhibitors are likely to become the new standard of care in patients with HFPEF."
+    },
+    "38635113": {
+      "pmid": "38635113",
+      "title": "Dapagliflozin and Empagliflozin in Paediatric Indications: A Systematic Review.",
+      "abstract": "INTRODUCTION: In adults, sodium-glucose cotransporter type 2 inhibitors have revolutionised the treatment of type 2 diabetes mellitus, heart failure, and chronic kidney disease."
+    }
+  },
+  "rag_succeeded": true,
+  "extraction": {
+    "evidence_sufficient": true,
+    "gap_note": "The question is broad and asks for 'most recent' studies; the abstracts carry no publication dates and are of mixed scope (mechanistic review, meta-analysis, HFpEF review, diabetes combination therapy). Findings are limited to what the abstracts state.",
+    "claims": [
+      {
+        "quote": "SGLT2 inhibition was accompanied by a 26% relative reduction in the combined risk of cardiovascular death or first hospitalisation for heart failure (0·74, 0·68-0·82; p<0·0001), and by a 25% decrease in the composite of recurrent hospitalisations for heart failure or cardiovascular death (0·75, 0·68-0·84; p<0·0001).",
+        "reason": "Gives pooled outcome results for SGLT2 inhibitors in HFrEF from two major trials.",
+        "claim": "In a meta-analysis of EMPEROR-Reduced and DAPA-HF in patients with HFrEF, SGLT2 inhibition was associated with a 26% relative reduction in cardiovascular death or first heart failure hospitalisation and a 25% decrease in recurrent heart failure hospitalisations or cardiovascular death.",
+        "pmid": "32877652"
+      },
+      {
+        "quote": "We did a prespecified meta-analysis of the two single large-scale trials assessing the effects of SGLT2 inhibitors on cardiovascular outcomes in patients with HFrEF with or without diabetes: DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin).",
+        "reason": "Describes the design of a key study of SGLT2 inhibitors in heart failure.",
+        "claim": "A prespecified meta-analysis pooled DAPA-HF (dapagliflozin) and EMPEROR-Reduced (empagliflozin) in patients with HFrEF with or without diabetes.",
+        "pmid": "32877652"
+      },
+      {
+        "quote": "In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001).",
+        "reason": "Reports a trial result for SGLT2 inhibitors in heart failure with preserved ejection fraction.",
+        "claim": "In the EMPEROR-Preserved trial, empagliflozin reduced the risk of cardiovascular death or heart failure hospitalization (HR 0.79, 95% CI 0.69-0.9) in patients with HFpEF.",
+        "pmid": "36216487"
+      },
+      {
+        "quote": "Similarly, from the real-world database (n = 25 230 identified), pioglitazone and SGLT2 inhibitor combination therapy was associated with reduced risk of heart failure compared to monotherapy alone (hazard ratio 0.50, 95% CI 0.38-0.65; p < 0.001).",
+        "reason": "Provides a recent real-world finding on SGLT2 inhibitors and heart failure risk in type 2 diabetes.",
+        "claim": "In a real-world database of people with type 2 diabetes, pioglitazone plus SGLT2 inhibitor combination therapy was associated with lower heart failure risk than monotherapy (HR 0.50, 95% CI 0.38-0.65).",
+        "pmid": "38558280"
+      },
+      {
+        "quote": "One small trial (n=97) of SGLT2 inhibitors has investigated the cardiac effects of these drugs, where a small reduction in left ventricular mass was found.",
+        "reason": "Summarizes mechanistic trial evidence on cardiac effects of SGLT2 inhibitors.",
+        "claim": "A narrative review reported that one small trial (n=97) of SGLT2 inhibitors found a small reduction in left ventricular mass.",
+        "pmid": "31996025"
+      }
+    ]
+  },
+  "verified": [
+    {
+      "quote": "SGLT2 inhibition was accompanied by a 26% relative reduction in the combined risk of cardiovascular death or first hospitalisation for heart failure (0·74, 0·68-0·82; p<0·0001), and by a 25% decrease in the composite of recurrent hospitalisations for heart failure or cardiovascular death (0·75, 0·68-0·84; p<0·0001).",
+      "reason": "Gives pooled outcome results for SGLT2 inhibitors in HFrEF from two major trials.",
+      "claim": "In a meta-analysis of EMPEROR-Reduced and DAPA-HF in patients with HFrEF, SGLT2 inhibition was associated with a 26% relative reduction in cardiovascular death or first heart failure hospitalisation and a 25% decrease in recurrent heart failure hospitalisations or cardiovascular death.",
+      "pmid": "32877652",
+      "title": "SGLT2 inhibitors in patients with heart failure with reduced ejection fraction: a meta-analysis of the EMPEROR-Reduced and DAPA-HF trials.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "We did a prespecified meta-analysis of the two single large-scale trials assessing the effects of SGLT2 inhibitors on cardiovascular outcomes in patients with HFrEF with or without diabetes: DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin).",
+      "reason": "Describes the design of a key study of SGLT2 inhibitors in heart failure.",
+      "claim": "A prespecified meta-analysis pooled DAPA-HF (dapagliflozin) and EMPEROR-Reduced (empagliflozin) in patients with HFrEF with or without diabetes.",
+      "pmid": "32877652",
+      "title": "SGLT2 inhibitors in patients with heart failure with reduced ejection fraction: a meta-analysis of the EMPEROR-Reduced and DAPA-HF trials.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001).",
+      "reason": "Reports a trial result for SGLT2 inhibitors in heart failure with preserved ejection fraction.",
+      "claim": "In the EMPEROR-Preserved trial, empagliflozin reduced the risk of cardiovascular death or heart failure hospitalization (HR 0.79, 95% CI 0.69-0.9) in patients with HFpEF.",
+      "pmid": "36216487",
+      "title": "SGLT2 Inhibitors and Heart Failure with Preserved Ejection Fraction.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "Similarly, from the real-world database (n = 25 230 identified), pioglitazone and SGLT2 inhibitor combination therapy was associated with reduced risk of heart failure compared to monotherapy alone (hazard ratio 0.50, 95% CI 0.38-0.65; p < 0.001).",
+      "reason": "Provides a recent real-world finding on SGLT2 inhibitors and heart failure risk in type 2 diabetes.",
+      "claim": "In a real-world database of people with type 2 diabetes, pioglitazone plus SGLT2 inhibitor combination therapy was associated with lower heart failure risk than monotherapy (HR 0.50, 95% CI 0.38-0.65).",
+      "pmid": "38558280",
+      "title": "Effect of combination pioglitazone with sodium-glucose cotransporter-2 inhibitors or glucagon-like peptide-1 receptor agonists on outcomes in type 2 diabetes: A systematic review, meta-analysis, and real-world study from an international federated database.",
+      "flags": [],
+      "label": "supported"
+    },
+    {
+      "quote": "One small trial (n=97) of SGLT2 inhibitors has investigated the cardiac effects of these drugs, where a small reduction in left ventricular mass was found.",
+      "reason": "Summarizes mechanistic trial evidence on cardiac effects of SGLT2 inhibitors.",
+      "claim": "A narrative review reported that one small trial (n=97) of SGLT2 inhibitors found a small reduction in left ventricular mass.",
+      "pmid": "31996025",
+      "title": "How Do SGLT2 (Sodium-Glucose Cotransporter 2) Inhibitors and GLP-1 (Glucagon-Like Peptide-1) Receptor Agonists Reduce Cardiovascular Outcomes?: Completed and Ongoing Mechanistic Trials.",
+      "flags": [],
+      "label": "supported"
+    }
+  ],
+  "rejected": [],
+  "answer": "**Short answer:** The claims provided cover several SGLT2 inhibitor studies in heart failure. They include a pooled analysis in HFrEF, the EMPEROR-Preserved trial in HFpEF, a real-world study in type 2 diabetes, and a narrative review noting a small cardiac-structure trial. The claims carry no publication dates, so I cannot say which are the \"most recent.\"\n\n**HFrEF (reduced ejection fraction)**\n- A prespecified meta-analysis pooled DAPA-HF (dapagliflozin) and EMPEROR-Reduced (empagliflozin) in patients with HFrEF, with or without diabetes (PMID 32877652). Quote: \"We did a prespecified meta-analysis of the two single large-scale trials assessing the effects of SGLT2 inhibitors on cardiovascular outcomes in patients with HFrEF with or without diabetes: DAPA-HF (assessing dapagliflozin) and EMPEROR-Reduced (assessing empagliflozin).\"\n- In that meta-analysis, SGLT2 inhibition was associated with a 26% relative reduction in cardiovascular death or first heart failure hospitalisation, and a 25% decrease in recurrent heart failure hospitalisations or cardiovascular death (PMID 32877652). Quote: \"SGLT2 inhibition was accompanied by a 26% relative reduction in the combined risk of cardiovascular death or first hospitalisation for heart failure (0·74, 0·68-0·82; p<0·0001), and by a 25% decrease in the composite of recurrent hospitalisations for heart failure or cardiovascular death (0·75, 0·68-0·84; p<0·0001).\"\n\n**HFpEF (preserved ejection fraction)**\n- In EMPEROR-Preserved, empagliflozin reduced the risk of cardiovascular death or heart failure hospitalization (PMID 36216487). Quote: \"In the EMPEROR-Preserved trial the SGLT2 inhibitor empagliflozin reduced the risk of cardiovascular death or hospitalization for heart failure (HR 0.79 95%CI 0.69-0.9, P < .001).\"\n\n**People with type 2 diabetes (real-world data)**\n- In a real-world database, pioglitazone plus SGLT2 inhibitor combination therapy was associated with lower heart failure risk than monotherapy (PMID 38558280). Quote: \"Similarly, from the real-world database (n = 25 230 identified), pioglitazone and SGLT2 inhibitor combination therapy was associated with reduced risk of heart failure compared to monotherapy alone (hazard ratio 0.50, 95% CI 0.38-0.65; p < 0.001).\" This is an observational association in a different population from the trials above.\n\n**Cardiac structure (narrative review)**\n- A narrative review reported that one small trial (n=97) found a small reduction in left ventricular mass (PMID 31996025). Quote: \"One small trial (n=97) of SGLT2 inhibitors has investigated the cardiac effects of these drugs, where a small reduction in left ventricular mass was found.\" This is a single small trial summarized in a review.\n\n**Notes:** The claims do not conflict. Each finding rests on a single source, and these populations (HFrEF, HFpEF, type 2 diabetes) should not be pooled. This summary is not treatment advice.\n\n---\nBased on PubMed abstracts only, not full papers and not a systematic review. Not medical advice. Check each quote in the linked abstract before relying on it.",
+  "notes": [
+    "searcher: 3 queries, 14 PMIDs, 8 abstracts with text",
+    "rag: indexed 107 sentences, retrieved 20 candidates",
+    "extractor: 5 claims proposed",
+    "verifier: 5 kept, 0 dropped",
+    "writer: answer written from verified claims"
+  ]
+}

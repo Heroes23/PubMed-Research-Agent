@@ -53,6 +53,24 @@ December 27, 2026. Zaed asked: are our features better than Claude's free PubMed
 2. **Search is relevance-only.** "Most recent" questions don't get recent papers. `search_pubmed` needs a date-sort option.
 3. **The Verifier flags false alarms on numbers.** It flagged "0.71" because the abstract writes "0·71" (a raised dot), and treated "15,989" as "15" and "989." The number check should normalize these.
 
+## Our pipeline rerun with RAG on
+
+Same three questions, same day, with RAG enabled using Lujayn's local pgvector database (`src/rag/retrieval/`), as in production.
+
+| Question | Without RAG | With RAG |
+|---|---|---|
+| Q1: Telehealth and hypertension (`run_20261227_211352.json`) | 7 claims, 0 flagged | **5 claims, 0 flagged.** Two meta-analyses plus HOME BP, populations kept separate. No null result this time |
+| Q2: Stroke deaths, rural, over 80 (`run_20261227_211423.json`) | 6 claims, 4 flagged | **3 claims, 1 flagged.** Still says clearly that none of the sources answer the question. The evidence is thinner (barriers, an AHA statement, a China trial); the connector found more relevant telestroke mortality studies |
+| Q3: Recent SGLT2 studies (`run_20261227_211457.json`) | 7 claims, 5 flagged | **5 claims, 0 flagged.** Still "no publication dates, so I cannot say which are the most recent." It fetched some 2025–2026 abstracts but cited only 2020–2024 papers |
+
+**What RAG changed**
+- **Cleaner answers.** Far fewer partially supported claims: 1 of 13 flagged across the three questions, versus 9 of 20 without RAG. Quotes are tighter because the Extractor reads only the most relevant sentences.
+- **Fewer claims.** 13 in total versus 20. Answers are more focused but cover less. In Q1, the null result from the no-RAG run didn't make it in.
+- **It doesn't fix search or recency.** RAG only ranks the 8 abstracts the Searcher found. Q3 still can't use dates, and Q2 still misses the telestroke mortality studies the connector found.
+- **A technical note for the year fix:** `src/agents/retrieval.py` builds the RAG version of each abstract with only `pmid`, `title` and `abstract`. When we pass the year through, it has to be added there too, or it gets dropped whenever RAG is on.
+
+**Bottom line:** RAG strengthens our advantage (trustworthy, verified quotes) but doesn't touch our weakness (search breadth and recency). As Zaed said, it will be very important, especially once search pulls in more papers and for citation intelligence.
+
 ## Claude + PubMed connector results
 
 All three questions run on **Haiku 5.5**, Claude's smallest model. Our pipeline uses Haiku for search planning and Sonnet for reading and writing.
@@ -141,6 +159,6 @@ All three questions run on **Haiku 5.5**, Claude's smallest model. Our pipeline 
 
 **Caveats:**
 - Only 3 questions.
-- Our pipeline ran without RAG.
+- Our pipeline was run both without and with RAG (see "Our pipeline rerun with RAG on").
 - Claude ran on Haiku 5.5; a larger model might do even better.
 - Worth repeating on the full test question set.
